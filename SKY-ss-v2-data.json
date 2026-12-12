@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:35:49+05:30",
+  "generated_at": "2026-12-12T20:37:52+05:30",
   "mode": "enriched",
   "facts": [
     {
@@ -751,6 +751,17 @@
       "image_credit": "Ryan Bayona · CC BY 2.0",
       "image_source": "https://commons.wikimedia.org/wiki/File:Bernie_Ecclestone_2012_Bahrain.jpg",
       "image_license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "india": {
+      "title": "1911 · 12 December",
+      "body": "At the Delhi Durbar, the decision to move the capital of British India from Calcutta to Delhi was announced.",
+      "topic": "Delhi Durbar",
+      "source": "https://delhiarchives.delhi.gov.in/archives/history",
+      "source_label": "Delhi Archives · verified historical record",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Delhi_Durbar%2C_1911.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Unknown photographer · Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Delhi_Durbar,_1911.jpg",
+      "image_license_url": ""
     }
   },
   "scales": [
@@ -827,7 +838,7 @@
       "Typical basketball diameter is about 3.6 times a tennis ball."
     ]
   ],
-  "weather_checked_at": "2026-12-12T20:35:29.639294+05:30",
+  "weather_checked_at": "2026-12-12T20:37:00.690309+05:30",
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -838,7 +849,7 @@
       "detail": "Validated response"
     },
     "History india": {
-      "status": "UNAVAILABLE",
+      "status": "PASS",
       "detail": "Eligible same-date item only"
     },
     "History world": {

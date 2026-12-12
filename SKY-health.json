@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:35:49+05:30",
-  "run_id": "48989261773",
+  "generated_at": "2026-12-12T20:37:52+05:30",
+  "run_id": "48989396846",
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -12,7 +12,7 @@
       "detail": "Validated response"
     },
     "History india": {
-      "status": "UNAVAILABLE",
+      "status": "PASS",
       "detail": "Eligible same-date item only"
     },
     "History world": {

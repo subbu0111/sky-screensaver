@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:35:29+05:30",
+  "generated_at": "2026-12-12T20:37:00+05:30",
   "mode": "enriched",
   "facts": [
     {
@@ -469,7 +469,7 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-12T20:35:29.639294+05:30",
+  "weather_checked_at": "2026-12-12T20:37:00.690309+05:30",
   "api_checks": {
     "Open-Meteo weather": {
       "status": "PASS",
