@@ -122,15 +122,35 @@ def image(x):
             if result:x.update(result);return True
     except Exception as e:print("Secondary image fallback",topic,str(e)[:80])
     return False
+def usable_image(url):
+    if not isinstance(url,str) or not url.startswith("https://"):return False
+    try:
+        req=urllib.request.Request(url,headers={"User-Agent":UA,"Range":"bytes=0-1023","Accept":"image/*"})
+        with urllib.request.urlopen(req,timeout=12) as r:
+            if not r.headers.get_content_type().startswith("image/"):return False
+            chunk=r.read(1024)
+            return bool(chunk)
+    except Exception:return False
 def apod():
     key=os.getenv("NASA_API_KEY") or "DEMO_KEY"
     try:
         p=fetch("https://api.nasa.gov/planetary/apod?"+urllib.parse.urlencode({"api_key":key}))
     except Exception:
         raise RuntimeError("NASA APOD request failed")
-    if p.get("media_type")!="image" or p.get("copyright") or not p.get("url","").startswith("https://"):raise ValueError("APOD image not confirmed reusable or not a still image")
-    if not p.get("title"):raise ValueError("APOD title missing")
-    return dict(title=p["title"][:100],body="NASA Astronomy Picture of the Day · "+p.get("date","")+". Explore the source for the full scientific explanation.",image=p["url"],image_credit="NASA APOD · check original credit",image_source="https://apod.nasa.gov/",source="https://apod.nasa.gov/",source_label="NASA Astronomy Picture of the Day")
+    if p.get("media_type")!="image" or p.get("copyright") or not p.get("title"):raise ValueError("APOD not a confirmed reusable still image")
+    normal=p.get("url","")
+    hd=p.get("hdurl","")
+    hd_ok=usable_image(hd)
+    normal_ok=usable_image(normal) if normal!=hd else hd_ok
+    if not (hd_ok or normal_ok):raise ValueError("APOD image URLs unavailable")
+    date=p.get("date","")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date):raise ValueError("APOD date missing")
+    link="https://apod.nasa.gov/apod/ap"+date[2:].replace("-","")+".html"
+    # First short complete sentence where possible, not an invented explanation.
+    explanation=" ".join(p.get("explanation","").split())
+    first=re.split(r"(?<=[.!?])\s+",explanation,maxsplit=1)[0]
+    body=first if 15<=len(first)<=180 else "Explore this astronomical image and its scientific explanation at NASA APOD."
+    return dict(title=p["title"][:100],body=body,image=normal if normal_ok else hd,image_hd=hd if hd_ok else "",image_credit="NASA APOD · original credit on source",image_source=link,source=link,source_label="NASA Astronomy Picture of the Day",image_date=date,nasa_feature=True)
 def history():
     p=fetch("https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/"+NOW.strftime("%m/%d"))
     events=p["events"]
@@ -170,8 +190,19 @@ if "india" not in data["history"] and NOW.strftime("%m-%d")=="12-12":
 for k in ("india","world"):
     report["History "+k]={"status":"PASS" if k in data["history"] else "UNAVAILABLE","detail":"Eligible same-date item only"}
 pic=check("NASA APOD (reusable still image)",apod)
-if pic:data["space"].insert(0,pic)
-elif old.get("date")==DAY and old.get("space") and old["space"][0].get("source_label")=="NASA Astronomy Picture of the Day":data["space"].insert(0,old["space"][0])
+archive={"title":"Cosmic Cliffs","body":"Webb's infrared vision reveals newborn stars behind the dust of the Carina Nebula, about 7,600 light-years away.","image":"https://cdn.esawebb.org/archives/images/screen/weic2205a.jpg","image_hd":"https://cdn.esawebb.org/archives/images/publicationjpg/weic2205a.jpg","image_credit":"NASA, ESA, CSA, STScI","image_source":"https://esawebb.org/images/weic2205a/","source":"https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/","source_label":"NASA Webb archive","image_date":"2022-07-12","nasa_feature":True}
+if pic:
+    data["space"].insert(0,pic)
+else:
+    prior=next((p for p in old.get("space",[]) if p.get("source_label")=="NASA Astronomy Picture of the Day" and p.get("nasa_feature") and p.get("image")),None)
+    if prior and (usable_image(prior.get("image_hd")) or usable_image(prior.get("image"))):
+        data["space"].insert(0,prior)
+        report["NASA image fallback"]={"status":"PASS","detail":"Reused last accessible APOD; original date retained"}
+    else:
+        check("NASA Webb archive image",lambda:usable_image(archive["image_hd"]) or usable_image(archive["image"]))
+        data["space"].insert(0,archive)
+# Keep a matching archive image available even if APOD fails on the TV.
+if data["space"][0].get("source_label")!="NASA Webb archive":data["space"].append(archive)
 # Limit requests: enrich today's lead entries; others retain editorial text.
 for k in ("facts","stories","places","space"):
     if data[k][0].get("topic"):
