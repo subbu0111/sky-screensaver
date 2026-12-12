@@ -1,0 +1,793 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>SKY V2 — A little wonder, every day.</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080b10;color:#f6f5f1;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif}body{font-size:clamp(12px,1.5vw,30px)}:root{--pad:5.2vw;--muted:#b9c4c8;--accent:#b4dfd2}#app{position:relative;width:100%;height:100%;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#233b40 0%,#111c22 35%,#080c12 76%);transition:background .7s}#art{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;opacity:0;transition:opacity 1s}#art.visible{opacity:1}#shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,8,13,.93) 0%,rgba(4,8,13,.77) 37%,rgba(4,8,13,.12) 100%);opacity:0;transition:opacity .6s}#app.photo #shade{opacity:1}header{position:absolute;left:var(--pad);right:var(--pad);top:5.3vh;display:flex;align-items:center;justify-content:space-between;gap:2vw;z-index:2}.brand{font-weight:700;letter-spacing:.48em;font-size:1.55vw}.brand small{letter-spacing:.17em;font-size:.72vw;font-weight:500;color:#adc1c5;margin-left:1.6vw}.topright{color:#d7dedf;font-size:1.18vw;letter-spacing:.07em;font-variant-numeric:tabular-nums}.tag{color:var(--accent);font-size:1.04vw;letter-spacing:.23em;font-weight:650;text-transform:uppercase;margin:0 0 2.2vh}.main{position:absolute;top:15vh;bottom:13vh;left:var(--pad);right:var(--pad);display:flex;flex-direction:column;justify-content:center;animation:enter .7s ease both}@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}h1,h2,p{margin:0}h1{font-size:clamp(34px,5.5vw,135px);line-height:1.03;letter-spacing:-.055em;font-weight:650;text-wrap:balance;max-width:72vw}.body{font-size:2.05vw;line-height:1.45;color:#d6dfe0;max-width:56vw;margin-top:2.8vh;font-weight:400;letter-spacing:-.02em}.small{font-size:.88vw;color:#aab9bd;line-height:1.45}.source{margin-top:3.5vh;max-width:60vw;overflow-wrap:anywhere}.source a{color:#ced7d7;text-decoration:none}.photo-credit{position:absolute;right:var(--pad);bottom:8.2vh;max-width:42vw;text-align:right;font-size:.72vw;line-height:1.3;color:#d1d9d9;text-shadow:0 1px 4px #000}.home-top{display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:4vw}.greeting{font-size:2.4vw;color:#cadad8;letter-spacing:-.04em;margin-bottom:1vh}.clock{font-size:11vw;line-height:.97;font-weight:300;letter-spacing:-.085em;font-variant-numeric:tabular-nums}.clock small{font-size:2.4vw;letter-spacing:0;margin-left:1.2vw}.date{font-size:1.35vw;letter-spacing:.12em;color:#b8c9cd;margin-top:2vh;text-transform:uppercase}.weather{text-align:right;border-left:1px solid #ffffff24;padding-left:3vw}.weather-label{color:#bad3cf;font-size:1.1vw;letter-spacing:.18em}.temp{font-size:6vw;font-weight:350;letter-spacing:-.07em;line-height:1.15}.weather-detail{font-size:1.5vw;color:#d5e0e0;line-height:1.55}.tiles{margin-top:6vh;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2vw}.tile{border:1px solid #ffffff22;border-radius:1.4vw;background:#ffffff09;padding:1.7vw;min-height:15vh;display:flex;flex-direction:column;justify-content:center}.tile .tag{font-size:.8vw;letter-spacing:.15em;margin-bottom:1.3vh}.tile strong{font-size:2vw;letter-spacing:-.04em;line-height:1.15;font-weight:600}.tile p{font-size:1.1vw;line-height:1.4;color:#bac8c9;margin-top:.8vh}.quiz h1{font-size:4.25vw;max-width:86vw;margin-bottom:3vh}.options{display:grid;grid-template-columns:1fr 1fr;gap:1.15vw;max-width:77vw}.option{border:1px solid #ffffff30;border-radius:1vw;padding:1.2vw 1.7vw;font-size:2.05vw;color:#e5e0ed;background:#ffffff09;display:flex;align-items:center;gap:1.1vw;min-height:8vh}.option span{font-size:1.05vw;color:#c8b6ec;letter-spacing:.15em}.option.correct{background:#b4e7c929;border-color:#b4e7c9;color:#f5fff7}.option.incorrect{opacity:.45}.explanation{font-size:1.7vw;color:#d2efd8;min-height:4vh;margin-top:2.5vh}.timer{color:#cab9ee;font-size:1.2vw;font-variant-numeric:tabular-nums;margin-top:1.2vh}.place h1{font-size:6.8vw;max-width:83vw}.place .body{max-width:65vw}.place{justify-content:flex-end;padding-bottom:3vh}.photo .place h1,.photo .place .body{text-shadow:0 2px 12px #0009}footer{position:absolute;bottom:3.8vh;left:var(--pad);right:var(--pad);display:flex;align-items:center;justify-content:space-between;gap:2vw;color:#9eafb3;font-size:.85vw;letter-spacing:.07em}.dots{display:flex;gap:.55vw;align-items:center}.dot{height:.38vw;width:.38vw;border-radius:999px;background:#ffffff44}.dot.on{width:2.2vw;background:#e0eee9}.progress{position:absolute;bottom:0;left:0;height:3px;background:#b3dfd1;width:0;transition:width .4s linear}.ornament{position:absolute;right:5.5vw;top:20vh;width:32vw;height:32vw;max-height:62vh;max-width:62vh;border:1px solid #9bcac033;border-radius:50%;box-shadow:0 0 0 3vw #9bcac009,0 0 0 7vw #9bcac007,0 0 90px #78b4a51b;z-index:-1;transform:translate(10%,0)}.photo .ornament,.home .ornament,.quiz-mode .ornament,.place-mode .ornament{display:none}.place-mode:not(.photo) #art{opacity:1;background-image:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIwIDEwODAiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ic2t5IiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMwZTI1M2QiLz48c3RvcCBvZmZzZXQ9Ii42MiIgc3RvcC1jb2xvcj0iIzU1N2M4YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2Q2YWY5MSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJsYWtlIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM3ZDliOWIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMDJjMzkiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibW91bnQiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzgwOWFhNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzI5NDg1OCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjEwODAiIGZpbGw9InVybCgjc2t5KSIvPjxjaXJjbGUgY3g9IjE0ODAiIGN5PSIyODUiIHI9Ijg0IiBmaWxsPSIjZjlkN2E4IiBvcGFjaXR5PSIuODUiLz48cGF0aCBkPSJNMCA2MjAgMjY1IDMyMCA0MTAgNDQ4IDY5MCAyMDUgODcwIDQzMCAxMDYwIDMwMCAxMjMwIDQ1NSAxNDkwIDE3OCAxOTIwIDU2MFY3OTBIMFoiIGZpbGw9InVybCgjbW91bnQpIi8+PHBhdGggZD0ibTY5MCAyMDUtMTEyIDE3MCAxMTMtNDMgNjYgNzEtMjgtMTAwIDE0MSAxMjdaIE0xNDkwIDE3OGwtMTI4IDE0MCAxMTgtMjggNzMgNjItMTgtNzUgMTMzIDkzWiIgZmlsbD0iI2QwZGZlMCIgb3BhY2l0eT0iLjciLz48cGF0aCBkPSJNMCA3MzAgMzUwIDUyMCA2MjAgNjQwIDg1MCA0ODAgMTEyMCA2NjAgMTM1MCA0OTAgMTYwMCA2MTAgMTkyMCA0MzVWODMwSDBaIiBmaWxsPSIjMjk0YzU2Ii8+PHBhdGggZD0iTTAgNzYwUTQyMCA2NzUgODUwIDc0OFQxOTIwIDczNVYxMDgwSDBaIiBmaWxsPSJ1cmwoI2xha2UpIi8+PHBhdGggZD0iTTAgODIwUTU4MCA3NDAgMTAwMCA4MTBUMTkyMCA3OTBNMTAwIDkzMFE1ODAgODUwIDEwMDAgOTQwVDE4MDAgOTA1IiBzdHJva2U9IiNiNmNjY2EiIHN0cm9rZS1vcGFjaXR5PSIuMjIiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0wIDk2NSAyMTAgOTEwIDQ0MCA5NzIgNTkwIDkzMCA3OTAgMTA4MEgwWiBNMTkyMCA4ODAgMTY4MCA5ODAgMTU1MCA5NjAgMTMyMCAxMDgwSDE5MjBaIiBmaWxsPSIjMGIyMzMwIi8+PC9zdmc+Cg==')}.place-mode:not(.photo) #shade{opacity:1}.night{filter:brightness(.72)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-aspect-ratio:4/3){.main{top:15vh;bottom:12vh}h1{font-size:6.8vw}.body{font-size:3.3vw;max-width:82vw}.brand{font-size:2.5vw}.brand small{font-size:1.1vw}.topright{font-size:2vw}.tag{font-size:1.65vw}.clock{font-size:13vw}.tiles{gap:1vw}.tile{padding:1.5vw}.tile strong{font-size:2.8vw}.tile p{font-size:1.8vw}.tile .tag{font-size:1.2vw}.weather-detail{font-size:2vw}.date{font-size:1.8vw}.greeting{font-size:3vw}.source,.small,footer{font-size:1.3vw}.quiz h1{font-size:5.8vw}.option{font-size:3vw;min-height:5vh}.explanation{font-size:2.5vw}.timer{font-size:2vw}.photo-credit{font-size:1.2vw}}
+@media(min-aspect-ratio: 4/3){.brand{font-size:1.75vw}.brand small{font-size:.88vw}.topright{font-size:1.35vw}.tag{font-size:1.15vw}.tile .tag{font-size:.95vw}.tile p{font-size:1.25vw}.date{font-size:1.5vw}.timer{font-size:1.4vw}.explanation{font-size:1.85vw;line-height:1.3}.quiz h1{font-size:3.8vw;line-height:1.08}.option{font-size:2.1vw;line-height:1.2}.quiz .options{max-width:85vw}.quiz .tag{margin-bottom:1.6vh}footer{font-size:1vw}.photo-credit{font-size:.85vw}.small{font-size:1vw}}
+ .eventtime{margin-top:2.4vh;font-size:2vw;color:#b4dfd2;font-weight:600}.scalegrid{display:flex;align-items:flex-end;gap:8vw;margin:3vh 0}.scalegrid>div{display:flex;flex-direction:column;align-items:center;gap:.8vh;min-width:16vw}.scalegrid strong{font-size:1.8vw}.scalegrid p{font-size:1.25vw;color:#c3d2d5}.orb{border-radius:50%;background:radial-gradient(circle at 32% 27%,#f4e5bd,#679eaa 44%,#253a5a 85%);box-shadow:0 0 3vw #88aacc33}.bigorb{width:16vw;height:16vw}.scalegrid + .body{margin-top:1vh;max-width:80vw}.scalegrid + .body + .small{margin-top:1vh} .main{min-height:0}.main h1{overflow-wrap:break-word}.source{max-width:75vw}.photo-credit{overflow:hidden;max-height:3.5vh}.main .body{overflow-wrap:break-word} @media(max-aspect-ratio:4/3){.eventtime{font-size:3vw}} </style></head><body><div id="app"><div id="art"></div><div id="shade"></div><div class="ornament"></div><header><div class="brand">S K Y<small>A LITTLE WONDER, EVERY DAY · V2</small></div><div class="topright" id="topclock"></div></header><main id="main" class="main" aria-live="off"></main><div class="photo-credit" id="credit"></div><footer><div id="section">01 / 05</div><div class="dots" id="dots"></div><div id="freshness"></div></footer><div class="progress" id="progress"></div></div>
+<script id="fallback" type="application/json">
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:36:05+05:30",
+  "mode": "editorial",
+  "facts": [
+    {
+      "topic": "Gecko",
+      "title": "Nature’s grip.",
+      "body": "Many geckos climb smooth surfaces using microscopic structures on their toes.",
+      "source": "https://en.wikipedia.org/wiki/Gecko"
+    },
+    {
+      "topic": "Fungi",
+      "title": "A world of decomposers.",
+      "body": "Fungi help recycle nutrients by breaking down organic material.",
+      "source": "https://en.wikipedia.org/wiki/Fungi"
+    },
+    {
+      "topic": "Sea otter",
+      "title": "Tools in the ocean.",
+      "body": "Sea otters sometimes use rocks to open hard-shelled prey.",
+      "source": "https://en.wikipedia.org/wiki/Sea_otter"
+    },
+    {
+      "topic": "Mercury (planet)",
+      "title": "A surprising solar day.",
+      "body": "A solar day on Mercury lasts two Mercury years.",
+      "source": "https://en.wikipedia.org/wiki/Mercury_%28planet%29"
+    },
+    {
+      "topic": "Hummingbird",
+      "title": "A bird that flies backward.",
+      "body": "Hummingbirds can hover and fly backward using their specialized wing motion.",
+      "source": "https://en.wikipedia.org/wiki/Hummingbird"
+    },
+    {
+      "topic": "Archerfish",
+      "title": "A fish with aim.",
+      "body": "Archerfish can knock insects into the water using jets of water.",
+      "source": "https://en.wikipedia.org/wiki/Archerfish"
+    },
+    {
+      "topic": "Snowflake",
+      "title": "Six-sided symmetry.",
+      "body": "Ice crystals commonly grow with hexagonal symmetry because of their molecular structure.",
+      "source": "https://en.wikipedia.org/wiki/Snowflake"
+    }
+  ],
+  "stories": [
+    {
+      "topic": "Semaphore",
+      "title": "How did messages travel before radio?",
+      "body": "Visual signaling systems transmitted messages using flags or moving arms.",
+      "source": "https://en.wikipedia.org/wiki/Semaphore"
+    },
+    {
+      "topic": "Sundial",
+      "title": "How did people tell time before clocks?",
+      "body": "Sundials use the changing position of a shadow to indicate time.",
+      "source": "https://en.wikipedia.org/wiki/Sundial"
+    },
+    {
+      "topic": "Origami",
+      "title": "How did paper folding become art?",
+      "body": "Paper folding has rich traditions; Japanese origami became internationally influential.",
+      "source": "https://en.wikipedia.org/wiki/Origami"
+    },
+    {
+      "topic": "Camera obscura",
+      "title": "How did the camera begin?",
+      "body": "A dark chamber with a small opening projects an inverted image of the outside scene.",
+      "source": "https://en.wikipedia.org/wiki/Camera_obscura"
+    },
+    {
+      "topic": "Refrigerator",
+      "title": "How does a fridge make things cold?",
+      "body": "Refrigeration moves heat from a cooler interior to the warmer surroundings.",
+      "source": "https://en.wikipedia.org/wiki/Refrigerator"
+    },
+    {
+      "topic": "Radio",
+      "title": "How did voices travel without wires?",
+      "body": "Radio transmits information using electromagnetic waves.",
+      "source": "https://en.wikipedia.org/wiki/Radio"
+    },
+    {
+      "topic": "Traffic light",
+      "title": "Why red and green?",
+      "body": "Traffic signals adopted recognizable stop and go conventions from earlier signaling systems.",
+      "source": "https://en.wikipedia.org/wiki/Traffic_light"
+    }
+  ],
+  "places": [
+    {
+      "topic": "Cappadocia",
+      "title": "Cappadocia",
+      "body": "Turkey — Distinctive rock formations and historic cave dwellings.",
+      "source": "https://en.wikipedia.org/wiki/Cappadocia"
+    },
+    {
+      "topic": "Geirangerfjord",
+      "title": "Geirangerfjord",
+      "body": "Norway — A dramatic fjord framed by steep mountains.",
+      "source": "https://en.wikipedia.org/wiki/Geirangerfjord"
+    },
+    {
+      "topic": "Torres del Paine National Park",
+      "title": "Torres del Paine National Park",
+      "body": "Chile — Patagonian peaks, glaciers and lakes.",
+      "source": "https://en.wikipedia.org/wiki/Torres_del_Paine_National_Park"
+    },
+    {
+      "topic": "Meghalaya",
+      "title": "Meghalaya",
+      "body": "India — Green hills, waterfalls and living root bridges.",
+      "source": "https://en.wikipedia.org/wiki/Meghalaya"
+    },
+    {
+      "topic": "Sossusvlei",
+      "title": "Sossusvlei",
+      "body": "Namibia — Immense red dunes and salt pans.",
+      "source": "https://en.wikipedia.org/wiki/Sossusvlei"
+    },
+    {
+      "topic": "Lake Bled",
+      "title": "Lake Bled",
+      "body": "Slovenia — An alpine lake with an island and hilltop castle.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Bled"
+    },
+    {
+      "topic": "Wadi Rum",
+      "title": "Wadi Rum",
+      "body": "Jordan — Desert valleys and sandstone formations.",
+      "source": "https://en.wikipedia.org/wiki/Wadi_Rum"
+    }
+  ],
+  "quizzes": [
+    {
+      "question": "A ₹800 book is discounted by 15%. What is the sale price?",
+      "options": [
+        "₹680",
+        "₹720",
+        "₹650",
+        "₹785"
+      ],
+      "answer": 0,
+      "explanation": "15% of ₹800 is ₹120. Subtract ₹120 from ₹800."
+    },
+    {
+      "question": "Why does a metal spoon feel colder than a wooden spoon at the same temperature?",
+      "options": [
+        "Metal is always colder",
+        "Metal transfers heat faster",
+        "Wood produces heat",
+        "Metal reflects cold"
+      ],
+      "answer": 1,
+      "explanation": "Metal conducts heat away from your hand faster than wood."
+    },
+    {
+      "question": "What is the next number: 2, 6, 12, 20, 30, …?",
+      "options": [
+        "36",
+        "40",
+        "42",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "The differences are 4, 6, 8 and 10; the next difference is 12."
+    },
+    {
+      "question": "Which line divides Earth into the Northern and Southern Hemispheres?",
+      "options": [
+        "Prime Meridian",
+        "Tropic of Cancer",
+        "Arctic Circle",
+        "Equator"
+      ],
+      "answer": 3,
+      "explanation": "The Equator lies at 0° latitude."
+    },
+    {
+      "question": "A train covers 150 km in 2.5 hours. What is its average speed?",
+      "options": [
+        "60 km/h",
+        "75 km/h",
+        "50 km/h",
+        "65 km/h"
+      ],
+      "answer": 0,
+      "explanation": "Average speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h."
+    },
+    {
+      "question": "Why do we see different phases of the Moon?",
+      "options": [
+        "Earth's shadow every night",
+        "The Moon changes shape",
+        "Our view of its sunlit part changes",
+        "The Sun gets dimmer"
+      ],
+      "answer": 2,
+      "explanation": "As the Moon orbits Earth, we see different portions of its illuminated half."
+    },
+    {
+      "question": "Which fraction equals 0.375?",
+      "options": [
+        "1/4",
+        "3/8",
+        "2/5",
+        "5/8"
+      ],
+      "answer": 1,
+      "explanation": "0.375 = 375/1000 = 3/8."
+    },
+    {
+      "question": "Which organelle is the main site of photosynthesis in plant cells?",
+      "options": [
+        "Nucleus",
+        "Ribosome",
+        "Mitochondrion",
+        "Chloroplast"
+      ],
+      "answer": 3,
+      "explanation": "Chloroplasts contain chlorophyll and carry out photosynthesis."
+    },
+    {
+      "question": "A fair six-sided die is rolled. What is the chance of rolling an even number?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "answer": 0,
+      "explanation": "Three of six outcomes are even: 2, 4 and 6."
+    },
+    {
+      "question": "Which layer of the atmosphere contains most of Earth's weather?",
+      "options": [
+        "Stratosphere",
+        "Troposphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "answer": 1,
+      "explanation": "Most clouds, rainfall and storms occur in the troposphere."
+    },
+    {
+      "question": "If 3x + 7 = 28, what is x?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 7 to get 3x = 21, then divide by 3."
+    },
+    {
+      "question": "Which Indian river flows westward into the Arabian Sea?",
+      "options": [
+        "Godavari",
+        "Krishna",
+        "Mahanadi",
+        "Narmada"
+      ],
+      "answer": 3,
+      "explanation": "The Narmada flows west across central India into the Arabian Sea."
+    },
+    {
+      "question": "What happens to the mass of ice when it melts in a closed container?",
+      "options": [
+        "It stays the same",
+        "It doubles",
+        "It decreases",
+        "It becomes zero"
+      ],
+      "answer": 0,
+      "explanation": "Melting changes the state, not the total mass in a closed container."
+    },
+    {
+      "question": "A rectangle has perimeter 30 cm and length 9 cm. What is its width?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "7 cm",
+        "12 cm"
+      ],
+      "answer": 1,
+      "explanation": "Half the perimeter is 15 cm; 15 − 9 = 6 cm."
+    },
+    {
+      "question": "Why do astronauts appear weightless inside an orbiting spacecraft?",
+      "options": [
+        "There is no gravity in orbit",
+        "Their mass disappears",
+        "They and the spacecraft are falling together",
+        "Air pushes them upward"
+      ],
+      "answer": 2,
+      "explanation": "They are in continuous free fall around Earth, along with the spacecraft."
+    },
+    {
+      "question": "Which number is prime?",
+      "options": [
+        "51",
+        "57",
+        "63",
+        "59"
+      ],
+      "answer": 3,
+      "explanation": "59 has no positive divisors other than 1 and itself."
+    },
+    {
+      "question": "Which process is mainly responsible for water rising through a plant's xylem?",
+      "options": [
+        "Transpiration pull",
+        "Digestion",
+        "Fermentation",
+        "Germination"
+      ],
+      "answer": 0,
+      "explanation": "Evaporation from leaves creates a pull that draws water upward."
+    },
+    {
+      "question": "On a map, 1 cm represents 5 km. What distance does 7.2 cm represent?",
+      "options": [
+        "32 km",
+        "36 km",
+        "40 km",
+        "42 km"
+      ],
+      "answer": 1,
+      "explanation": "Multiply 7.2 by 5 to get 36 km."
+    },
+    {
+      "question": "Which material is the best electrical conductor among these?",
+      "options": [
+        "Glass",
+        "Rubber",
+        "Copper",
+        "Dry wood"
+      ],
+      "answer": 2,
+      "explanation": "Copper has mobile electrons that allow electrical current to flow easily."
+    },
+    {
+      "question": "A bag contains 4 red, 3 blue and 5 green balls. What is the chance of drawing a blue ball?",
+      "options": [
+        "1/3",
+        "1/2",
+        "3/5",
+        "1/4"
+      ],
+      "answer": 3,
+      "explanation": "There are 12 balls and 3 are blue, so the probability is 3/12 = 1/4."
+    },
+    {
+      "question": "Which ocean lies between Africa and Australia?",
+      "options": [
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
+      "answer": 0,
+      "explanation": "The Indian Ocean lies south of Asia, east of Africa and west of Australia."
+    },
+    {
+      "question": "Why does a straw appear bent in a glass of water?",
+      "options": [
+        "Reflection only",
+        "Refraction of light",
+        "Magnetism",
+        "Water expands the straw"
+      ],
+      "answer": 1,
+      "explanation": "Light changes direction as it travels between water and air."
+    },
+    {
+      "question": "If all squares are rectangles, which statement must be true?",
+      "options": [
+        "Every rectangle is a square",
+        "No square is a rectangle",
+        "Every square has four right angles",
+        "All rectangles have equal sides"
+      ],
+      "answer": 2,
+      "explanation": "A square is a rectangle with four equal sides and four right angles."
+    },
+    {
+      "question": "A 2-litre bottle is three-quarters full. How much water does it contain?",
+      "options": [
+        "0.5 L",
+        "0.75 L",
+        "1.25 L",
+        "1.5 L"
+      ],
+      "answer": 3,
+      "explanation": "Three-quarters of 2 litres is 2 × 3/4 = 1.5 litres."
+    },
+    {
+      "question": "What causes the seasons on Earth?",
+      "options": [
+        "Earth's tilted axis",
+        "Changing Sun size",
+        "Moon's gravity",
+        "Earth's daily spin"
+      ],
+      "answer": 0,
+      "explanation": "Earth's tilted axis changes sunlight angle and day length during its orbit."
+    },
+    {
+      "question": "Which force keeps a satellite in orbit?",
+      "options": [
+        "Magnetism",
+        "Gravity",
+        "Friction",
+        "Air pressure"
+      ],
+      "answer": 1,
+      "explanation": "Gravity continually bends the satellite's path around Earth."
+    },
+    {
+      "question": "Which gas do plants take in for photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Helium"
+      ],
+      "answer": 2,
+      "explanation": "Plants use carbon dioxide and water to make sugars using sunlight."
+    },
+    {
+      "question": "What is the main function of red blood cells?",
+      "options": [
+        "Fight bacteria",
+        "Digest food",
+        "Make hormones",
+        "Carry oxygen"
+      ],
+      "answer": 3,
+      "explanation": "Haemoglobin in red blood cells transports oxygen."
+    },
+    {
+      "question": "Why can sound not travel through a vacuum?",
+      "options": [
+        "There are no particles to vibrate",
+        "It is too cold",
+        "Light blocks it",
+        "Gravity stops it"
+      ],
+      "answer": 0,
+      "explanation": "Sound needs a medium with particles to transmit vibrations."
+    },
+    {
+      "question": "Which device converts electrical energy into mechanical motion?",
+      "options": [
+        "Battery",
+        "Electric motor",
+        "Solar panel",
+        "Thermometer"
+      ],
+      "answer": 1,
+      "explanation": "An electric motor turns electrical energy into motion."
+    },
+    {
+      "question": "Which part of a cell contains most of its DNA?",
+      "options": [
+        "Cell membrane",
+        "Cytoplasm",
+        "Nucleus",
+        "Cell wall"
+      ],
+      "answer": 2,
+      "explanation": "In typical animal and plant cells, most DNA is in the nucleus."
+    },
+    {
+      "question": "What causes a lunar eclipse?",
+      "options": [
+        "Moon blocks the Sun",
+        "Venus crosses the Sun",
+        "Earth blocks starlight",
+        "Moon passes through Earth's shadow"
+      ],
+      "answer": 3,
+      "explanation": "A lunar eclipse occurs when the Moon enters Earth's shadow."
+    },
+    {
+      "question": "Which is a physical rather than chemical change?",
+      "options": [
+        "Melting wax",
+        "Burning wood",
+        "Rusting iron",
+        "Cooking an egg"
+      ],
+      "answer": 0,
+      "explanation": "Melting changes state without forming a new substance."
+    },
+    {
+      "question": "Which blood vessel carries blood away from the heart?",
+      "options": [
+        "Vein",
+        "Artery",
+        "Capillary",
+        "Lymph vessel"
+      ],
+      "answer": 1,
+      "explanation": "Arteries carry blood away from the heart."
+    },
+    {
+      "question": "Which Indian mountain range is older than the Himalayas?",
+      "options": [
+        "Karakoram",
+        "Pir Panjal",
+        "Aravalli",
+        "Shivalik"
+      ],
+      "answer": 2,
+      "explanation": "The Aravalli range is geologically much older than the Himalayas."
+    },
+    {
+      "question": "What is the largest internal organ in the human body?",
+      "options": [
+        "Heart",
+        "Lung",
+        "Kidney",
+        "Liver"
+      ],
+      "answer": 3,
+      "explanation": "The liver is the largest internal solid organ."
+    },
+    {
+      "question": "Which simple machine is a ramp?",
+      "options": [
+        "Inclined plane",
+        "Pulley",
+        "Lever",
+        "Wheel and axle"
+      ],
+      "answer": 0,
+      "explanation": "A ramp is an inclined plane that reduces the required lifting force."
+    },
+    {
+      "question": "Which planet has the hottest average surface temperature?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "answer": 1,
+      "explanation": "Venus has a dense atmosphere that traps heat."
+    },
+    {
+      "question": "What determines the pitch of a sound?",
+      "options": [
+        "Amplitude",
+        "Speed only",
+        "Frequency",
+        "Loudness"
+      ],
+      "answer": 2,
+      "explanation": "Higher frequency means higher pitch."
+    },
+    {
+      "question": "Which is a non-renewable energy source?",
+      "options": [
+        "Wind",
+        "Sunlight",
+        "Tidal energy",
+        "Coal"
+      ],
+      "answer": 3,
+      "explanation": "Coal forms over geological timescales."
+    },
+    {
+      "question": "Which structure connects muscle to bone?",
+      "options": [
+        "Tendon",
+        "Ligament",
+        "Cartilage",
+        "Nerve"
+      ],
+      "answer": 0,
+      "explanation": "Tendons transmit muscle force to bones."
+    },
+    {
+      "question": "Which country has the longest coastline?",
+      "options": [
+        "Australia",
+        "Canada",
+        "India",
+        "Brazil"
+      ],
+      "answer": 1,
+      "explanation": "Canada has the longest coastline under widely used geographic measurements."
+    },
+    {
+      "question": "Which is a unit of electrical resistance?",
+      "options": [
+        "Watt",
+        "Volt",
+        "Ohm",
+        "Ampere"
+      ],
+      "answer": 2,
+      "explanation": "Resistance is measured in ohms."
+    },
+    {
+      "question": "Why does a compass needle point roughly north?",
+      "options": [
+        "Sunlight",
+        "Wind",
+        "Earth's rotation alone",
+        "Earth's magnetic field"
+      ],
+      "answer": 3,
+      "explanation": "The magnetized needle aligns with the local magnetic field."
+    }
+  ],
+  "words": [
+    {
+      "word": "Aspire",
+      "meaning": "To aim toward a goal"
+    },
+    {
+      "word": "Coherent",
+      "meaning": "Logical and consistent"
+    },
+    {
+      "word": "Candid",
+      "meaning": "Frank and sincere"
+    },
+    {
+      "word": "Mindful",
+      "meaning": "Attentive to the present"
+    },
+    {
+      "word": "Resourceful",
+      "meaning": "Good at finding solutions"
+    },
+    {
+      "word": "Vivid",
+      "meaning": "Clear, bright or lifelike"
+    },
+    {
+      "word": "Adaptable",
+      "meaning": "Able to adjust to change"
+    }
+  ],
+  "wellness": [
+    "Share a small household task.",
+    "Keep a comfortable sleep routine.",
+    "Enjoy a quiet family conversation.",
+    "Set aside time for a favorite book.",
+    "Notice something beautiful outdoors.",
+    "Make a plan for tomorrow’s meals.",
+    "Try a gentle mobility routine."
+  ],
+  "events": [
+    {
+      "name": "Christmas",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "New Year",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Republic Day",
+      "date": "2027-01-26"
+    },
+    {
+      "name": "Independence Day",
+      "date": "2027-08-15"
+    },
+    {
+      "name": "Gandhi Jayanti",
+      "date": "2027-10-02"
+    },
+    {
+      "name": "Christmas",
+      "date": "2027-12-25"
+    }
+  ],
+  "space": [
+    {
+      "title": "Light from the past.",
+      "body": "Looking at distant stars means looking back in time. Their light takes years to reach us.",
+      "topic": "Light-year",
+      "source": "https://science.nasa.gov/universe/"
+    },
+    {
+      "title": "A galaxy of stars.",
+      "body": "The Milky Way contains hundreds of billions of stars, including our Sun.",
+      "topic": "Milky Way",
+      "source": "https://science.nasa.gov/universe/galaxies/"
+    },
+    {
+      "title": "An ocean beneath ice.",
+      "body": "Jupiter's moon Europa is believed to contain a salty ocean beneath its icy crust.",
+      "topic": "Europa (moon)",
+      "source": "https://science.nasa.gov/jupiter/moons/europa/"
+    }
+  ],
+  "astronomy": {},
+  "history": {},
+  "scales": [
+    [
+      "Earth & Jupiter",
+      "Earth",
+      "12,742 km",
+      "Jupiter",
+      "139,820 km",
+      10.97,
+      "Jupiter is about 11 Earths wide. Diameter comparison."
+    ],
+    [
+      "Moon & Earth",
+      "Moon",
+      "3,475 km",
+      "Earth",
+      "12,742 km",
+      3.67,
+      "Earth is about 3.7 times wider than the Moon."
+    ],
+    [
+      "Earth & Sun",
+      "Earth",
+      "12,742 km",
+      "Sun",
+      "1.39 million km",
+      109,
+      "About 109 Earth diameters fit across the Sun."
+    ],
+    [
+      "Mars & Earth",
+      "Mars",
+      "6,779 km",
+      "Earth",
+      "12,742 km",
+      1.88,
+      "Earth is nearly twice Mars's diameter."
+    ],
+    [
+      "Neptune & Jupiter",
+      "Neptune",
+      "49,244 km",
+      "Jupiter",
+      "139,820 km",
+      2.84,
+      "Jupiter is roughly 2.8 times Neptune's diameter."
+    ],
+    [
+      "Human & blue whale",
+      "Human",
+      "1.7 m (example)",
+      "Blue whale",
+      "30 m (large adult)",
+      17.65,
+      "A large blue whale can be about 18 times a person's height."
+    ],
+    [
+      "India & Earth circumference",
+      "Delhi–Mumbai",
+      "~1,150 km (straight line)",
+      "Earth equator",
+      "~40,075 km",
+      34.85,
+      "The equator is about 35 times this straight-line distance."
+    ],
+    [
+      "Tennis ball & basketball",
+      "Tennis ball",
+      "6.7 cm",
+      "Basketball",
+      "24 cm",
+      3.58,
+      "Typical basketball diameter is about 3.6 times a tennis ball."
+    ]
+  ]
+}
+</script><script>
+(function(){'use strict';var $=function(id){return document.getElementById(id)}, app=$('app'), main=$('main'), art=$('art'), credit=$('credit');var data=JSON.parse($('fallback').textContent), pending=null, weather=null, scene=0, elapsed=0, cycle=0, selection=0, reveal=false, serial=0;var names=['Daily dashboard','Curiosity channel','Quiz challenge','Story behind everything','Window to the world','Beyond Earth','Hyderabad sky','India sky','World sky','Scale of everything','This day in history · India','This day in history · World'],durations=[30,25,30,35,30,20,25,25,25,20,25,25], query=new URLSearchParams(location.search), preview=query.has('preview'), forced=Number(query.get('preview'));var colors=['radial-gradient(ellipse at 81% 18%,#304b48,#13252b 42%,#080d13 82%)','radial-gradient(ellipse at 85% 40%,#174e50,#122b36 42%,#080c13 83%)','radial-gradient(ellipse at 78% 20%,#40345e,#201c35 45%,#0b0b16 83%)','radial-gradient(ellipse at 82% 42%,#6a4b32,#302619 40%,#100d0a 80%)','radial-gradient(ellipse at 80% 10%,#4b666a,#142833 47%,#090e13 80%)'];var fmtDate=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',weekday:'long',day:'numeric',month:'long'}), fmtClock=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',hour12:true});function dayKey(){return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}function safeURL(s){try{var u=new URL(s);return u.protocol==='https:'?esc(u.href):''}catch(e){return ''}}function storeGet(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}function storeSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}function valid(d){return d&&typeof d.date==='string'&&['facts','stories','quizzes','places','words','wellness'].every(function(k){return Array.isArray(d[k])&&d[k].length>0})}var quizBank=data.quizzes.slice();function addMath(q,answer,wrong,why){var vals=[answer].concat(wrong).map(String);if(new Set(vals).size!==4)return;var shift=quizBank.length%4;vals=vals.slice(4-shift).concat(vals.slice(0,4-shift));quizBank.push({question:q,options:vals,answer:vals.indexOf(String(answer)),explanation:why})}for(var j=1;j<=80;j++){var p=100+j*10,r=5+(j%4)*5,a=p*(100-r)/100;addMath('A ₹'+p+' item is '+r+'% off. What is the sale price?',a,[a+10,a-10,p],p+' × '+(100-r)+'/100 = ₹'+a+'.');var n=j+8,b=2+j%5;addMath('Solve '+b+'x + 5 = '+(b*n+5)+'. What is x?',n,[n-2,n+1,n+3],'Subtract 5, then divide by '+b+'.');var k=3+j;addMath('What comes next? '+[k,k+3,k+8,k+15].join(', ')+', …',k+24,[k+22,k+23,k+26],'Differences are 3, 5, 7, then 9.');var w=4+j%12,l=12+j;addMath('A rectangle measures '+w+' cm by '+l+' cm. What is its area in cm²?',w*l,[2*(w+l),w*l+4,w*l-w],'Multiply length × width: '+w+' × '+l+'.');var speed=20+j*2,t=2+j%4;addMath('A vehicle covers '+(speed*t)+' km in '+t+' hours. Average speed in km/h?',speed,[speed+5,speed-5,speed+10],'Divide distance by time.')}var uniq={};quizBank=quizBank.filter(function(q){if(uniq[q.question])return false;uniq[q.question]=true;return true});var saved=storeGet('skyss-v2-data');if(valid(saved)&&saved.astronomy&&saved.history&&saved.space&&saved.date>=data.date)data=saved;weather=storeGet('skyss-weather');var seen=storeGet('skyss-v2-rotation');if(seen&&seen.date===data.date)selection=seen.next%data.facts.length;var quizStart=(storeGet('skyss-v2-quiz')||0)%quizBank.length;function item(k){if(k==='quizzes'){return quizBank[(Math.floor((Date.now()+19800000)/86400000)*13+quizStart+cycle)%quizBank.length]}var a=data[k];return a[(selection+cycle)%a.length]}function tag(s){return '<p class="tag">'+esc(s)+'</p>'}function source(x){return x.source?'<p class="source small"><a href="'+safeURL(x.source)+'">Source · Wikipedia</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a></p>':''}function photo(x){if(!x||!x.image||!safeURL(x.image))return;var id=serial,img=new Image();img.onload=function(){if(id!==serial)return;art.style.backgroundImage='url("'+img.src.replace(/"/g,'%22')+'")';art.classList.add('visible');app.classList.add('photo');credit.innerHTML='<a style="color:inherit" href="'+safeURL(x.image_source)+'">'+esc(x.image_credit||'Wikimedia Commons')+'</a>'+(x.image_license_url?' · <a style="color:inherit" href="'+safeURL(x.image_license_url)+'">Licence</a>':'')};img.src=x.image}function weatherName(c){if(c===0)return 'Clear sky';if(c<3)return 'Partly cloudy';if(c===3)return 'Overcast';if(c<50)return 'Fog';if(c<60)return 'Drizzle';if(c<70)return 'Rain';if(c<80)return 'Snow';if(c<90)return 'Showers';return 'Thunderstorms'}function weatherHTML(){if(!weather||!weather.current)return '<div class="weather-label">HYDERABAD</div><div class="temp">—°</div><div class="weather-detail">Weather temporarily unavailable</div>';var c=weather.current,d=weather.daily||{},stale=Date.now()-weather.fetched>3600000;return '<div class="weather-label">HYDERABAD · '+(stale?'LAST KNOWN':'CURRENT')+'</div><div class="temp">'+Math.round(c.temperature_2m)+'°</div><div class="weather-detail">'+esc(weatherName(c.weather_code))+' · Feels '+Math.round(c.apparent_temperature)+'°<br>Sunrise '+esc((d.sunrise||['—'])[0].split('T').pop())+' · Sunset '+esc((d.sunset||['—'])[0].split('T').pop())+'</div>'}function home(){var now=new Date(),hour=Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',hourCycle:'h23'}).format(now)), word=item('words'), today=dayKey(), event=(data.events||[]).find(function(e){return e.date>=today}), left=event?Math.round((Date.parse(event.date)-Date.parse(today))/86400000):0;return '<div class="home-top"><div><p class="greeting">Good '+(hour<12?'morning':hour<17?'afternoon':'evening')+'.</p><div class="clock" id="bigclock"></div><div class="date">'+esc(fmtDate.format(now))+'</div></div><div class="weather" id="weather">'+weatherHTML()+'</div></div><div class="tiles"><div class="tile">'+tag('Coming up')+'<strong>'+esc(event?event.name:'A new day')+'</strong><p>'+esc(event?(left===0?'Today':left+' days to go'):'Make it memorable.')+'</p></div><div class="tile">'+tag('A little better')+'<strong>'+esc(item('wellness'))+'</strong></div><div class="tile">'+tag('Word of the day')+'<strong>'+esc(word.word)+'</strong><p>'+esc(word.meaning)+'</p></div></div>'}function panel(label,x){if(!x)return tag(label)+'<h1>Awaiting verified data.</h1><p class="body">No current event available. The next successful cloud update will refresh this screen.</p>';return tag(label)+'<h1>'+esc(x.title)+'</h1><p class="body">'+esc(x.body)+'</p>'+(x.when?'<p class="eventtime">'+esc(x.when)+'</p>':'')+(x.source?'<p class="small source"><a href="'+safeURL(x.source)+'">'+esc(x.source_label||'Source')+'</a></p>':'')}function dated(x){return data.date===dayKey()?x:null}function scale(){var a=(data.scales||[["Earth & Jupiter","Earth","12,742 km","Jupiter","139,820 km",10.97,"Jupiter is about 11 Earths wide. Diameter comparison."],["Moon & Earth","Moon","3,475 km","Earth","12,742 km",3.67,"Earth is about 3.7 times wider than the Moon."],["Earth & Sun","Earth","12,742 km","Sun","1.39 million km",109,"About 109 Earth diameters fit across the Sun."],["Mars & Earth","Mars","6,779 km","Earth","12,742 km",1.88,"Earth is nearly twice Mars's diameter."],["Neptune & Jupiter","Neptune","49,244 km","Jupiter","139,820 km",2.84,"Jupiter is roughly 2.8 times Neptune's diameter."],["Human & blue whale","Human","1.7 m (example)","Blue whale","30 m (large adult)",17.65,"A large blue whale can be about 18 times a person's height."],["India & Earth circumference","Delhi–Mumbai","~1,150 km (straight line)","Earth equator","~40,075 km",34.85,"The equator is about 35 times this straight-line distance."],["Tennis ball & basketball","Tennis ball","6.7 cm","Basketball","24 cm",3.58,"Typical basketball diameter is about 3.6 times a tennis ball."]])[(selection+cycle)%(data.scales||[["Earth & Jupiter","Earth","12,742 km","Jupiter","139,820 km",10.97,"Jupiter is about 11 Earths wide. Diameter comparison."],["Moon & Earth","Moon","3,475 km","Earth","12,742 km",3.67,"Earth is about 3.7 times wider than the Moon."],["Earth & Sun","Earth","12,742 km","Sun","1.39 million km",109,"About 109 Earth diameters fit across the Sun."],["Mars & Earth","Mars","6,779 km","Earth","12,742 km",1.88,"Earth is nearly twice Mars's diameter."],["Neptune & Jupiter","Neptune","49,244 km","Jupiter","139,820 km",2.84,"Jupiter is roughly 2.8 times Neptune's diameter."],["Human & blue whale","Human","1.7 m (example)","Blue whale","30 m (large adult)",17.65,"A large blue whale can be about 18 times a person's height."],["India & Earth circumference","Delhi–Mumbai","~1,150 km (straight line)","Earth equator","~40,075 km",34.85,"The equator is about 35 times this straight-line distance."],["Tennis ball & basketball","Tennis ball","6.7 cm","Basketball","24 cm",3.58,"Typical basketball diameter is about 3.6 times a tennis ball."]]).length];return tag('The scale of everything / approximate')+'<h1>'+esc(a[0])+'</h1><div class="scalegrid"><div><div class="orb" style="width:'+Math.max(0.6,16/a[5])+'vw;height:'+Math.max(0.6,16/a[5])+'vw"></div><strong>'+esc(a[1])+'</strong><p>'+esc(a[2])+'</p></div><div><div class="orb bigorb"></div><strong>'+esc(a[3])+'</strong><p>'+esc(a[4])+'</p></div></div><p class="body">'+esc(a[6])+'</p><p class="small">Illustrative comparison · smaller marker enlarged if necessary</p>'}function render(){serial++;app.className=(scene===0?'home':scene===2?'quiz-mode':scene===4?'place-mode':'');app.style.background=colors[scene%colors.length];art.className='';art.style.backgroundImage='';credit.textContent='';main.className='main'+(scene===2?' quiz':scene===4?' place':'');var x;reveal=false;switch(scene){case 0:main.innerHTML=home();break;case 1:x=item('facts');main.innerHTML=tag('The curiosity channel / Nature & science')+'<h1>'+esc(x.title)+'</h1><p class="body">'+esc(x.body)+'</p>'+source(x);photo(x);break;case 2:x=item('quizzes');main.innerHTML=tag('Quiz challenge / Think it through')+'<h1>'+esc(x.question)+'</h1><div class="options">'+x.options.map(function(o,i){return '<div class="option" data-opt="'+i+'"><span>'+String.fromCharCode(65+i)+'</span>'+esc(o)+'</div>'}).join('')+'</div><div id="explanation" class="explanation"></div><div id="timer" class="timer">Answer in 20 seconds</div>';break;case 3:x=cycle%2===1&&data.on_this_day?data.on_this_day:item('stories');main.innerHTML=tag('The story behind everything')+'<h1>'+esc(x.title)+'</h1><p class="body">'+esc(x.body)+'</p>'+source(x);photo(x);break;case 4:x=item('places');main.innerHTML=tag('Window to the world / Explore')+'<h1>'+esc(x.title)+'</h1><p class="body">'+esc(x.body)+'</p>'+source(x);credit.textContent='Illustrative landscape until a licensed photograph is available';photo(x);break;case 5:x=(data.space||[{"title":"Light from the past.","body":"Looking at distant stars means looking back in time. Their light takes years to reach us.","topic":"Light-year","source":"https://science.nasa.gov/universe/"},{"title":"A galaxy of stars.","body":"The Milky Way contains hundreds of billions of stars, including our Sun.","topic":"Milky Way","source":"https://science.nasa.gov/universe/galaxies/"},{"title":"An ocean beneath ice.","body":"Jupiter's moon Europa is believed to contain a salty ocean beneath its icy crust.","topic":"Europa (moon)","source":"https://science.nasa.gov/jupiter/moons/europa/"}])[(selection+cycle)%(data.space||[{"title":"Light from the past.","body":"Looking at distant stars means looking back in time. Their light takes years to reach us.","topic":"Light-year","source":"https://science.nasa.gov/universe/"},{"title":"A galaxy of stars.","body":"The Milky Way contains hundreds of billions of stars, including our Sun.","topic":"Milky Way","source":"https://science.nasa.gov/universe/galaxies/"},{"title":"An ocean beneath ice.","body":"Jupiter's moon Europa is believed to contain a salty ocean beneath its icy crust.","topic":"Europa (moon)","source":"https://science.nasa.gov/jupiter/moons/europa/"}]).length];main.innerHTML=panel('Beyond Earth / Astronomy',x);photo(x);break;case 6:case 7:case 8:x=dated((data.astronomy||{})[['hyderabad','india','world'][scene-6]]);main.innerHTML=panel(names[scene]+' / Today or next event',x);break;case 9:main.innerHTML=scale();break;case 10:case 11:x=dated((data.history||{})[scene===10?'india':'world']);main.innerHTML=panel(names[scene],x);if(x)photo(x);break;}main.style.animation='none';void main.offsetWidth;main.style.animation='';$('section').textContent=('0'+(scene+1)).slice(-2)+' / '+names.length+'  ·  '+names[scene];$('dots').innerHTML=names.map(function(_,i){return '<div class="dot'+(i===scene?' on':'')+'"></div>'}).join('');$('freshness').textContent='CONTENT · '+data.date+(data.date<dayKey()?' · SAVED':'');clock();tickProgress();}function clock(){var t=fmtClock.format(new Date()),p=t.match(/^(.*?)(\s*[ap]m)$/i);$('topclock').textContent=t.toUpperCase();if($('bigclock'))$('bigclock').innerHTML=esc(p?p[1]:t)+'<small>'+esc(p?p[2].trim().toUpperCase():'')+'</small>';var hr=Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',hourCycle:'h23'}).format(new Date()));app.classList.toggle('night',hr>=22||hr<6)}function quizTick(){if(scene!==2)return;var x=item('quizzes'),t=$('timer');if(!t)return;if(elapsed>=20&&!reveal){reveal=true;main.querySelectorAll('.option').forEach(function(o,i){o.classList.add(i===x.answer?'correct':'incorrect')});$('explanation').textContent=x.explanation;t.textContent='ANSWER · '+x.options[x.answer]}else if(!reveal)t.textContent='Answer in '+Math.max(0,20-elapsed)+' seconds'}function tickProgress(){$('progress').style.width=Math.min(100,elapsed/durations[scene]*100)+'%'}function next(){scene=(scene+1)%names.length;if(scene===0){cycle++;storeSet('skyss-v2-quiz',(quizStart+cycle+1)%quizBank.length);if(pending){data=pending;pending=null;selection=0;cycle=0}storeSet('skyss-rotation',{date:data.date,next:(selection+cycle)%data.facts.length})}elapsed=0;render()}function load(){fetch('SKY-ss-v2-data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw Error('data');return r.json()}).then(function(d){if(!valid(d)||d.date<data.date||!d.astronomy||!d.history||!Array.isArray(d.space))return;storeSet('skyss-data',d);if(d.date!==data.date||d.generated_at!==data.generated_at){if(preview){data=d;render()}else pending=d}}).catch(function(){})}function loadWeather(){var u='https://api.open-meteo.com/v1/forecast?latitude=17.385&longitude=78.4867&current=temperature_2m,apparent_temperature,weather_code&daily=sunrise,sunset&timezone=Asia%2FKolkata&forecast_days=1';fetch(u).then(function(r){if(!r.ok)throw Error('weather');return r.json()}).then(function(w){if(!w.current||!Number.isFinite(w.current.temperature_2m))return;w.fetched=Date.now();weather=w;storeSet('skyss-weather',w);if($('weather'))$('weather').innerHTML=weatherHTML()}).catch(function(){})}if(preview&&forced>=0&&forced<names.length)scene=forced;render();if(!preview){storeSet('skyss-rotation',{date:data.date,next:(selection+1)%data.facts.length});setInterval(function(){elapsed++;clock();quizTick();tickProgress();if(elapsed>=durations[scene])next()},1000)}else{setInterval(clock,1000);window.skyPreview=function(n){scene=n%names.length;elapsed=0;render()};window.skyReveal=function(){elapsed=20;quizTick()}}load();loadWeather();setInterval(load,300000);setInterval(loadWeather,1800000);document.addEventListener('visibilitychange',function(){if(!document.hidden){load();loadWeather();clock()}});})();
+</script></body></html>
