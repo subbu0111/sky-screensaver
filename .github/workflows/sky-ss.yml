@@ -1,0 +1,67 @@
+name: SKY daily update and deploy
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 0,1,2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sky-ss.yml'
+      - 'scripts/sky_ss_update.py'
+      - 'SKY-ss.html'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: sky-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate and validate content, check live APIs
+        run: python scripts/sky_ss_update.py
+      - name: Preserve validated data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add SKY-ss-data.json
+          if ! git diff --cached --quiet; then
+            git commit -m "SKY: daily content refresh"
+            git push
+          fi
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p _sky_site
+          cp SKY-ss.html SKY-ss-data.json _sky_site/
+          printf '<meta http-equiv="refresh" content="0;url=SKY-ss.html">' > _sky_site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _sky_site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+      - name: Verify public HTML and JSON
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          base="${PAGE_URL%/}"
+          curl -fsSL --retry 5 --retry-all-errors "$base/SKY-ss.html" -o /tmp/sky.html
+          grep -q 'A LITTLE WONDER, EVERY DAY' /tmp/sky.html
+          curl -fsSL --retry 5 --retry-all-errors "$base/SKY-ss-data.json?run=$GITHUB_RUN_ID" -o /tmp/sky.json
+          python -c 'import json,datetime; d=json.load(open("/tmp/sky.json")); assert d["date"]==datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).date().isoformat(); assert all(d[k] for k in ("facts","stories","places","quizzes")); print(d["api_checks"])'
+          echo "Public HTML and daily JSON verified." >> "$GITHUB_STEP_SUMMARY"
