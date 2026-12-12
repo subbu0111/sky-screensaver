@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:55:45+05:30",
-  "run_id": "48991194882",
+  "generated_at": "2026-12-12T21:04:39+05:30",
+  "run_id": "48992035124",
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -23,6 +23,10 @@
       "status": "FAIL",
       "detail": "NASA APOD request failed"
     },
+    "NASA Webb archive image": {
+      "status": "PASS",
+      "detail": "Validated response"
+    },
     "Licensed image facts": {
       "status": "PASS",
       "detail": "Validated response"
@@ -34,10 +38,6 @@
     "Licensed image places": {
       "status": "FAIL",
       "detail": "No eligible data returned"
-    },
-    "Licensed image space": {
-      "status": "PASS",
-      "detail": "Validated response"
     }
   },
   "base_api_checks": {

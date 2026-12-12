@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:55:45+05:30",
+  "generated_at": "2026-12-12T21:04:39+05:30",
   "mode": "enriched",
   "facts": [
     {
@@ -695,14 +695,22 @@
   ],
   "space": [
     {
+      "title": "Cosmic Cliffs",
+      "body": "Webb's infrared vision reveals newborn stars behind the dust of the Carina Nebula, about 7,600 light-years away.",
+      "image": "https://cdn.esawebb.org/archives/images/screen/weic2205a.jpg",
+      "image_hd": "https://cdn.esawebb.org/archives/images/publicationjpg/weic2205a.jpg",
+      "image_credit": "NASA, ESA, CSA, STScI",
+      "image_source": "https://esawebb.org/images/weic2205a/",
+      "source": "https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/",
+      "source_label": "NASA Webb archive",
+      "image_date": "2022-07-12",
+      "nasa_feature": true
+    },
+    {
       "title": "Light from the past.",
       "body": "Looking at distant stars means looking back in time. Their light takes years to reach us.",
       "topic": "Light-year",
-      "source": "https://science.nasa.gov/universe/",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/He1523a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "ESO, European Southern Observatory · CC BY 4.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:He1523a.jpg",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+      "source": "https://science.nasa.gov/universe/"
     },
     {
       "title": "A galaxy of stars.",
@@ -838,7 +846,7 @@
       "Typical basketball diameter is about 3.6 times a tennis ball."
     ]
   ],
-  "weather_checked_at": "2026-12-12T20:55:18.015953+05:30",
+  "weather_checked_at": "2026-12-12T21:03:53.697677+05:30",
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -860,6 +868,10 @@
       "status": "FAIL",
       "detail": "NASA APOD request failed"
     },
+    "NASA Webb archive image": {
+      "status": "PASS",
+      "detail": "Validated response"
+    },
     "Licensed image facts": {
       "status": "PASS",
       "detail": "Validated response"
@@ -871,10 +883,6 @@
     "Licensed image places": {
       "status": "FAIL",
       "detail": "No eligible data returned"
-    },
-    "Licensed image space": {
-      "status": "PASS",
-      "detail": "Validated response"
     }
   }
 }
