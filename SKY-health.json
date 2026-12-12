@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:35:49+05:30",
+  "run_id": "48989261773",
+  "api_checks": {
+    "Astronomy Engine (Hyderabad, India, world)": {
+      "status": "PASS",
+      "detail": "Validated response"
+    },
+    "Historical events feed": {
+      "status": "PASS",
+      "detail": "Validated response"
+    },
+    "History india": {
+      "status": "UNAVAILABLE",
+      "detail": "Eligible same-date item only"
+    },
+    "History world": {
+      "status": "PASS",
+      "detail": "Eligible same-date item only"
+    },
+    "NASA APOD (reusable still image)": {
+      "status": "FAIL",
+      "detail": "NASA APOD request failed"
+    },
+    "Licensed image facts": {
+      "status": "PASS",
+      "detail": "Validated response"
+    },
+    "Licensed image stories": {
+      "status": "PASS",
+      "detail": "Validated response"
+    },
+    "Licensed image places": {
+      "status": "FAIL",
+      "detail": "No eligible data returned"
+    },
+    "Licensed image space": {
+      "status": "PASS",
+      "detail": "Validated response"
+    }
+  },
+  "base_api_checks": {
+    "Open-Meteo weather": {
+      "status": "PASS",
+      "detail": "Live response validated"
+    },
+    "MediaWiki article summary": {
+      "status": "PASS",
+      "detail": "Live response validated"
+    },
+    "Wikimedia licensed image": {
+      "status": "FAIL",
+      "detail": "No suitable licensed image returned"
+    },
+    "Wikimedia historical feed": {
+      "status": "PASS",
+      "detail": "Live response validated"
+    }
+  },
+  "quiz_curated": 44,
+  "schedule_ist": [
+    "06:00",
+    "07:00",
+    "08:00"
+  ],
+  "quality_gate": "PASS",
+  "note": "Generation status; public deployment is verified separately in Actions."
+}
