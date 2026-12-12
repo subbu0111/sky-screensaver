@@ -9,6 +9,10 @@ on:
       - '.github/workflows/sky-ss.yml'
       - 'scripts/sky_ss_update.py'
       - 'SKY-ss.html'
+      - 'SKY-ss-v2.html'
+      - 'SKY-health.html'
+      - 'scripts/sky_ss_v2_update.py'
+      - 'scripts/sky_v2_smoke.cjs'
 permissions:
   contents: write
   pages: write
@@ -19,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,11 +31,20 @@ jobs:
           python-version: '3.12'
       - name: Generate and validate content, check live APIs
         run: python scripts/sky_ss_update.py
+      - name: Install astronomy and browser test dependencies
+        run: |
+          python -m pip install astronomy-engine==2.1.19
+          npm install --no-save playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Generate and validate V2 astronomy and history
+        run: python scripts/sky_ss_v2_update.py
+      - name: Render and validate V1 and V2 before publication
+        run: node scripts/sky_v2_smoke.cjs
       - name: Preserve validated data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add SKY-ss-data.json
+          git add SKY-ss-data.json SKY-ss-v2-data.json SKY-health.json
           if ! git diff --cached --quiet; then
             git commit -m "SKY: daily content refresh"
             git push
@@ -39,7 +52,7 @@ jobs:
       - name: Prepare Pages artifact
         run: |
           mkdir -p _sky_site
-          cp SKY-ss.html SKY-ss-data.json _sky_site/
+          cp SKY-ss.html SKY-ss-data.json SKY-ss-v2.html SKY-ss-v2-data.json SKY-health.html SKY-health.json _sky_site/
           printf '<meta http-equiv="refresh" content="0;url=SKY-ss.html">' > _sky_site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
@@ -64,4 +77,10 @@ jobs:
           grep -q 'A LITTLE WONDER, EVERY DAY' /tmp/sky.html
           curl -fsSL --retry 5 --retry-all-errors "$base/SKY-ss-data.json?run=$GITHUB_RUN_ID" -o /tmp/sky.json
           python -c 'import json,datetime; d=json.load(open("/tmp/sky.json")); assert d["date"]==datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).date().isoformat(); assert all(d[k] for k in ("facts","stories","places","quizzes")); print(d["api_checks"])'
+          curl -fsSL --retry 5 --retry-all-errors "$base/SKY-ss-v2.html?run=$GITHUB_RUN_ID" -o /tmp/sky-v2.html
+          grep -q "Beyond Earth" /tmp/sky-v2.html
+          curl -fsSL --retry 5 --retry-all-errors "$base/SKY-ss-v2-data.json?run=$GITHUB_RUN_ID" -o /tmp/sky-v2.json
+          curl -fsSL --retry 5 --retry-all-errors "$base/SKY-health.html?run=$GITHUB_RUN_ID" -o /tmp/sky-health.html
+          curl -fsSL --retry 5 --retry-all-errors "$base/SKY-health.json?run=$GITHUB_RUN_ID" -o /tmp/sky-health.json
+          python -c 'import json,os; d=json.load(open("/tmp/sky-v2.json")); h=json.load(open("/tmp/sky-health.json")); assert all(d["astronomy"][k]["when"] for k in ("hyderabad","india","world")); assert h["run_id"]==os.environ["GITHUB_RUN_ID"]; assert h["quality_gate"]=="PASS"; print(d["api_checks"])'
           echo "Public HTML and daily JSON verified." >> "$GITHUB_STEP_SUMMARY"
