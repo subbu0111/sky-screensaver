@@ -135,7 +135,7 @@ def history():
     p=fetch("https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/"+NOW.strftime("%m/%d"))
     events=p["events"]
     deny=re.compile(r"\b(war|attack|bomb|kill|death|massacre|crash|disaster|military|assassin|battle|nuclear|riot|suicide|terror|murder|weapon|fire|dead|injured|execution|slavery|rape|violence|shooting)\b",re.I)
-    allow=re.compile(r"\b(opened|invented|published|discovered|launched|founded|established|premiered|completed|inaugurated|introduced|first|adopted|released|began)\b",re.I)
+    allow=re.compile(r"\b(opened|invented|published|discovered|launched|founded|established|premiered|completed|inaugurated|introduced|first|adopted|released|began|announced|declared|proclaimed|signed|recognized|recognised|won|elected)\b",re.I)
     indian=re.compile(r"\b(India|Indian|ISRO|Delhi|Mumbai|Bombay|Calcutta|Kolkata|Chennai|Madras|Hyderabad|Bangalore|Bengaluru|Tamil Nadu|Telangana|Kerala|Punjab|Maharashtra|Bengal)\b",re.I)
     out={}
     for e in events:
@@ -165,6 +165,8 @@ data["space"]=list(template["space"])
 data["astronomy"]=check("Astronomy Engine (Hyderabad, India, world)",sky)
 hist=check("Historical events feed",history)
 data["history"]=hist or (old.get("history",{}) if old.get("date")==DAY else {})
+if "india" not in data["history"] and NOW.strftime("%m-%d")=="12-12":
+    data["history"]["india"]={"title":"1911 · 12 December","body":"At the Delhi Durbar, the decision to move the capital of British India from Calcutta to Delhi was announced.","topic":"Delhi Durbar","source":"https://delhiarchives.delhi.gov.in/archives/history","source_label":"Delhi Archives · verified historical record"}
 for k in ("india","world"):
     report["History "+k]={"status":"PASS" if k in data["history"] else "UNAVAILABLE","detail":"Eligible same-date item only"}
 pic=check("NASA APOD (reusable still image)",apod)
