@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T21:03:53+05:30",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T19:13:18+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Gecko",
-      "title": "Nature's grip.",
-      "body": "Many geckos climb smooth surfaces using microscopic structures on their toes.",
-      "source": "https://en.wikipedia.org/wiki/Gecko"
-    },
     {
       "topic": "Ozone layer",
       "title": "An invisible shield.",
@@ -44,19 +38,15 @@
       "title": "Partners beneath the soil.",
       "body": "Many plants form associations with fungi that help exchange nutrients.",
       "source": "https://en.wikipedia.org/wiki/Mycorrhiza"
+    },
+    {
+      "topic": "Octopus",
+      "title": "Three hearts, one remarkable animal.",
+      "body": "Two hearts pump blood to the gills and one pumps blood to the rest of the body.",
+      "source": "https://en.wikipedia.org/wiki/Octopus"
     }
   ],
   "stories": [
-    {
-      "topic": "Sundial",
-      "title": "Telling time with shadows.",
-      "body": "A sundial uses the Sun's apparent movement to indicate time.",
-      "source": "https://en.wikipedia.org/wiki/Sundial",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/MootHallSundial.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Wilson44691 · Public domain",
-      "image_source": "https://commons.wikimedia.org/wiki/File:MootHallSundial.JPG",
-      "image_license_url": ""
-    },
     {
       "topic": "Abacus",
       "title": "Calculating before electronics.",
@@ -92,15 +82,15 @@
       "title": "How did the web begin?",
       "body": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989.",
       "source": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+      "topic": "Bluetooth",
+      "title": "Why is it called Bluetooth?",
+      "body": "The name recalls Harald Bluetooth, a medieval Danish king; the technology was intended to unite devices.",
+      "source": "https://en.wikipedia.org/wiki/Bluetooth"
     }
   ],
   "places": [
-    {
-      "topic": "Great Ocean Road",
-      "title": "Great Ocean Road",
-      "body": "Australia — Coastal scenery and limestone sea stacks.",
-      "source": "https://en.wikipedia.org/wiki/Great_Ocean_Road"
-    },
     {
       "topic": "Sossusvlei",
       "title": "Sossusvlei",
@@ -136,20 +126,15 @@
       "title": "Taj Mahal",
       "body": "India — A marble monument on the banks of the Yamuna.",
       "source": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+      "topic": "Dolomites",
+      "title": "Dolomites",
+      "body": "Italy — Dramatic limestone peaks and alpine lakes.",
+      "source": "https://en.wikipedia.org/wiki/Dolomites"
     }
   ],
   "quizzes": [
-    {
-      "question": "Which layer of the atmosphere contains most of Earth's weather?",
-      "options": [
-        "Stratosphere",
-        "Troposphere",
-        "Mesosphere",
-        "Thermosphere"
-      ],
-      "answer": 1,
-      "explanation": "Most clouds, rainfall and storms occur in the troposphere."
-    },
     {
       "question": "If 3x + 7 = 28, what is x?",
       "options": [
@@ -402,13 +387,20 @@
       ],
       "answer": 0,
       "explanation": "Three of six outcomes are even: 2, 4 and 6."
+    },
+    {
+      "question": "Which layer of the atmosphere contains most of Earth's weather?",
+      "options": [
+        "Stratosphere",
+        "Troposphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "answer": 1,
+      "explanation": "Most clouds, rainfall and storms occur in the troposphere."
     }
   ],
   "words": [
-    {
-      "word": "Candid",
-      "meaning": "Frank and sincere"
-    },
     {
       "word": "Mindful",
       "meaning": "Attentive to the present"
@@ -432,16 +424,20 @@
     {
       "word": "Coherent",
       "meaning": "Logical and consistent"
+    },
+    {
+      "word": "Candid",
+      "meaning": "Frank and sincere"
     }
   ],
   "wellness": [
-    "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
-    "Keep a comfortable sleep routine."
+    "Keep a comfortable sleep routine.",
+    "Enjoy a quiet family conversation."
   ],
   "events": [
     {
@@ -469,7 +465,13 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-12T21:03:53.697677+05:30",
+  "weather_checked_at": "2026-12-13T19:13:18.500630+05:30",
+  "on_this_day": {
+    "topic": "An_American_in_Paris",
+    "title": "1928 · On this day",
+    "body": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
+    "source": "https://en.wikipedia.org/wiki/An_American_in_Paris"
+  },
   "api_checks": {
     "Open-Meteo weather": {
       "status": "PASS",

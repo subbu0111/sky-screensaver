@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T21:04:39+05:30",
-  "run_id": "48992035124",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T19:14:01+05:30",
+  "run_id": "49116957949",
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -12,7 +12,7 @@
       "detail": "Validated response"
     },
     "History india": {
-      "status": "PASS",
+      "status": "UNAVAILABLE",
       "detail": "Eligible same-date item only"
     },
     "History world": {
@@ -36,8 +36,8 @@
       "detail": "Validated response"
     },
     "Licensed image places": {
-      "status": "FAIL",
-      "detail": "No eligible data returned"
+      "status": "PASS",
+      "detail": "Validated response"
     }
   },
   "base_api_checks": {

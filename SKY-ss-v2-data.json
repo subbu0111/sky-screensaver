@@ -1,23 +1,17 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T21:04:39+05:30",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T19:14:01+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Gecko",
-      "title": "Nature's grip.",
-      "body": "Many geckos climb smooth surfaces using microscopic structures on their toes.",
-      "source": "https://en.wikipedia.org/wiki/Gecko",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/LizardFemoralPoresRooij.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Nelly de Rooij · Public domain",
-      "image_source": "https://commons.wikimedia.org/wiki/File:LizardFemoralPoresRooij.png",
-      "image_license_url": ""
-    },
     {
       "topic": "Ozone layer",
       "title": "An invisible shield.",
       "body": "Stratospheric ozone absorbs much of the Sun's harmful ultraviolet radiation.",
-      "source": "https://en.wikipedia.org/wiki/Ozone_layer"
+      "source": "https://en.wikipedia.org/wiki/Ozone_layer",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/TOMS_Global_Ozone_65N-65S.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "NASA · Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:TOMS_Global_Ozone_65N-65S.png",
+      "image_license_url": ""
     },
     {
       "topic": "Drosera",
@@ -48,24 +42,24 @@
       "title": "Partners beneath the soil.",
       "body": "Many plants form associations with fungi that help exchange nutrients.",
       "source": "https://en.wikipedia.org/wiki/Mycorrhiza"
+    },
+    {
+      "topic": "Octopus",
+      "title": "Three hearts, one remarkable animal.",
+      "body": "Two hearts pump blood to the gills and one pumps blood to the rest of the body.",
+      "source": "https://en.wikipedia.org/wiki/Octopus"
     }
   ],
   "stories": [
     {
-      "topic": "Sundial",
-      "title": "Telling time with shadows.",
-      "body": "A sundial uses the Sun's apparent movement to indicate time.",
-      "source": "https://en.wikipedia.org/wiki/Sundial",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/MootHallSundial.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Wilson44691 · Public domain",
-      "image_source": "https://commons.wikimedia.org/wiki/File:MootHallSundial.JPG",
-      "image_license_url": ""
-    },
-    {
       "topic": "Abacus",
       "title": "Calculating before electronics.",
       "body": "An abacus uses movable counters to represent numbers.",
-      "source": "https://en.wikipedia.org/wiki/Abacus"
+      "source": "https://en.wikipedia.org/wiki/Abacus",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Quipu_MKL_Bd._13_1890_%28128905524%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Unknown authorUnknown author · Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Quipu_MKL_Bd._13_1890_(128905524).jpg",
+      "image_license_url": ""
     },
     {
       "topic": "Jacquard machine",
@@ -96,20 +90,24 @@
       "title": "How did the web begin?",
       "body": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989.",
       "source": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+      "topic": "Bluetooth",
+      "title": "Why is it called Bluetooth?",
+      "body": "The name recalls Harald Bluetooth, a medieval Danish king; the technology was intended to unite devices.",
+      "source": "https://en.wikipedia.org/wiki/Bluetooth"
     }
   ],
   "places": [
     {
-      "topic": "Great Ocean Road",
-      "title": "Great Ocean Road",
-      "body": "Australia — Coastal scenery and limestone sea stacks.",
-      "source": "https://en.wikipedia.org/wiki/Great_Ocean_Road"
-    },
-    {
       "topic": "Sossusvlei",
       "title": "Sossusvlei",
       "body": "Namibia — Towering dunes in the Namib Desert.",
-      "source": "https://en.wikipedia.org/wiki/Sossusvlei"
+      "source": "https://en.wikipedia.org/wiki/Sossusvlei",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/28_Abgestorbene_B%C3%A4ume_im_Dead_Vlei_in_der_Namib-W%C3%BCste%2C_fotografiert_1997.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Desertman · CC BY-SA 3.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:28_Abgestorbene_B%C3%A4ume_im_Dead_Vlei_in_der_Namib-W%C3%BCste,_fotografiert_1997.jpg",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "topic": "Lofoten",
@@ -140,6 +138,12 @@
       "title": "Taj Mahal",
       "body": "India — A marble monument on the banks of the Yamuna.",
       "source": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+      "topic": "Dolomites",
+      "title": "Dolomites",
+      "body": "Italy — Dramatic limestone peaks and alpine lakes.",
+      "source": "https://en.wikipedia.org/wiki/Dolomites"
     }
   ],
   "quizzes": [
@@ -630,10 +634,6 @@
   ],
   "words": [
     {
-      "word": "Candid",
-      "meaning": "Frank and sincere"
-    },
-    {
       "word": "Mindful",
       "meaning": "Attentive to the present"
     },
@@ -656,16 +656,20 @@
     {
       "word": "Coherent",
       "meaning": "Logical and consistent"
+    },
+    {
+      "word": "Candid",
+      "meaning": "Frank and sincere"
     }
   ],
   "wellness": [
-    "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
-    "Keep a comfortable sleep routine."
+    "Keep a comfortable sleep routine.",
+    "Enjoy a quiet family conversation."
   ],
   "events": [
     {
@@ -728,7 +732,7 @@
   "astronomy": {
     "hyderabad": {
       "title": "Hyderabad tonight",
-      "body": "8 PM IST: Saturn 71° high, SW. Moonrise 12 Dec 2026, 09:09 AM IST; moonset 12 Dec 2026, 08:29 PM IST. Clear skies required.",
+      "body": "8 PM IST: Saturn 71° high, SW. Moonrise 13 Dec 2026, 09:50 AM IST; moonset 13 Dec 2026, 09:20 PM IST. Clear skies required.",
       "when": "Next lunar phase · First quarter Moon · 17 Dec 2026, 11:13 AM IST",
       "source": "https://github.com/cosinekitty/astronomy",
       "source_label": "Astronomy Engine · computed horizon positions"
@@ -750,25 +754,14 @@
   },
   "history": {
     "world": {
-      "title": "2021 · 12 December",
-      "body": "Dutch Formula One racing driver Max Verstappen wins the controversial 2021 Abu Dhabi Grand Prix, beating seven-time World Champion Lewis Hamilton to become the first Formula One World Champion to come from the Netherlands.",
-      "topic": "Formula_One",
-      "source": "https://en.wikipedia.org/wiki/Formula_One",
+      "title": "2007 · 13 December",
+      "body": "The Treaty of Lisbon is signed by the EU member states to amend both the Treaty of Rome and the Maastricht Treaty which together form the constitutional basis of the EU. The Treaty of Lisbon is effective from 1 December 2009.",
+      "topic": "Treaty_of_Lisbon",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Lisbon",
       "source_label": "Wikipedia · On this day · CC BY-SA",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bernie_Ecclestone_2012_Bahrain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Ryan Bayona · CC BY 2.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Bernie_Ecclestone_2012_Bahrain.jpg",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0"
-    },
-    "india": {
-      "title": "1911 · 12 December",
-      "body": "At the Delhi Durbar, the decision to move the capital of British India from Calcutta to Delhi was announced.",
-      "topic": "Delhi Durbar",
-      "source": "https://delhiarchives.delhi.gov.in/archives/history",
-      "source_label": "Delhi Archives · verified historical record",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Delhi_Durbar%2C_1911.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Unknown photographer · Public domain",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Delhi_Durbar,_1911.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Angela_Merkel_und_Jos%C3%A9_Barroso_vor_dem_Brandenburger_Tor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "User:EFischer · Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_und_Jos%C3%A9_Barroso_vor_dem_Brandenburger_Tor.jpg",
       "image_license_url": ""
     }
   },
@@ -846,7 +839,13 @@
       "Typical basketball diameter is about 3.6 times a tennis ball."
     ]
   ],
-  "weather_checked_at": "2026-12-12T21:03:53.697677+05:30",
+  "weather_checked_at": "2026-12-13T19:13:18.500630+05:30",
+  "on_this_day": {
+    "topic": "An_American_in_Paris",
+    "title": "1928 · On this day",
+    "body": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
+    "source": "https://en.wikipedia.org/wiki/An_American_in_Paris"
+  },
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -857,7 +856,7 @@
       "detail": "Validated response"
     },
     "History india": {
-      "status": "PASS",
+      "status": "UNAVAILABLE",
       "detail": "Eligible same-date item only"
     },
     "History world": {
@@ -881,8 +880,8 @@
       "detail": "Validated response"
     },
     "Licensed image places": {
-      "status": "FAIL",
-      "detail": "No eligible data returned"
+      "status": "PASS",
+      "detail": "Validated response"
     }
   }
 }
