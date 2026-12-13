@@ -167,9 +167,36 @@ def history():
         topic=pages[0]["title"]
         out[k]=dict(title=str(e["year"])+" · "+NOW.strftime("%d %B"),body=body,topic=topic,source=source(topic),source_label="Wikipedia · On this day · CC BY-SA")
     return out
+def daily_quizzes():
+    # Stable across retries on the same IST date; fresh mathematical values daily.
+    import random
+    rng=random.Random(NOW.date().toordinal())
+    curated=list(template["quizzes"])
+    generated=[]
+    def add(question,answer,distractors,explanation):
+        opts=[str(answer)]+[str(v) for v in distractors]
+        if len(set(opts))!=4:return
+        rng.shuffle(opts)
+        generated.append(dict(question=question,options=opts,answer=opts.index(str(answer)),explanation=explanation,category="math"))
+    for i in range(12):
+        price=20*rng.randint(20,125); pct=rng.choice([5,10,15,20,25,30])
+        ans=price*(100-pct)//100
+        add(f"A ₹{price} item is {pct}% off. What is the sale price?",f"₹{ans}",[f"₹{ans+20}",f"₹{ans-20}",f"₹{price}"],f"Multiply ₹{price} by {100-pct}/100 to get ₹{ans}.")
+        n=rng.randint(5,35); b=rng.randint(2,9); c=rng.randint(2,19)
+        add(f"Solve {b}x + {c} = {b*n+c}. What is x?",n,[n-2,n+1,n+3],f"Subtract {c}, then divide by {b} to get {n}.")
+        w=rng.randint(4,18); l=rng.randint(20,45)
+        add(f"A rectangle is {w} cm wide and {l} cm long. What is its area in cm²?",w*l,[w*l+4,w*l-w,w*l+l],f"Area = {w} × {l} = {w*l} cm².")
+        start=rng.randint(3,90); step=rng.randint(2,12)
+        seq=[start+j*step+j*(j-1) for j in range(5)]
+        add("What comes next? "+", ".join(map(str,seq[:4]))+", …",seq[4],[seq[4]-2,seq[4]+2,seq[4]+4],f"The gaps grow by 2 each time; the next gap is {seq[4]-seq[3]}.")
+        speed=rng.randint(25,95); t=rng.randint(2,6)
+        add(f"A vehicle travels {speed*t} km in {t} hours. Average speed in km/h?",speed,[speed-5,speed+5,speed+10],f"Distance ÷ time = {speed*t} ÷ {t} = {speed} km/h.")
+    unique={q["question"]:q for q in curated+generated}
+    return list(unique.values())
 def validate(d):
     assert d["date"]==DAY and all(d[k] for k in ("facts","stories","places","quizzes","words","wellness","space","scales"))
     assert len(d["scales"])>=5
+    assert len(d["quizzes"])>=90 and len({q["question"] for q in d["quizzes"]})==len(d["quizzes"])
     for q in d["quizzes"]:
         assert 0<=q["answer"]<4 and len(q["options"])==4 and len(set(q["options"]))==4 and q["explanation"]
     for k in ("hyderabad","india","world"):assert all(d["astronomy"][k].get(n) for n in ("title","body","when","source"))
@@ -179,7 +206,7 @@ def validate(d):
             if x.get("image"):assert x.get("image_credit") and x["image"].startswith("https://")
 def atomic(p,d):
     t=p.with_suffix(".tmp");t.write_text(json.dumps(d,indent=2,ensure_ascii=False)+"\n");t.replace(p)
-data={**template,**base,"date":DAY,"generated_at":NOW.isoformat(timespec="seconds"),"scales":template["scales"],"quizzes":template["quizzes"]}
+data={**template,**base,"date":DAY,"generated_at":NOW.isoformat(timespec="seconds"),"scales":template["scales"],"quizzes":daily_quizzes(),"quiz_date":DAY}
 data["space"]=list(template["space"])
 # Astronomy calculations are mandatory: preserve the previous publication if they fail.
 data["astronomy"]=check("Astronomy Engine (Hyderabad, India, world)",sky)
@@ -213,7 +240,7 @@ for x in data["history"].values():
 validate(data)
 data["api_checks"]=report
 atomic(OUT,data)
-atomic(HEALTH,{"date":DAY,"generated_at":data["generated_at"],"run_id":os.getenv("GITHUB_RUN_ID","local"),"api_checks":report,"base_api_checks":base.get("api_checks",{}),"quiz_curated":len(template["quizzes"]),"schedule_ist":["06:00","07:00","08:00"],"quality_gate":"PASS","note":"Generation status; public deployment is verified separately in Actions."})
+atomic(HEALTH,{"date":DAY,"generated_at":data["generated_at"],"run_id":os.getenv("GITHUB_RUN_ID","local"),"api_checks":report,"base_api_checks":base.get("api_checks",{}),"quiz_curated":len(template["quizzes"]),"quiz_total":len(data["quizzes"]),"quiz_date":DAY,"schedule_ist":["06:00","07:00","08:00"],"quality_gate":"PASS","note":"Generation status; public deployment is verified separately in Actions."})
 print(json.dumps(report,indent=2))
 if os.getenv("GITHUB_STEP_SUMMARY"):
     with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
