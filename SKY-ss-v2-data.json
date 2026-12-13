@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T19:14:01+05:30",
+  "generated_at": "2026-12-13T20:04:15+05:30",
   "mode": "enriched",
   "facts": [
     {
@@ -630,6 +630,1254 @@
       ],
       "answer": 3,
       "explanation": "The magnetized needle aligns with the local magnetic field."
+    },
+    {
+      "question": "Why do stars twinkle more than planets?",
+      "options": [
+        "Air turbulence bends starlight",
+        "Stars switch off briefly",
+        "Planets make their own light",
+        "The Moon blocks stars"
+      ],
+      "answer": 0,
+      "explanation": "Moving air layers bend light from distant point-like stars.",
+      "category": "space"
+    },
+    {
+      "question": "Which spacecraft made India's first successful soft landing near the Moon's south pole?",
+      "options": [
+        "Aditya-L1",
+        "Chandrayaan-3",
+        "Chandrayaan-1",
+        "Mangalyaan"
+      ],
+      "answer": 1,
+      "explanation": "Chandrayaan-3 landed in August 2023.",
+      "category": "space"
+    },
+    {
+      "question": "Which planet has the shortest orbital period around the Sun?",
+      "options": [
+        "Earth",
+        "Mars",
+        "Mercury",
+        "Venus"
+      ],
+      "answer": 2,
+      "explanation": "Mercury completes its orbit in about 88 Earth days.",
+      "category": "space"
+    },
+    {
+      "question": "What powers the Sun's light and heat?",
+      "options": [
+        "Burning oxygen",
+        "Nuclear fission",
+        "Chemical batteries",
+        "Nuclear fusion"
+      ],
+      "answer": 3,
+      "explanation": "Hydrogen nuclei fuse to form helium in the Sun's core.",
+      "category": "space"
+    },
+    {
+      "question": "Why are craters common on the Moon?",
+      "options": [
+        "Little atmosphere and erosion",
+        "Frequent rainfall",
+        "Strong ocean currents",
+        "Active forests"
+      ],
+      "answer": 0,
+      "explanation": "Impacts leave long-lasting marks without significant weathering.",
+      "category": "space"
+    },
+    {
+      "question": "What is a light-year a measure of?",
+      "options": [
+        "Temperature",
+        "Distance",
+        "Time",
+        "Brightness"
+      ],
+      "answer": 1,
+      "explanation": "It is the distance light travels in one year.",
+      "category": "space"
+    },
+    {
+      "question": "What is the main purpose of a telescope's larger aperture?",
+      "options": [
+        "Increase Earth's rotation",
+        "Cool the stars",
+        "Collect more light",
+        "Make gravity stronger"
+      ],
+      "answer": 2,
+      "explanation": "A larger opening gathers more light from faint objects.",
+      "category": "space"
+    },
+    {
+      "question": "Which galaxy contains our Solar System?",
+      "options": [
+        "Andromeda",
+        "Triangulum",
+        "Whirlpool",
+        "Milky Way"
+      ],
+      "answer": 3,
+      "explanation": "Our Sun is one of the stars in the Milky Way.",
+      "category": "space"
+    },
+    {
+      "question": "Which part of a plant primarily absorbs water from soil?",
+      "options": [
+        "Roots",
+        "Flowers",
+        "Fruit",
+        "Leaves"
+      ],
+      "answer": 0,
+      "explanation": "Root hairs help absorb water and dissolved minerals.",
+      "category": "science"
+    },
+    {
+      "question": "Why does sweating cool the body?",
+      "options": [
+        "Sweat reflects gravity",
+        "Evaporation removes heat",
+        "Sweat creates ice",
+        "Sweat stops blood flow"
+      ],
+      "answer": 1,
+      "explanation": "Evaporating water takes heat from the skin.",
+      "category": "science"
+    },
+    {
+      "question": "Which substance turns blue litmus paper red?",
+      "options": [
+        "Baking soda solution",
+        "Distilled water",
+        "Lemon juice",
+        "Soap solution"
+      ],
+      "answer": 2,
+      "explanation": "Lemon juice contains citric acid.",
+      "category": "science"
+    },
+    {
+      "question": "Which organ filters waste from the blood to form urine?",
+      "options": [
+        "Stomach",
+        "Heart",
+        "Pancreas",
+        "Kidney"
+      ],
+      "answer": 3,
+      "explanation": "The kidneys filter blood and regulate water and salts.",
+      "category": "science"
+    },
+    {
+      "question": "What type of energy is stored in a stretched rubber band?",
+      "options": [
+        "Elastic potential energy",
+        "Light energy",
+        "Sound energy",
+        "Nuclear energy"
+      ],
+      "answer": 0,
+      "explanation": "Stretching stores energy that can be released as motion.",
+      "category": "science"
+    },
+    {
+      "question": "Which process turns water vapour into liquid droplets?",
+      "options": [
+        "Sublimation",
+        "Condensation",
+        "Evaporation",
+        "Melting"
+      ],
+      "answer": 1,
+      "explanation": "Cooling water vapour can cause it to condense.",
+      "category": "science"
+    },
+    {
+      "question": "Why is a pressure cooker able to cook food faster?",
+      "options": [
+        "Water freezes inside it",
+        "Pressure removes all minerals",
+        "Water boils at a higher temperature",
+        "Food becomes lighter"
+      ],
+      "answer": 2,
+      "explanation": "Higher pressure raises the boiling temperature of water.",
+      "category": "science"
+    },
+    {
+      "question": "Which organisms make their own food using sunlight?",
+      "options": [
+        "Most fungi",
+        "Earthworms",
+        "Humans",
+        "Green plants"
+      ],
+      "answer": 3,
+      "explanation": "Green plants use photosynthesis to make sugars.",
+      "category": "science"
+    },
+    {
+      "question": "What does the ozone layer mainly absorb?",
+      "options": [
+        "Ultraviolet radiation",
+        "Radio waves",
+        "Sound waves",
+        "Visible green light"
+      ],
+      "answer": 0,
+      "explanation": "Stratospheric ozone absorbs much of the Sun's ultraviolet radiation.",
+      "category": "science"
+    },
+    {
+      "question": "Which material is usually a good thermal insulator?",
+      "options": [
+        "Steel",
+        "Dry wool",
+        "Copper",
+        "Aluminium"
+      ],
+      "answer": 1,
+      "explanation": "Wool traps air, which reduces heat transfer.",
+      "category": "science"
+    },
+    {
+      "question": "Which animal group has feathers?",
+      "options": [
+        "Amphibians",
+        "Mammals",
+        "Birds",
+        "Reptiles"
+      ],
+      "answer": 2,
+      "explanation": "Feathers are a characteristic feature of living birds.",
+      "category": "science"
+    },
+    {
+      "question": "Which organ pumps blood around the human body?",
+      "options": [
+        "Liver",
+        "Lungs",
+        "Brain",
+        "Heart"
+      ],
+      "answer": 3,
+      "explanation": "The heart's muscular chambers pump blood through vessels.",
+      "category": "science"
+    },
+    {
+      "question": "Which gas makes up the largest part of Earth's atmosphere?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "answer": 0,
+      "explanation": "Nitrogen makes up about 78% of dry air.",
+      "category": "science"
+    },
+    {
+      "question": "How does a magnifying glass enlarge an object's appearance?",
+      "options": [
+        "It blocks all light",
+        "It refracts light through a convex lens",
+        "It absorbs sound",
+        "It creates extra matter"
+      ],
+      "answer": 1,
+      "explanation": "A convex lens can form an enlarged virtual image.",
+      "category": "science"
+    },
+    {
+      "question": "Which type of rock forms when molten rock cools?",
+      "options": [
+        "Metamorphic",
+        "Limestone only",
+        "Igneous",
+        "Sedimentary"
+      ],
+      "answer": 2,
+      "explanation": "Cooling magma or lava forms igneous rock.",
+      "category": "geography"
+    },
+    {
+      "question": "Which country lies directly south of India across the Palk Strait?",
+      "options": [
+        "Nepal",
+        "Bhutan",
+        "Maldives",
+        "Sri Lanka"
+      ],
+      "answer": 3,
+      "explanation": "The Palk Strait separates Tamil Nadu and Sri Lanka.",
+      "category": "geography"
+    },
+    {
+      "question": "Which Indian state contains the Kaziranga National Park?",
+      "options": [
+        "Assam",
+        "Kerala",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "answer": 0,
+      "explanation": "Kaziranga in Assam is famous for one-horned rhinoceroses.",
+      "category": "geography"
+    },
+    {
+      "question": "Which mountain range separates much of Europe and Asia?",
+      "options": [
+        "Alps",
+        "Ural Mountains",
+        "Andes",
+        "Rockies"
+      ],
+      "answer": 1,
+      "explanation": "The Urals form part of the conventional continental boundary.",
+      "category": "geography"
+    },
+    {
+      "question": "What does a map's contour line connect?",
+      "options": [
+        "Cities of equal population",
+        "Rivers of equal length",
+        "Places of equal elevation",
+        "Places of equal temperature"
+      ],
+      "answer": 2,
+      "explanation": "Contour lines show points at the same height.",
+      "category": "geography"
+    },
+    {
+      "question": "Which ocean is the largest by area?",
+      "options": [
+        "Atlantic",
+        "Indian",
+        "Arctic",
+        "Pacific"
+      ],
+      "answer": 3,
+      "explanation": "The Pacific covers more area than any other ocean.",
+      "category": "geography"
+    },
+    {
+      "question": "Which Indian city is known for the Charminar?",
+      "options": [
+        "Hyderabad",
+        "Jaipur",
+        "Lucknow",
+        "Pune"
+      ],
+      "answer": 0,
+      "explanation": "The Charminar was built in Hyderabad in 1591.",
+      "category": "india"
+    },
+    {
+      "question": "Which river flows through Delhi?",
+      "options": [
+        "Godavari",
+        "Yamuna",
+        "Narmada",
+        "Kaveri"
+      ],
+      "answer": 1,
+      "explanation": "The Yamuna flows alongside Delhi.",
+      "category": "india"
+    },
+    {
+      "question": "Which instrument is used to measure atmospheric pressure?",
+      "options": [
+        "Anemometer",
+        "Hygrometer",
+        "Barometer",
+        "Thermometer"
+      ],
+      "answer": 2,
+      "explanation": "A barometer measures air pressure.",
+      "category": "technology"
+    },
+    {
+      "question": "What does a computer's RAM mainly hold?",
+      "options": [
+        "Permanent printed documents",
+        "Electricity for charging",
+        "Internet cables",
+        "Data currently in use"
+      ],
+      "answer": 3,
+      "explanation": "RAM is working memory used by running programs.",
+      "category": "technology"
+    },
+    {
+      "question": "What does a QR code store in its black-and-white pattern?",
+      "options": [
+        "Encoded information",
+        "Electrical power",
+        "Sound vibrations",
+        "Magnetic poles"
+      ],
+      "answer": 0,
+      "explanation": "A scanner interprets the pattern as digital data.",
+      "category": "technology"
+    },
+    {
+      "question": "What is the purpose of a gear system on a bicycle?",
+      "options": [
+        "Remove all friction",
+        "Change the relationship between pedalling and wheel speed",
+        "Create fuel",
+        "Increase the rider's mass"
+      ],
+      "answer": 1,
+      "explanation": "Different gear ratios trade speed for turning force.",
+      "category": "technology"
+    },
+    {
+      "question": "Which instrument detects ground vibrations during earthquakes?",
+      "options": [
+        "Spectrometer",
+        "Speedometer",
+        "Seismometer",
+        "Altimeter"
+      ],
+      "answer": 2,
+      "explanation": "A seismometer measures ground motion.",
+      "category": "technology"
+    },
+    {
+      "question": "Why are bridges often built with expansion joints?",
+      "options": [
+        "They stop all wind",
+        "They increase gravity",
+        "They keep rivers warm",
+        "Materials expand and contract with temperature"
+      ],
+      "answer": 3,
+      "explanation": "Joints allow movement as bridge materials change temperature.",
+      "category": "technology"
+    },
+    {
+      "question": "Which word is closest in meaning to 'resilient'?",
+      "options": [
+        "Able to recover",
+        "Easily broken",
+        "Extremely quiet",
+        "Very distant"
+      ],
+      "answer": 0,
+      "explanation": "Resilience describes the ability to recover after difficulty.",
+      "category": "language"
+    },
+    {
+      "question": "Which word is an antonym of 'scarce'?",
+      "options": [
+        "Missing",
+        "Abundant",
+        "Rare",
+        "Limited"
+      ],
+      "answer": 1,
+      "explanation": "Abundant means available in large quantities.",
+      "category": "language"
+    },
+    {
+      "question": "Which word is a verb in 'The tiny bird flew silently'?",
+      "options": [
+        "Bird",
+        "Silently",
+        "Flew",
+        "Tiny"
+      ],
+      "answer": 2,
+      "explanation": "Flew describes the action performed by the bird.",
+      "category": "language"
+    },
+    {
+      "question": "If every Zog is a Mim, and no Mim is a Tok, what must be true?",
+      "options": [
+        "Every Tok is a Zog",
+        "Every Mim is a Zog",
+        "Some Zogs are Toks",
+        "No Zog is a Tok"
+      ],
+      "answer": 3,
+      "explanation": "Zogs belong to the group excluded from Toks.",
+      "category": "logic"
+    },
+    {
+      "question": "A clock shows 3:00. What is the smaller angle between its hands?",
+      "options": [
+        "90°",
+        "30°",
+        "60°",
+        "180°"
+      ],
+      "answer": 0,
+      "explanation": "Three hour divisions each cover 30 degrees.",
+      "category": "logic"
+    },
+    {
+      "question": "If yesterday was Thursday, what day is the day after tomorrow?",
+      "options": [
+        "Tuesday",
+        "Sunday",
+        "Saturday",
+        "Monday"
+      ],
+      "answer": 1,
+      "explanation": "Today is Friday, so two days later is Sunday.",
+      "category": "logic"
+    },
+    {
+      "question": "Which type of triangle always has at least one line of symmetry?",
+      "options": [
+        "Isosceles triangle",
+        "Scalene triangle",
+        "Non-isosceles right triangle",
+        "Non-isosceles obtuse triangle"
+      ],
+      "answer": 0,
+      "explanation": "The two equal sides of an isosceles triangle create a reflection axis.",
+      "category": "logic"
+    },
+    {
+      "question": "Which feature makes an experiment a fair test?",
+      "options": [
+        "Change every variable",
+        "Ignore the results",
+        "Repeat only successes",
+        "Change one variable at a time"
+      ],
+      "answer": 3,
+      "explanation": "Controlling other variables helps isolate the cause.",
+      "category": "science"
+    },
+    {
+      "question": "A ₹1760 item is 20% off. What is the sale price?",
+      "options": [
+        "₹1408",
+        "₹1760",
+        "₹1428",
+        "₹1388"
+      ],
+      "answer": 0,
+      "explanation": "Multiply ₹1760 by 80/100 to get ₹1408.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 7x + 11 = 221. What is x?",
+      "options": [
+        "30",
+        "31",
+        "33",
+        "28"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 11, then divide by 7 to get 30.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 5 cm wide and 25 cm long. What is its area in cm²?",
+      "options": [
+        "129",
+        "120",
+        "125",
+        "150"
+      ],
+      "answer": 2,
+      "explanation": "Area = 5 × 25 = 125 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 7, 10, 15, 22, …",
+      "options": [
+        "31",
+        "33",
+        "29",
+        "35"
+      ],
+      "answer": 0,
+      "explanation": "The gaps grow by 2 each time; the next gap is 9.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 265 km in 5 hours. Average speed in km/h?",
+      "options": [
+        "53",
+        "48",
+        "58",
+        "63"
+      ],
+      "answer": 0,
+      "explanation": "Distance ÷ time = 265 ÷ 5 = 53 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹960 item is 10% off. What is the sale price?",
+      "options": [
+        "₹884",
+        "₹960",
+        "₹844",
+        "₹864"
+      ],
+      "answer": 3,
+      "explanation": "Multiply ₹960 by 90/100 to get ₹864.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 2x + 14 = 66. What is x?",
+      "options": [
+        "27",
+        "29",
+        "24",
+        "26"
+      ],
+      "answer": 3,
+      "explanation": "Subtract 14, then divide by 2 to get 26.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 6 cm wide and 24 cm long. What is its area in cm²?",
+      "options": [
+        "144",
+        "138",
+        "148",
+        "168"
+      ],
+      "answer": 0,
+      "explanation": "Area = 6 × 24 = 144 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 14, 21, 30, 41, …",
+      "options": [
+        "58",
+        "54",
+        "52",
+        "56"
+      ],
+      "answer": 1,
+      "explanation": "The gaps grow by 2 each time; the next gap is 13.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 195 km in 3 hours. Average speed in km/h?",
+      "options": [
+        "60",
+        "65",
+        "75",
+        "70"
+      ],
+      "answer": 1,
+      "explanation": "Distance ÷ time = 195 ÷ 3 = 65 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹2500 item is 15% off. What is the sale price?",
+      "options": [
+        "₹2125",
+        "₹2145",
+        "₹2500",
+        "₹2105"
+      ],
+      "answer": 0,
+      "explanation": "Multiply ₹2500 by 85/100 to get ₹2125.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 9x + 2 = 290. What is x?",
+      "options": [
+        "30",
+        "32",
+        "35",
+        "33"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 2, then divide by 9 to get 32.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 14 cm wide and 41 cm long. What is its area in cm²?",
+      "options": [
+        "578",
+        "560",
+        "615",
+        "574"
+      ],
+      "answer": 3,
+      "explanation": "Area = 14 × 41 = 574 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 34, 41, 50, 61, …",
+      "options": [
+        "72",
+        "76",
+        "78",
+        "74"
+      ],
+      "answer": 3,
+      "explanation": "The gaps grow by 2 each time; the next gap is 13.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 87 km in 3 hours. Average speed in km/h?",
+      "options": [
+        "34",
+        "39",
+        "29",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Distance ÷ time = 87 ÷ 3 = 29 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹620 item is 30% off. What is the sale price?",
+      "options": [
+        "₹414",
+        "₹454",
+        "₹620",
+        "₹434"
+      ],
+      "answer": 3,
+      "explanation": "Multiply ₹620 by 70/100 to get ₹434.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 8x + 15 = 279. What is x?",
+      "options": [
+        "33",
+        "34",
+        "36",
+        "31"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 15, then divide by 8 to get 33.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 13 cm wide and 35 cm long. What is its area in cm²?",
+      "options": [
+        "459",
+        "442",
+        "490",
+        "455"
+      ],
+      "answer": 3,
+      "explanation": "Area = 13 × 35 = 455 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 87, 98, 111, 126, …",
+      "options": [
+        "143",
+        "147",
+        "145",
+        "141"
+      ],
+      "answer": 0,
+      "explanation": "The gaps grow by 2 each time; the next gap is 17.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 215 km in 5 hours. Average speed in km/h?",
+      "options": [
+        "53",
+        "43",
+        "38",
+        "48"
+      ],
+      "answer": 1,
+      "explanation": "Distance ÷ time = 215 ÷ 5 = 43 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹1420 item is 25% off. What is the sale price?",
+      "options": [
+        "₹1065",
+        "₹1045",
+        "₹1420",
+        "₹1085"
+      ],
+      "answer": 0,
+      "explanation": "Multiply ₹1420 by 75/100 to get ₹1065.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 5x + 10 = 45. What is x?",
+      "options": [
+        "7",
+        "8",
+        "5",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 10, then divide by 5 to get 7.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 13 cm wide and 45 cm long. What is its area in cm²?",
+      "options": [
+        "585",
+        "572",
+        "630",
+        "589"
+      ],
+      "answer": 0,
+      "explanation": "Area = 13 × 45 = 585 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 25, 30, 37, 46, …",
+      "options": [
+        "57",
+        "61",
+        "55",
+        "59"
+      ],
+      "answer": 0,
+      "explanation": "The gaps grow by 2 each time; the next gap is 11.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 480 km in 6 hours. Average speed in km/h?",
+      "options": [
+        "85",
+        "80",
+        "75",
+        "90"
+      ],
+      "answer": 1,
+      "explanation": "Distance ÷ time = 480 ÷ 6 = 80 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹580 item is 30% off. What is the sale price?",
+      "options": [
+        "₹580",
+        "₹386",
+        "₹426",
+        "₹406"
+      ],
+      "answer": 3,
+      "explanation": "Multiply ₹580 by 70/100 to get ₹406.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 6x + 12 = 168. What is x?",
+      "options": [
+        "29",
+        "26",
+        "24",
+        "27"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 12, then divide by 6 to get 26.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 10 cm wide and 44 cm long. What is its area in cm²?",
+      "options": [
+        "440",
+        "444",
+        "430",
+        "484"
+      ],
+      "answer": 0,
+      "explanation": "Area = 10 × 44 = 440 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 58, 66, 76, 88, …",
+      "options": [
+        "104",
+        "102",
+        "106",
+        "100"
+      ],
+      "answer": 1,
+      "explanation": "The gaps grow by 2 each time; the next gap is 14.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 258 km in 3 hours. Average speed in km/h?",
+      "options": [
+        "96",
+        "91",
+        "81",
+        "86"
+      ],
+      "answer": 3,
+      "explanation": "Distance ÷ time = 258 ÷ 3 = 86 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹2020 item is 25% off. What is the sale price?",
+      "options": [
+        "₹2020",
+        "₹1535",
+        "₹1515",
+        "₹1495"
+      ],
+      "answer": 2,
+      "explanation": "Multiply ₹2020 by 75/100 to get ₹1515.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 5x + 18 = 158. What is x?",
+      "options": [
+        "26",
+        "28",
+        "31",
+        "29"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 18, then divide by 5 to get 28.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 10 cm wide and 28 cm long. What is its area in cm²?",
+      "options": [
+        "280",
+        "270",
+        "284",
+        "308"
+      ],
+      "answer": 0,
+      "explanation": "Area = 10 × 28 = 280 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 4, 6, 10, 16, …",
+      "options": [
+        "24",
+        "22",
+        "26",
+        "28"
+      ],
+      "answer": 0,
+      "explanation": "The gaps grow by 2 each time; the next gap is 8.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 90 km in 2 hours. Average speed in km/h?",
+      "options": [
+        "40",
+        "45",
+        "50",
+        "55"
+      ],
+      "answer": 1,
+      "explanation": "Distance ÷ time = 90 ÷ 2 = 45 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹2300 item is 10% off. What is the sale price?",
+      "options": [
+        "₹2050",
+        "₹2090",
+        "₹2300",
+        "₹2070"
+      ],
+      "answer": 3,
+      "explanation": "Multiply ₹2300 by 90/100 to get ₹2070.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 9x + 4 = 103. What is x?",
+      "options": [
+        "11",
+        "9",
+        "14",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 4, then divide by 9 to get 11.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 7 cm wide and 39 cm long. What is its area in cm²?",
+      "options": [
+        "312",
+        "266",
+        "277",
+        "273"
+      ],
+      "answer": 3,
+      "explanation": "Area = 7 × 39 = 273 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 10, 20, 32, 46, …",
+      "options": [
+        "62",
+        "64",
+        "60",
+        "66"
+      ],
+      "answer": 0,
+      "explanation": "The gaps grow by 2 each time; the next gap is 16.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 252 km in 6 hours. Average speed in km/h?",
+      "options": [
+        "47",
+        "52",
+        "42",
+        "37"
+      ],
+      "answer": 2,
+      "explanation": "Distance ÷ time = 252 ÷ 6 = 42 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹1120 item is 5% off. What is the sale price?",
+      "options": [
+        "₹1044",
+        "₹1120",
+        "₹1084",
+        "₹1064"
+      ],
+      "answer": 3,
+      "explanation": "Multiply ₹1120 by 95/100 to get ₹1064.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 4x + 17 = 149. What is x?",
+      "options": [
+        "36",
+        "34",
+        "31",
+        "33"
+      ],
+      "answer": 3,
+      "explanation": "Subtract 17, then divide by 4 to get 33.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 4 cm wide and 30 cm long. What is its area in cm²?",
+      "options": [
+        "116",
+        "120",
+        "150",
+        "124"
+      ],
+      "answer": 1,
+      "explanation": "Area = 4 × 30 = 120 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 39, 41, 45, 51, …",
+      "options": [
+        "61",
+        "59",
+        "57",
+        "63"
+      ],
+      "answer": 1,
+      "explanation": "The gaps grow by 2 each time; the next gap is 8.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 288 km in 4 hours. Average speed in km/h?",
+      "options": [
+        "67",
+        "82",
+        "72",
+        "77"
+      ],
+      "answer": 2,
+      "explanation": "Distance ÷ time = 288 ÷ 4 = 72 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹1780 item is 25% off. What is the sale price?",
+      "options": [
+        "₹1335",
+        "₹1355",
+        "₹1780",
+        "₹1315"
+      ],
+      "answer": 0,
+      "explanation": "Multiply ₹1780 by 75/100 to get ₹1335.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 8x + 11 = 227. What is x?",
+      "options": [
+        "28",
+        "27",
+        "25",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 11, then divide by 8 to get 27.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 14 cm wide and 45 cm long. What is its area in cm²?",
+      "options": [
+        "675",
+        "616",
+        "630",
+        "634"
+      ],
+      "answer": 2,
+      "explanation": "Area = 14 × 45 = 630 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 78, 82, 88, 96, …",
+      "options": [
+        "106",
+        "110",
+        "104",
+        "108"
+      ],
+      "answer": 0,
+      "explanation": "The gaps grow by 2 each time; the next gap is 10.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 132 km in 4 hours. Average speed in km/h?",
+      "options": [
+        "33",
+        "43",
+        "38",
+        "28"
+      ],
+      "answer": 0,
+      "explanation": "Distance ÷ time = 132 ÷ 4 = 33 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹600 item is 30% off. What is the sale price?",
+      "options": [
+        "₹400",
+        "₹440",
+        "₹420",
+        "₹600"
+      ],
+      "answer": 2,
+      "explanation": "Multiply ₹600 by 70/100 to get ₹420.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 6x + 16 = 226. What is x?",
+      "options": [
+        "36",
+        "35",
+        "38",
+        "33"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 16, then divide by 6 to get 35.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 17 cm wide and 45 cm long. What is its area in cm²?",
+      "options": [
+        "769",
+        "810",
+        "765",
+        "748"
+      ],
+      "answer": 2,
+      "explanation": "Area = 17 × 45 = 765 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 60, 72, 86, 102, …",
+      "options": [
+        "122",
+        "124",
+        "118",
+        "120"
+      ],
+      "answer": 3,
+      "explanation": "The gaps grow by 2 each time; the next gap is 18.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 180 km in 5 hours. Average speed in km/h?",
+      "options": [
+        "46",
+        "36",
+        "31",
+        "41"
+      ],
+      "answer": 1,
+      "explanation": "Distance ÷ time = 180 ÷ 5 = 36 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹1200 item is 10% off. What is the sale price?",
+      "options": [
+        "₹1060",
+        "₹1200",
+        "₹1100",
+        "₹1080"
+      ],
+      "answer": 3,
+      "explanation": "Multiply ₹1200 by 90/100 to get ₹1080.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 4x + 12 = 68. What is x?",
+      "options": [
+        "15",
+        "14",
+        "17",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 12, then divide by 4 to get 14.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 10 cm wide and 45 cm long. What is its area in cm²?",
+      "options": [
+        "440",
+        "450",
+        "454",
+        "495"
+      ],
+      "answer": 1,
+      "explanation": "Area = 10 × 45 = 450 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 87, 94, 103, 114, …",
+      "options": [
+        "127",
+        "131",
+        "125",
+        "129"
+      ],
+      "answer": 0,
+      "explanation": "The gaps grow by 2 each time; the next gap is 13.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 460 km in 5 hours. Average speed in km/h?",
+      "options": [
+        "87",
+        "97",
+        "92",
+        "102"
+      ],
+      "answer": 2,
+      "explanation": "Distance ÷ time = 460 ÷ 5 = 92 km/h.",
+      "category": "math"
     }
   ],
   "words": [
@@ -839,7 +2087,7 @@
       "Typical basketball diameter is about 3.6 times a tennis ball."
     ]
   ],
-  "weather_checked_at": "2026-12-13T19:13:18.500630+05:30",
+  "weather_checked_at": "2026-12-13T20:03:52.471660+05:30",
   "on_this_day": {
     "topic": "An_American_in_Paris",
     "title": "1928 · On this day",
@@ -883,5 +2131,6 @@
       "status": "PASS",
       "detail": "Validated response"
     }
-  }
+  },
+  "quiz_date": "2026-12-13"
 }
