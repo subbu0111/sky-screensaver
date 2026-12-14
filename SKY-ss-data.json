@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T20:03:52+05:30",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T20:11:44+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Ozone layer",
-      "title": "An invisible shield.",
-      "body": "Stratospheric ozone absorbs much of the Sun's harmful ultraviolet radiation.",
-      "source": "https://en.wikipedia.org/wiki/Ozone_layer"
-    },
     {
       "topic": "Drosera",
       "title": "A plant with a trap.",
       "body": "Sundews catch small insects using sticky secretions on their leaves.",
-      "source": "https://en.wikipedia.org/wiki/Drosera"
+      "source": "https://en.wikipedia.org/wiki/Drosera",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Drosera_spatulata_KansaiHabit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Jan Wieneke · CC BY-SA 3.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Drosera_spatulata_KansaiHabit.jpg",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "topic": "Great Barrier Reef",
@@ -44,20 +42,24 @@
       "title": "Three hearts, one remarkable animal.",
       "body": "Two hearts pump blood to the gills and one pumps blood to the rest of the body.",
       "source": "https://en.wikipedia.org/wiki/Octopus"
+    },
+    {
+      "topic": "Venus",
+      "title": "A rotation longer than a year.",
+      "body": "Venus takes longer to rotate once than to complete its orbit of the Sun.",
+      "source": "https://en.wikipedia.org/wiki/Venus"
     }
   ],
   "stories": [
     {
-      "topic": "Abacus",
-      "title": "Calculating before electronics.",
-      "body": "An abacus uses movable counters to represent numbers.",
-      "source": "https://en.wikipedia.org/wiki/Abacus"
-    },
-    {
       "topic": "Jacquard machine",
       "title": "From weaving to computing.",
       "body": "Punched cards controlled complex patterns in Jacquard looms.",
-      "source": "https://en.wikipedia.org/wiki/Jacquard_machine"
+      "source": "https://en.wikipedia.org/wiki/Jacquard_machine",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/A_la_m%C3%A9moire_de_J.M._Jacquard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Michel Marie Carquillat (tisseur) d'après Claude Bonnefond · Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:A_la_m%C3%A9moire_de_J.M._Jacquard.jpg",
+      "image_license_url": ""
     },
     {
       "topic": "Morse code",
@@ -88,15 +90,15 @@
       "title": "Why is it called Bluetooth?",
       "body": "The name recalls Harald Bluetooth, a medieval Danish king; the technology was intended to unite devices.",
       "source": "https://en.wikipedia.org/wiki/Bluetooth"
+    },
+    {
+      "topic": "0",
+      "title": "How did zero become a number?",
+      "body": "Indian mathematicians made foundational contributions to zero as a number and its arithmetic.",
+      "source": "https://en.wikipedia.org/wiki/0"
     }
   ],
   "places": [
-    {
-      "topic": "Sossusvlei",
-      "title": "Sossusvlei",
-      "body": "Namibia — Towering dunes in the Namib Desert.",
-      "source": "https://en.wikipedia.org/wiki/Sossusvlei"
-    },
     {
       "topic": "Lofoten",
       "title": "Lofoten",
@@ -132,20 +134,15 @@
       "title": "Dolomites",
       "body": "Italy — Dramatic limestone peaks and alpine lakes.",
       "source": "https://en.wikipedia.org/wiki/Dolomites"
+    },
+    {
+      "topic": "Cappadocia",
+      "title": "Cappadocia",
+      "body": "Türkiye — Distinctive rock formations and historic cave dwellings.",
+      "source": "https://en.wikipedia.org/wiki/Cappadocia"
     }
   ],
   "quizzes": [
-    {
-      "question": "If 3x + 7 = 28, what is x?",
-      "options": [
-        "5",
-        "6",
-        "7",
-        "9"
-      ],
-      "answer": 2,
-      "explanation": "Subtract 7 to get 3x = 21, then divide by 3."
-    },
     {
       "question": "Which Indian river flows westward into the Arabian Sea?",
       "options": [
@@ -398,13 +395,20 @@
       ],
       "answer": 1,
       "explanation": "Most clouds, rainfall and storms occur in the troposphere."
+    },
+    {
+      "question": "If 3x + 7 = 28, what is x?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 7 to get 3x = 21, then divide by 3."
     }
   ],
   "words": [
-    {
-      "word": "Mindful",
-      "meaning": "Attentive to the present"
-    },
     {
       "word": "Resourceful",
       "meaning": "Good at finding solutions"
@@ -428,16 +432,20 @@
     {
       "word": "Candid",
       "meaning": "Frank and sincere"
+    },
+    {
+      "word": "Mindful",
+      "meaning": "Attentive to the present"
     }
   ],
   "wellness": [
-    "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
     "Keep a comfortable sleep routine.",
-    "Enjoy a quiet family conversation."
+    "Enjoy a quiet family conversation.",
+    "Set aside time for a favorite book."
   ],
   "events": [
     {
@@ -465,12 +473,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-13T20:03:52.471660+05:30",
+  "weather_checked_at": "2026-12-14T20:11:44.157944+05:30",
   "on_this_day": {
-    "topic": "An_American_in_Paris",
-    "title": "1928 · On this day",
-    "body": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
-    "source": "https://en.wikipedia.org/wiki/An_American_in_Paris"
+    "topic": "Wozzeck",
+    "title": "1925 · On this day",
+    "body": "Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
+    "source": "https://en.wikipedia.org/wiki/Wozzeck"
   },
   "api_checks": {
     "Open-Meteo weather": {
