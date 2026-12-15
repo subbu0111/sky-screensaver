@@ -1,23 +1,17 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T20:11:44+05:30",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T23:40:22+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Drosera",
-      "title": "A plant with a trap.",
-      "body": "Sundews catch small insects using sticky secretions on their leaves.",
-      "source": "https://en.wikipedia.org/wiki/Drosera",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Drosera_spatulata_KansaiHabit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Jan Wieneke · CC BY-SA 3.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Drosera_spatulata_KansaiHabit.jpg",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
-    },
     {
       "topic": "Great Barrier Reef",
       "title": "A vast living system.",
       "body": "The Great Barrier Reef is an extensive network of reefs off Australia.",
-      "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+      "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "NASA/Kjell Lindgren · Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg",
+      "image_license_url": ""
     },
     {
       "topic": "Jupiter",
@@ -48,19 +42,15 @@
       "title": "A rotation longer than a year.",
       "body": "Venus takes longer to rotate once than to complete its orbit of the Sun.",
       "source": "https://en.wikipedia.org/wiki/Venus"
+    },
+    {
+      "topic": "Honey bee",
+      "title": "A dance with directions.",
+      "body": "Honey bees use a waggle dance to communicate the direction and distance of food.",
+      "source": "https://en.wikipedia.org/wiki/Honey_bee"
     }
   ],
   "stories": [
-    {
-      "topic": "Jacquard machine",
-      "title": "From weaving to computing.",
-      "body": "Punched cards controlled complex patterns in Jacquard looms.",
-      "source": "https://en.wikipedia.org/wiki/Jacquard_machine",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/A_la_m%C3%A9moire_de_J.M._Jacquard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Michel Marie Carquillat (tisseur) d'après Claude Bonnefond · Public domain",
-      "image_source": "https://commons.wikimedia.org/wiki/File:A_la_m%C3%A9moire_de_J.M._Jacquard.jpg",
-      "image_license_url": ""
-    },
     {
       "topic": "Morse code",
       "title": "A language of signals.",
@@ -96,15 +86,15 @@
       "title": "How did zero become a number?",
       "body": "Indian mathematicians made foundational contributions to zero as a number and its arithmetic.",
       "source": "https://en.wikipedia.org/wiki/0"
+    },
+    {
+      "topic": "Paper",
+      "title": "Where did paper come from?",
+      "body": "Early papermaking developed in China, where plant fibers were processed into sheets.",
+      "source": "https://en.wikipedia.org/wiki/Paper"
     }
   ],
   "places": [
-    {
-      "topic": "Lofoten",
-      "title": "Lofoten",
-      "body": "Norway — Jagged mountains above coastal villages.",
-      "source": "https://en.wikipedia.org/wiki/Lofoten"
-    },
     {
       "topic": "Faroe Islands",
       "title": "Faroe Islands",
@@ -140,20 +130,15 @@
       "title": "Cappadocia",
       "body": "Türkiye — Distinctive rock formations and historic cave dwellings.",
       "source": "https://en.wikipedia.org/wiki/Cappadocia"
+    },
+    {
+      "topic": "Machu Picchu",
+      "title": "Machu Picchu",
+      "body": "Peru — An Inca site high in the Andes.",
+      "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
     }
   ],
   "quizzes": [
-    {
-      "question": "Which Indian river flows westward into the Arabian Sea?",
-      "options": [
-        "Godavari",
-        "Krishna",
-        "Mahanadi",
-        "Narmada"
-      ],
-      "answer": 3,
-      "explanation": "The Narmada flows west across central India into the Arabian Sea."
-    },
     {
       "question": "What happens to the mass of ice when it melts in a closed container?",
       "options": [
@@ -406,13 +391,20 @@
       ],
       "answer": 2,
       "explanation": "Subtract 7 to get 3x = 21, then divide by 3."
+    },
+    {
+      "question": "Which Indian river flows westward into the Arabian Sea?",
+      "options": [
+        "Godavari",
+        "Krishna",
+        "Mahanadi",
+        "Narmada"
+      ],
+      "answer": 3,
+      "explanation": "The Narmada flows west across central India into the Arabian Sea."
     }
   ],
   "words": [
-    {
-      "word": "Resourceful",
-      "meaning": "Good at finding solutions"
-    },
     {
       "word": "Vivid",
       "meaning": "Clear, bright or lifelike"
@@ -436,16 +428,20 @@
     {
       "word": "Mindful",
       "meaning": "Attentive to the present"
+    },
+    {
+      "word": "Resourceful",
+      "meaning": "Good at finding solutions"
     }
   ],
   "wellness": [
-    "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
-    "Set aside time for a favorite book."
+    "Set aside time for a favorite book.",
+    "Notice something beautiful outdoors."
   ],
   "events": [
     {
@@ -473,12 +469,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-14T20:11:44.157944+05:30",
+  "weather_checked_at": "2026-12-15T23:40:22.376573+05:30",
   "on_this_day": {
-    "topic": "Wozzeck",
-    "title": "1925 · On this day",
-    "body": "Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
-    "source": "https://en.wikipedia.org/wiki/Wozzeck"
+    "topic": "Epic_film",
+    "title": "1939 · On this day",
+    "body": "The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
+    "source": "https://en.wikipedia.org/wiki/Epic_film"
   },
   "api_checks": {
     "Open-Meteo weather": {
