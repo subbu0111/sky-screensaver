@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:51:23+05:30",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T11:14:21+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Arctic tern",
-      "title": "A journey between poles.",
-      "body": "Arctic terns undertake extraordinary migrations between northern and southern regions.",
-      "source": "https://en.wikipedia.org/wiki/Arctic_tern"
-    },
     {
       "topic": "Mycorrhiza",
       "title": "Partners beneath the soil.",
@@ -44,20 +38,24 @@
       "title": "A world of ice rings.",
       "body": "Saturn's rings consist mostly of water ice, with smaller amounts of rocky material.",
       "source": "https://en.wikipedia.org/wiki/Saturn"
+    },
+    {
+      "topic": "Coral reef",
+      "title": "Living architecture.",
+      "body": "Reef-building corals create skeletons that support rich marine ecosystems.",
+      "source": "https://en.wikipedia.org/wiki/Coral_reef"
     }
   ],
   "stories": [
     {
-      "topic": "Zipper",
-      "title": "How do two rows become one?",
-      "body": "A sliding mechanism interlocks or separates two rows of teeth.",
-      "source": "https://en.wikipedia.org/wiki/Zipper"
-    },
-    {
       "topic": "World Wide Web",
       "title": "How did the web begin?",
       "body": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989.",
-      "source": "https://en.wikipedia.org/wiki/World_Wide_Web"
+      "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Chrome_on_Linux.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Liamd967 · CC BY-SA 4.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Chrome_on_Linux.png",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "topic": "Bluetooth",
@@ -88,15 +86,15 @@
       "title": "How did we find north?",
       "body": "Magnetic compasses developed from knowledge of lodestone and transformed navigation.",
       "source": "https://en.wikipedia.org/wiki/Compass"
+    },
+    {
+      "topic": "Umbrella",
+      "title": "Why carry an umbrella?",
+      "body": "Sunshades and rain shields have a long history across ancient civilizations.",
+      "source": "https://en.wikipedia.org/wiki/Umbrella"
     }
   ],
   "places": [
-    {
-      "topic": "Zhangjiajie National Forest Park",
-      "title": "Zhangjiajie National Forest Park",
-      "body": "China — Tall sandstone pillars rise above forest.",
-      "source": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park"
-    },
     {
       "topic": "Taj Mahal",
       "title": "Taj Mahal",
@@ -132,20 +130,15 @@
       "title": "Salar de Uyuni",
       "body": "Bolivia — An immense salt flat that can reflect the sky after rain.",
       "source": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+    },
+    {
+      "topic": "Banff National Park",
+      "title": "Banff National Park",
+      "body": "Canada — Glacial lakes and the Canadian Rockies.",
+      "source": "https://en.wikipedia.org/wiki/Banff_National_Park"
     }
   ],
   "quizzes": [
-    {
-      "question": "Why do astronauts appear weightless inside an orbiting spacecraft?",
-      "options": [
-        "There is no gravity in orbit",
-        "Their mass disappears",
-        "They and the spacecraft are falling together",
-        "Air pushes them upward"
-      ],
-      "answer": 2,
-      "explanation": "They are in continuous free fall around Earth, along with the spacecraft."
-    },
     {
       "question": "Which number is prime?",
       "options": [
@@ -398,13 +391,20 @@
       ],
       "answer": 1,
       "explanation": "Half the perimeter is 15 cm; 15 − 9 = 6 cm."
+    },
+    {
+      "question": "Why do astronauts appear weightless inside an orbiting spacecraft?",
+      "options": [
+        "There is no gravity in orbit",
+        "Their mass disappears",
+        "They and the spacecraft are falling together",
+        "Air pushes them upward"
+      ],
+      "answer": 2,
+      "explanation": "They are in continuous free fall around Earth, along with the spacecraft."
     }
   ],
   "words": [
-    {
-      "word": "Aspire",
-      "meaning": "To aim toward a goal"
-    },
     {
       "word": "Coherent",
       "meaning": "Logical and consistent"
@@ -428,16 +428,20 @@
     {
       "word": "Adaptable",
       "meaning": "Able to adjust to change"
+    },
+    {
+      "word": "Aspire",
+      "meaning": "To aim toward a goal"
     }
   ],
   "wellness": [
-    "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
-    "Try a gentle mobility routine."
+    "Try a gentle mobility routine.",
+    "Share a small household task."
   ],
   "events": [
     {
@@ -465,12 +469,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-17T11:51:23.281894+05:30",
+  "weather_checked_at": "2026-12-18T11:14:21.981528+05:30",
   "on_this_day": {
-    "topic": "Finnish_Security_and_Intelligence_Service",
-    "title": "1948 · On this day",
-    "body": "The Finnish Security Police was established to remove communist leadership from its predecessor, the State Police.",
-    "source": "https://en.wikipedia.org/wiki/Finnish_Security_and_Intelligence_Service"
+    "topic": "On_Her_Majesty's_Secret_Service_(film)",
+    "title": "1969 · On this day",
+    "body": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
+    "source": "https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_%28film%29"
   },
   "api_checks": {
     "Open-Meteo weather": {
