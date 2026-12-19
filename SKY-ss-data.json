@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T11:14:21+05:30",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T11:04:40+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Mycorrhiza",
-      "title": "Partners beneath the soil.",
-      "body": "Many plants form associations with fungi that help exchange nutrients.",
-      "source": "https://en.wikipedia.org/wiki/Mycorrhiza"
-    },
     {
       "topic": "Octopus",
       "title": "Three hearts, one remarkable animal.",
@@ -44,19 +38,15 @@
       "title": "Living architecture.",
       "body": "Reef-building corals create skeletons that support rich marine ecosystems.",
       "source": "https://en.wikipedia.org/wiki/Coral_reef"
+    },
+    {
+      "topic": "Mantis shrimp",
+      "title": "A remarkable eye.",
+      "body": "Mantis shrimp have specialized eyes capable of detecting polarized light.",
+      "source": "https://en.wikipedia.org/wiki/Mantis_shrimp"
     }
   ],
   "stories": [
-    {
-      "topic": "World Wide Web",
-      "title": "How did the web begin?",
-      "body": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989.",
-      "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Chrome_on_Linux.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Liamd967 · CC BY-SA 4.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Chrome_on_Linux.png",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
     {
       "topic": "Bluetooth",
       "title": "Why is it called Bluetooth?",
@@ -92,15 +82,15 @@
       "title": "Why carry an umbrella?",
       "body": "Sunshades and rain shields have a long history across ancient civilizations.",
       "source": "https://en.wikipedia.org/wiki/Umbrella"
+    },
+    {
+      "topic": "Calendar",
+      "title": "Why do we need calendars?",
+      "body": "Calendars organize recurring cycles of days, seasons and years.",
+      "source": "https://en.wikipedia.org/wiki/Calendar"
     }
   ],
   "places": [
-    {
-      "topic": "Taj Mahal",
-      "title": "Taj Mahal",
-      "body": "India — A marble monument on the banks of the Yamuna.",
-      "source": "https://en.wikipedia.org/wiki/Taj_Mahal"
-    },
     {
       "topic": "Dolomites",
       "title": "Dolomites",
@@ -136,20 +126,15 @@
       "title": "Banff National Park",
       "body": "Canada — Glacial lakes and the Canadian Rockies.",
       "source": "https://en.wikipedia.org/wiki/Banff_National_Park"
+    },
+    {
+      "topic": "Wadi Rum",
+      "title": "Wadi Rum",
+      "body": "Jordan — Sandstone mountains and vast desert landscapes.",
+      "source": "https://en.wikipedia.org/wiki/Wadi_Rum"
     }
   ],
   "quizzes": [
-    {
-      "question": "Which number is prime?",
-      "options": [
-        "51",
-        "57",
-        "63",
-        "59"
-      ],
-      "answer": 3,
-      "explanation": "59 has no positive divisors other than 1 and itself."
-    },
     {
       "question": "Which process is mainly responsible for water rising through a plant's xylem?",
       "options": [
@@ -402,13 +387,20 @@
       ],
       "answer": 2,
       "explanation": "They are in continuous free fall around Earth, along with the spacecraft."
+    },
+    {
+      "question": "Which number is prime?",
+      "options": [
+        "51",
+        "57",
+        "63",
+        "59"
+      ],
+      "answer": 3,
+      "explanation": "59 has no positive divisors other than 1 and itself."
     }
   ],
   "words": [
-    {
-      "word": "Coherent",
-      "meaning": "Logical and consistent"
-    },
     {
       "word": "Candid",
       "meaning": "Frank and sincere"
@@ -432,16 +424,20 @@
     {
       "word": "Aspire",
       "meaning": "To aim toward a goal"
+    },
+    {
+      "word": "Coherent",
+      "meaning": "Logical and consistent"
     }
   ],
   "wellness": [
-    "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
-    "Share a small household task."
+    "Share a small household task.",
+    "Keep a comfortable sleep routine."
   ],
   "events": [
     {
@@ -469,12 +465,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-18T11:14:21.981528+05:30",
+  "weather_checked_at": "2026-12-19T11:04:40.645276+05:30",
   "on_this_day": {
-    "topic": "On_Her_Majesty's_Secret_Service_(film)",
-    "title": "1969 · On this day",
-    "body": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
-    "source": "https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_%28film%29"
+    "topic": "European_Space_Agency",
+    "title": "2013 · On this day",
+    "body": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
+    "source": "https://en.wikipedia.org/wiki/European_Space_Agency"
   },
   "api_checks": {
     "Open-Meteo weather": {
