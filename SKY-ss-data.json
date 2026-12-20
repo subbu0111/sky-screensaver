@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T11:04:40+05:30",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:58:39+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Octopus",
-      "title": "Three hearts, one remarkable animal.",
-      "body": "Two hearts pump blood to the gills and one pumps blood to the rest of the body.",
-      "source": "https://en.wikipedia.org/wiki/Octopus"
-    },
     {
       "topic": "Venus",
       "title": "A rotation longer than a year.",
       "body": "Venus takes longer to rotate once than to complete its orbit of the Sun.",
-      "source": "https://en.wikipedia.org/wiki/Venus"
+      "source": "https://en.wikipedia.org/wiki/Venus",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Venus_Mariner_10_true_color.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Omarius257 · Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Venus_Mariner_10_true_color.png",
+      "image_license_url": ""
     },
     {
       "topic": "Honey bee",
@@ -44,15 +42,15 @@
       "title": "A remarkable eye.",
       "body": "Mantis shrimp have specialized eyes capable of detecting polarized light.",
       "source": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+    },
+    {
+      "topic": "Antarctica",
+      "title": "A frozen desert.",
+      "body": "Antarctica is a desert because it receives very little precipitation.",
+      "source": "https://en.wikipedia.org/wiki/Antarctica"
     }
   ],
   "stories": [
-    {
-      "topic": "Bluetooth",
-      "title": "Why is it called Bluetooth?",
-      "body": "The name recalls Harald Bluetooth, a medieval Danish king; the technology was intended to unite devices.",
-      "source": "https://en.wikipedia.org/wiki/Bluetooth"
-    },
     {
       "topic": "0",
       "title": "How did zero become a number?",
@@ -88,15 +86,15 @@
       "title": "Why do we need calendars?",
       "body": "Calendars organize recurring cycles of days, seasons and years.",
       "source": "https://en.wikipedia.org/wiki/Calendar"
+    },
+    {
+      "topic": "Tea",
+      "title": "How did tea travel the world?",
+      "body": "Tea drinking developed in Asia and spread through trade, cultivation and migration.",
+      "source": "https://en.wikipedia.org/wiki/Tea"
     }
   ],
   "places": [
-    {
-      "topic": "Dolomites",
-      "title": "Dolomites",
-      "body": "Italy — Dramatic limestone peaks and alpine lakes.",
-      "source": "https://en.wikipedia.org/wiki/Dolomites"
-    },
     {
       "topic": "Cappadocia",
       "title": "Cappadocia",
@@ -132,20 +130,15 @@
       "title": "Wadi Rum",
       "body": "Jordan — Sandstone mountains and vast desert landscapes.",
       "source": "https://en.wikipedia.org/wiki/Wadi_Rum"
+    },
+    {
+      "topic": "Milford Sound",
+      "title": "Milford Sound",
+      "body": "New Zealand — A fjord surrounded by steep mountains.",
+      "source": "https://en.wikipedia.org/wiki/Milford_Sound"
     }
   ],
   "quizzes": [
-    {
-      "question": "Which process is mainly responsible for water rising through a plant's xylem?",
-      "options": [
-        "Transpiration pull",
-        "Digestion",
-        "Fermentation",
-        "Germination"
-      ],
-      "answer": 0,
-      "explanation": "Evaporation from leaves creates a pull that draws water upward."
-    },
     {
       "question": "On a map, 1 cm represents 5 km. What distance does 7.2 cm represent?",
       "options": [
@@ -398,13 +391,20 @@
       ],
       "answer": 3,
       "explanation": "59 has no positive divisors other than 1 and itself."
+    },
+    {
+      "question": "Which process is mainly responsible for water rising through a plant's xylem?",
+      "options": [
+        "Transpiration pull",
+        "Digestion",
+        "Fermentation",
+        "Germination"
+      ],
+      "answer": 0,
+      "explanation": "Evaporation from leaves creates a pull that draws water upward."
     }
   ],
   "words": [
-    {
-      "word": "Candid",
-      "meaning": "Frank and sincere"
-    },
     {
       "word": "Mindful",
       "meaning": "Attentive to the present"
@@ -428,16 +428,20 @@
     {
       "word": "Coherent",
       "meaning": "Logical and consistent"
+    },
+    {
+      "word": "Candid",
+      "meaning": "Frank and sincere"
     }
   ],
   "wellness": [
-    "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
-    "Keep a comfortable sleep routine."
+    "Keep a comfortable sleep routine.",
+    "Enjoy a quiet family conversation."
   ],
   "events": [
     {
@@ -465,12 +469,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-19T11:04:40.645276+05:30",
+  "weather_checked_at": "2026-12-20T10:58:39.821759+05:30",
   "on_this_day": {
-    "topic": "European_Space_Agency",
-    "title": "2013 · On this day",
-    "body": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
-    "source": "https://en.wikipedia.org/wiki/European_Space_Agency"
+    "topic": "Murder_of_Jonelle_Matthews",
+    "title": "1984 · On this day",
+    "body": "Twelve-year-old Jonelle Matthews disappeared from her home in Greeley, Colorado; her body was not discovered until 2019.",
+    "source": "https://en.wikipedia.org/wiki/Murder_of_Jonelle_Matthews"
   },
   "api_checks": {
     "Open-Meteo weather": {
