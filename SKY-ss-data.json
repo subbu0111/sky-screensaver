@@ -1,18 +1,8 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T10:58:39+05:30",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T11:30:22+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Venus",
-      "title": "A rotation longer than a year.",
-      "body": "Venus takes longer to rotate once than to complete its orbit of the Sun.",
-      "source": "https://en.wikipedia.org/wiki/Venus",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Venus_Mariner_10_true_color.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Omarius257 · Public domain",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Venus_Mariner_10_true_color.png",
-      "image_license_url": ""
-    },
     {
       "topic": "Honey bee",
       "title": "A dance with directions.",
@@ -48,15 +38,15 @@
       "title": "A frozen desert.",
       "body": "Antarctica is a desert because it receives very little precipitation.",
       "source": "https://en.wikipedia.org/wiki/Antarctica"
+    },
+    {
+      "topic": "Whale shark",
+      "title": "The gentle giant.",
+      "body": "The whale shark is the largest living fish and feeds mainly by filtering small organisms.",
+      "source": "https://en.wikipedia.org/wiki/Whale_shark"
     }
   ],
   "stories": [
-    {
-      "topic": "0",
-      "title": "How did zero become a number?",
-      "body": "Indian mathematicians made foundational contributions to zero as a number and its arithmetic.",
-      "source": "https://en.wikipedia.org/wiki/0"
-    },
     {
       "topic": "Paper",
       "title": "Where did paper come from?",
@@ -92,15 +82,15 @@
       "title": "How did tea travel the world?",
       "body": "Tea drinking developed in Asia and spread through trade, cultivation and migration.",
       "source": "https://en.wikipedia.org/wiki/Tea"
+    },
+    {
+      "topic": "Printing press",
+      "title": "What changed the printed word?",
+      "body": "Movable type developed in East Asia; Gutenberg's European press helped expand mass printing.",
+      "source": "https://en.wikipedia.org/wiki/Printing_press"
     }
   ],
   "places": [
-    {
-      "topic": "Cappadocia",
-      "title": "Cappadocia",
-      "body": "Türkiye — Distinctive rock formations and historic cave dwellings.",
-      "source": "https://en.wikipedia.org/wiki/Cappadocia"
-    },
     {
       "topic": "Machu Picchu",
       "title": "Machu Picchu",
@@ -136,20 +126,15 @@
       "title": "Milford Sound",
       "body": "New Zealand — A fjord surrounded by steep mountains.",
       "source": "https://en.wikipedia.org/wiki/Milford_Sound"
+    },
+    {
+      "topic": "Plitvice Lakes National Park",
+      "title": "Plitvice Lakes National Park",
+      "body": "Croatia — Terraced lakes connected by waterfalls.",
+      "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
     }
   ],
   "quizzes": [
-    {
-      "question": "On a map, 1 cm represents 5 km. What distance does 7.2 cm represent?",
-      "options": [
-        "32 km",
-        "36 km",
-        "40 km",
-        "42 km"
-      ],
-      "answer": 1,
-      "explanation": "Multiply 7.2 by 5 to get 36 km."
-    },
     {
       "question": "Which material is the best electrical conductor among these?",
       "options": [
@@ -402,13 +387,20 @@
       ],
       "answer": 0,
       "explanation": "Evaporation from leaves creates a pull that draws water upward."
+    },
+    {
+      "question": "On a map, 1 cm represents 5 km. What distance does 7.2 cm represent?",
+      "options": [
+        "32 km",
+        "36 km",
+        "40 km",
+        "42 km"
+      ],
+      "answer": 1,
+      "explanation": "Multiply 7.2 by 5 to get 36 km."
     }
   ],
   "words": [
-    {
-      "word": "Mindful",
-      "meaning": "Attentive to the present"
-    },
     {
       "word": "Resourceful",
       "meaning": "Good at finding solutions"
@@ -432,16 +424,20 @@
     {
       "word": "Candid",
       "meaning": "Frank and sincere"
+    },
+    {
+      "word": "Mindful",
+      "meaning": "Attentive to the present"
     }
   ],
   "wellness": [
-    "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
     "Keep a comfortable sleep routine.",
-    "Enjoy a quiet family conversation."
+    "Enjoy a quiet family conversation.",
+    "Set aside time for a favorite book."
   ],
   "events": [
     {
@@ -469,12 +465,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-20T10:58:39.821759+05:30",
+  "weather_checked_at": "2026-12-21T11:30:22.802512+05:30",
   "on_this_day": {
-    "topic": "Murder_of_Jonelle_Matthews",
-    "title": "1984 · On this day",
-    "body": "Twelve-year-old Jonelle Matthews disappeared from her home in Greeley, Colorado; her body was not discovered until 2019.",
-    "source": "https://en.wikipedia.org/wiki/Murder_of_Jonelle_Matthews"
+    "topic": "Apollo_8",
+    "title": "1968 · On this day",
+    "body": "Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.",
+    "source": "https://en.wikipedia.org/wiki/Apollo_8"
   },
   "api_checks": {
     "Open-Meteo weather": {
