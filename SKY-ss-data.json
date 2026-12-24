@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T11:53:23+05:30",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:02:55+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Saturn",
-      "title": "A world of ice rings.",
-      "body": "Saturn's rings consist mostly of water ice, with smaller amounts of rocky material.",
-      "source": "https://en.wikipedia.org/wiki/Saturn"
-    },
     {
       "topic": "Coral reef",
       "title": "Living architecture.",
       "body": "Reef-building corals create skeletons that support rich marine ecosystems.",
-      "source": "https://en.wikipedia.org/wiki/Coral_reef"
+      "source": "https://en.wikipedia.org/wiki/Coral_reef",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Richard Ling <wikipedia@rling.com> · CC BY-SA 3.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "topic": "Mantis shrimp",
@@ -44,20 +42,24 @@
       "title": "Trees that touch the sky.",
       "body": "Coast redwoods are among the tallest living trees.",
       "source": "https://en.wikipedia.org/wiki/Sequoia_sempervirens"
+    },
+    {
+      "topic": "Platypus",
+      "title": "An egg-laying mammal.",
+      "body": "The platypus belongs to a small group of living mammals that lay eggs.",
+      "source": "https://en.wikipedia.org/wiki/Platypus"
     }
   ],
   "stories": [
     {
-      "topic": "Compass",
-      "title": "How did we find north?",
-      "body": "Magnetic compasses developed from knowledge of lodestone and transformed navigation.",
-      "source": "https://en.wikipedia.org/wiki/Compass"
-    },
-    {
       "topic": "Umbrella",
       "title": "Why carry an umbrella?",
       "body": "Sunshades and rain shields have a long history across ancient civilizations.",
-      "source": "https://en.wikipedia.org/wiki/Umbrella"
+      "source": "https://en.wikipedia.org/wiki/Umbrella",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/M0354_000727-005_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "MONNIN Jacques · CC BY-SA 3.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "topic": "Calendar",
@@ -88,15 +90,15 @@
       "title": "How did voices travel along wires?",
       "body": "Early telephones converted sound vibrations into electrical signals.",
       "source": "https://en.wikipedia.org/wiki/Telephone"
+    },
+    {
+      "topic": "Braille",
+      "title": "Reading through touch.",
+      "body": "Louis Braille developed a raised-dot writing system in the nineteenth century.",
+      "source": "https://en.wikipedia.org/wiki/Braille"
     }
   ],
   "places": [
-    {
-      "topic": "Salar de Uyuni",
-      "title": "Salar de Uyuni",
-      "body": "Bolivia — An immense salt flat that can reflect the sky after rain.",
-      "source": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
-    },
     {
       "topic": "Banff National Park",
       "title": "Banff National Park",
@@ -132,20 +134,15 @@
       "title": "Ladakh",
       "body": "India — High-altitude desert landscapes and Himalayan valleys.",
       "source": "https://en.wikipedia.org/wiki/Ladakh"
+    },
+    {
+      "topic": "Hampi",
+      "title": "Hampi",
+      "body": "India — Ruins of the historic Vijayanagara capital.",
+      "source": "https://en.wikipedia.org/wiki/Hampi"
     }
   ],
   "quizzes": [
-    {
-      "question": "Which ocean lies between Africa and Australia?",
-      "options": [
-        "Indian Ocean",
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Arctic Ocean"
-      ],
-      "answer": 0,
-      "explanation": "The Indian Ocean lies south of Asia, east of Africa and west of Australia."
-    },
     {
       "question": "Why does a straw appear bent in a glass of water?",
       "options": [
@@ -398,13 +395,20 @@
       ],
       "answer": 3,
       "explanation": "There are 12 balls and 3 are blue, so the probability is 3/12 = 1/4."
+    },
+    {
+      "question": "Which ocean lies between Africa and Australia?",
+      "options": [
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
+      "answer": 0,
+      "explanation": "The Indian Ocean lies south of Asia, east of Africa and west of Australia."
     }
   ],
   "words": [
-    {
-      "word": "Adaptable",
-      "meaning": "Able to adjust to change"
-    },
     {
       "word": "Aspire",
       "meaning": "To aim toward a goal"
@@ -428,16 +432,20 @@
     {
       "word": "Vivid",
       "meaning": "Clear, bright or lifelike"
+    },
+    {
+      "word": "Adaptable",
+      "meaning": "Able to adjust to change"
     }
   ],
   "wellness": [
-    "Try a gentle mobility routine.",
     "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
-    "Make a plan for tomorrow’s meals."
+    "Make a plan for tomorrow’s meals.",
+    "Try a gentle mobility routine."
   ],
   "events": [
     {
@@ -465,13 +473,7 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-23T11:53:23.731579+05:30",
-  "on_this_day": {
-    "topic": "Pioneer_Helmet",
-    "title": "1997 · On this day",
-    "body": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
-    "source": "https://en.wikipedia.org/wiki/Pioneer_Helmet"
-  },
+  "weather_checked_at": "2026-12-24T12:02:55.565955+05:30",
   "api_checks": {
     "Open-Meteo weather": {
       "status": "PASS",
