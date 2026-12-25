@@ -1,23 +1,17 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T12:02:55+05:30",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T12:12:40+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Coral reef",
-      "title": "Living architecture.",
-      "body": "Reef-building corals create skeletons that support rich marine ecosystems.",
-      "source": "https://en.wikipedia.org/wiki/Coral_reef",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Richard Ling <wikipedia@rling.com> · CC BY-SA 3.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
-    },
     {
       "topic": "Mantis shrimp",
       "title": "A remarkable eye.",
       "body": "Mantis shrimp have specialized eyes capable of detecting polarized light.",
-      "source": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+      "source": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/OdontodactylusScyllarus2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Roy L. Caldwell, Department of Integrative Biology, University of California, Berkeley · Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:OdontodactylusScyllarus2.jpg",
+      "image_license_url": ""
     },
     {
       "topic": "Antarctica",
@@ -48,19 +42,15 @@
       "title": "An egg-laying mammal.",
       "body": "The platypus belongs to a small group of living mammals that lay eggs.",
       "source": "https://en.wikipedia.org/wiki/Platypus"
+    },
+    {
+      "topic": "Neutron star",
+      "title": "A remarkably dense star.",
+      "body": "Neutron stars form from collapsed stellar cores and contain extraordinarily dense matter.",
+      "source": "https://en.wikipedia.org/wiki/Neutron_star"
     }
   ],
   "stories": [
-    {
-      "topic": "Umbrella",
-      "title": "Why carry an umbrella?",
-      "body": "Sunshades and rain shields have a long history across ancient civilizations.",
-      "source": "https://en.wikipedia.org/wiki/Umbrella",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/M0354_000727-005_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "MONNIN Jacques · CC BY-SA 3.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
     {
       "topic": "Calendar",
       "title": "Why do we need calendars?",
@@ -96,15 +86,15 @@
       "title": "Reading through touch.",
       "body": "Louis Braille developed a raised-dot writing system in the nineteenth century.",
       "source": "https://en.wikipedia.org/wiki/Braille"
+    },
+    {
+      "topic": "Microscope",
+      "title": "How did the tiny world become visible?",
+      "body": "Compound microscopes use multiple lenses to magnify small objects.",
+      "source": "https://en.wikipedia.org/wiki/Microscope"
     }
   ],
   "places": [
-    {
-      "topic": "Banff National Park",
-      "title": "Banff National Park",
-      "body": "Canada — Glacial lakes and the Canadian Rockies.",
-      "source": "https://en.wikipedia.org/wiki/Banff_National_Park"
-    },
     {
       "topic": "Wadi Rum",
       "title": "Wadi Rum",
@@ -140,20 +130,15 @@
       "title": "Hampi",
       "body": "India — Ruins of the historic Vijayanagara capital.",
       "source": "https://en.wikipedia.org/wiki/Hampi"
+    },
+    {
+      "topic": "Munnar",
+      "title": "Munnar",
+      "body": "India — Tea plantations across rolling hills.",
+      "source": "https://en.wikipedia.org/wiki/Munnar"
     }
   ],
   "quizzes": [
-    {
-      "question": "Why does a straw appear bent in a glass of water?",
-      "options": [
-        "Reflection only",
-        "Refraction of light",
-        "Magnetism",
-        "Water expands the straw"
-      ],
-      "answer": 1,
-      "explanation": "Light changes direction as it travels between water and air."
-    },
     {
       "question": "If all squares are rectangles, which statement must be true?",
       "options": [
@@ -406,13 +391,20 @@
       ],
       "answer": 0,
       "explanation": "The Indian Ocean lies south of Asia, east of Africa and west of Australia."
+    },
+    {
+      "question": "Why does a straw appear bent in a glass of water?",
+      "options": [
+        "Reflection only",
+        "Refraction of light",
+        "Magnetism",
+        "Water expands the straw"
+      ],
+      "answer": 1,
+      "explanation": "Light changes direction as it travels between water and air."
     }
   ],
   "words": [
-    {
-      "word": "Aspire",
-      "meaning": "To aim toward a goal"
-    },
     {
       "word": "Coherent",
       "meaning": "Logical and consistent"
@@ -436,16 +428,20 @@
     {
       "word": "Adaptable",
       "meaning": "Able to adjust to change"
+    },
+    {
+      "word": "Aspire",
+      "meaning": "To aim toward a goal"
     }
   ],
   "wellness": [
-    "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
-    "Try a gentle mobility routine."
+    "Try a gentle mobility routine.",
+    "Share a small household task."
   ],
   "events": [
     {
@@ -473,7 +469,7 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-24T12:02:55.565955+05:30",
+  "weather_checked_at": "2026-12-25T12:12:40.016443+05:30",
   "api_checks": {
     "Open-Meteo weather": {
       "status": "PASS",
