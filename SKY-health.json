@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:13:06+05:30",
-  "run_id": "51741540243",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:56:19+05:30",
+  "run_id": "51908983615",
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -60,7 +60,7 @@
   },
   "quiz_curated": 88,
   "quiz_total": 148,
-  "quiz_date": "2026-12-25",
+  "quiz_date": "2026-12-26",
   "schedule_ist": [
     "06:00",
     "07:00",

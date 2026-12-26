@@ -1,18 +1,8 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:12:40+05:30",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:55:44+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Mantis shrimp",
-      "title": "A remarkable eye.",
-      "body": "Mantis shrimp have specialized eyes capable of detecting polarized light.",
-      "source": "https://en.wikipedia.org/wiki/Mantis_shrimp",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/OdontodactylusScyllarus2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Roy L. Caldwell, Department of Integrative Biology, University of California, Berkeley · Public domain",
-      "image_source": "https://commons.wikimedia.org/wiki/File:OdontodactylusScyllarus2.jpg",
-      "image_license_url": ""
-    },
     {
       "topic": "Antarctica",
       "title": "A frozen desert.",
@@ -48,15 +38,15 @@
       "title": "A remarkably dense star.",
       "body": "Neutron stars form from collapsed stellar cores and contain extraordinarily dense matter.",
       "source": "https://en.wikipedia.org/wiki/Neutron_star"
+    },
+    {
+      "topic": "Dragonfly",
+      "title": "An aerial specialist.",
+      "body": "Dragonflies can move their two pairs of wings independently for agile flight.",
+      "source": "https://en.wikipedia.org/wiki/Dragonfly"
     }
   ],
   "stories": [
-    {
-      "topic": "Calendar",
-      "title": "Why do we need calendars?",
-      "body": "Calendars organize recurring cycles of days, seasons and years.",
-      "source": "https://en.wikipedia.org/wiki/Calendar"
-    },
     {
       "topic": "Tea",
       "title": "How did tea travel the world?",
@@ -92,15 +82,15 @@
       "title": "How did the tiny world become visible?",
       "body": "Compound microscopes use multiple lenses to magnify small objects.",
       "source": "https://en.wikipedia.org/wiki/Microscope"
+    },
+    {
+      "topic": "Telescope",
+      "title": "How did we see distant worlds?",
+      "body": "Early optical telescopes used lenses to gather and focus light.",
+      "source": "https://en.wikipedia.org/wiki/Telescope"
     }
   ],
   "places": [
-    {
-      "topic": "Wadi Rum",
-      "title": "Wadi Rum",
-      "body": "Jordan — Sandstone mountains and vast desert landscapes.",
-      "source": "https://en.wikipedia.org/wiki/Wadi_Rum"
-    },
     {
       "topic": "Milford Sound",
       "title": "Milford Sound",
@@ -136,20 +126,15 @@
       "title": "Munnar",
       "body": "India — Tea plantations across rolling hills.",
       "source": "https://en.wikipedia.org/wiki/Munnar"
+    },
+    {
+      "topic": "Kaziranga National Park",
+      "title": "Kaziranga National Park",
+      "body": "India — Grasslands famous for one-horned rhinoceroses.",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
     }
   ],
   "quizzes": [
-    {
-      "question": "If all squares are rectangles, which statement must be true?",
-      "options": [
-        "Every rectangle is a square",
-        "No square is a rectangle",
-        "Every square has four right angles",
-        "All rectangles have equal sides"
-      ],
-      "answer": 2,
-      "explanation": "A square is a rectangle with four equal sides and four right angles."
-    },
     {
       "question": "A 2-litre bottle is three-quarters full. How much water does it contain?",
       "options": [
@@ -402,13 +387,20 @@
       ],
       "answer": 1,
       "explanation": "Light changes direction as it travels between water and air."
+    },
+    {
+      "question": "If all squares are rectangles, which statement must be true?",
+      "options": [
+        "Every rectangle is a square",
+        "No square is a rectangle",
+        "Every square has four right angles",
+        "All rectangles have equal sides"
+      ],
+      "answer": 2,
+      "explanation": "A square is a rectangle with four equal sides and four right angles."
     }
   ],
   "words": [
-    {
-      "word": "Coherent",
-      "meaning": "Logical and consistent"
-    },
     {
       "word": "Candid",
       "meaning": "Frank and sincere"
@@ -432,22 +424,22 @@
     {
       "word": "Aspire",
       "meaning": "To aim toward a goal"
+    },
+    {
+      "word": "Coherent",
+      "meaning": "Logical and consistent"
     }
   ],
   "wellness": [
-    "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
-    "Share a small household task."
+    "Share a small household task.",
+    "Keep a comfortable sleep routine."
   ],
   "events": [
-    {
-      "name": "Christmas",
-      "date": "2026-12-25"
-    },
     {
       "name": "New Year",
       "date": "2027-01-01"
@@ -469,7 +461,13 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-25T12:12:40.016443+05:30",
+  "weather_checked_at": "2026-12-26T11:55:44.446697+05:30",
+  "on_this_day": {
+    "topic": "Bugsy_Siegel",
+    "title": "1946 · On this day",
+    "body": "American gangster Bugsy Siegel opened The Flamingo Hotel & Casino in Las Vegas, the oldest casino still in operation on the Las Vegas Strip.",
+    "source": "https://en.wikipedia.org/wiki/Bugsy_Siegel"
+  },
   "api_checks": {
     "Open-Meteo weather": {
       "status": "PASS",
