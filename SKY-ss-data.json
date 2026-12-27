@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T11:55:44+05:30",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T11:46:33+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Antarctica",
-      "title": "A frozen desert.",
-      "body": "Antarctica is a desert because it receives very little precipitation.",
-      "source": "https://en.wikipedia.org/wiki/Antarctica"
-    },
     {
       "topic": "Whale shark",
       "title": "The gentle giant.",
       "body": "The whale shark is the largest living fish and feeds mainly by filtering small organisms.",
-      "source": "https://en.wikipedia.org/wiki/Whale_shark"
+      "source": "https://en.wikipedia.org/wiki/Whale_shark",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Abe Khao Lak · CC BY-SA 4.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "topic": "Aurora",
@@ -44,20 +42,24 @@
       "title": "An aerial specialist.",
       "body": "Dragonflies can move their two pairs of wings independently for agile flight.",
       "source": "https://en.wikipedia.org/wiki/Dragonfly"
+    },
+    {
+      "topic": "Penguin",
+      "title": "Wings made for swimming.",
+      "body": "Penguins use their flipper-like wings to propel themselves underwater.",
+      "source": "https://en.wikipedia.org/wiki/Penguin"
     }
   ],
   "stories": [
     {
-      "topic": "Tea",
-      "title": "How did tea travel the world?",
-      "body": "Tea drinking developed in Asia and spread through trade, cultivation and migration.",
-      "source": "https://en.wikipedia.org/wiki/Tea"
-    },
-    {
       "topic": "Printing press",
       "title": "What changed the printed word?",
       "body": "Movable type developed in East Asia; Gutenberg's European press helped expand mass printing.",
-      "source": "https://en.wikipedia.org/wiki/Printing_press"
+      "source": "https://en.wikipedia.org/wiki/Printing_press",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gutenberg_press.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "International Printing Museum · CC0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Gutenberg_press.png",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "topic": "Bicycle",
@@ -88,15 +90,15 @@
       "title": "How did we see distant worlds?",
       "body": "Early optical telescopes used lenses to gather and focus light.",
       "source": "https://en.wikipedia.org/wiki/Telescope"
+    },
+    {
+      "topic": "Paper clip",
+      "title": "A little bend of wire.",
+      "body": "The familiar paper clip holds sheets together using the springiness of metal.",
+      "source": "https://en.wikipedia.org/wiki/Paper_clip"
     }
   ],
   "places": [
-    {
-      "topic": "Milford Sound",
-      "title": "Milford Sound",
-      "body": "New Zealand — A fjord surrounded by steep mountains.",
-      "source": "https://en.wikipedia.org/wiki/Milford_Sound"
-    },
     {
       "topic": "Plitvice Lakes National Park",
       "title": "Plitvice Lakes National Park",
@@ -132,20 +134,15 @@
       "title": "Kaziranga National Park",
       "body": "India — Grasslands famous for one-horned rhinoceroses.",
       "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "topic": "Dudhsagar Falls",
+      "title": "Dudhsagar Falls",
+      "body": "India — A dramatic waterfall in the Western Ghats.",
+      "source": "https://en.wikipedia.org/wiki/Dudhsagar_Falls"
     }
   ],
   "quizzes": [
-    {
-      "question": "A 2-litre bottle is three-quarters full. How much water does it contain?",
-      "options": [
-        "0.5 L",
-        "0.75 L",
-        "1.25 L",
-        "1.5 L"
-      ],
-      "answer": 3,
-      "explanation": "Three-quarters of 2 litres is 2 × 3/4 = 1.5 litres."
-    },
     {
       "question": "A ₹800 book is discounted by 15%. What is the sale price?",
       "options": [
@@ -398,13 +395,20 @@
       ],
       "answer": 2,
       "explanation": "A square is a rectangle with four equal sides and four right angles."
+    },
+    {
+      "question": "A 2-litre bottle is three-quarters full. How much water does it contain?",
+      "options": [
+        "0.5 L",
+        "0.75 L",
+        "1.25 L",
+        "1.5 L"
+      ],
+      "answer": 3,
+      "explanation": "Three-quarters of 2 litres is 2 × 3/4 = 1.5 litres."
     }
   ],
   "words": [
-    {
-      "word": "Candid",
-      "meaning": "Frank and sincere"
-    },
     {
       "word": "Mindful",
       "meaning": "Attentive to the present"
@@ -428,16 +432,20 @@
     {
       "word": "Coherent",
       "meaning": "Logical and consistent"
+    },
+    {
+      "word": "Candid",
+      "meaning": "Frank and sincere"
     }
   ],
   "wellness": [
-    "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
-    "Keep a comfortable sleep routine."
+    "Keep a comfortable sleep routine.",
+    "Enjoy a quiet family conversation."
   ],
   "events": [
     {
@@ -461,12 +469,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-26T11:55:44.446697+05:30",
+  "weather_checked_at": "2026-12-27T11:46:33.766625+05:30",
   "on_this_day": {
-    "topic": "Bugsy_Siegel",
-    "title": "1946 · On this day",
-    "body": "American gangster Bugsy Siegel opened The Flamingo Hotel & Casino in Las Vegas, the oldest casino still in operation on the Las Vegas Strip.",
-    "source": "https://en.wikipedia.org/wiki/Bugsy_Siegel"
+    "topic": "Primatology",
+    "title": "1985 · On this day",
+    "body": "The body of murdered American primatologist Dian Fossey was discovered inside her cabin in Volcanoes National Park, Rwanda.",
+    "source": "https://en.wikipedia.org/wiki/Primatology"
   },
   "api_checks": {
     "Open-Meteo weather": {
