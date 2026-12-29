@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T12:41:22+05:30",
-  "run_id": "52245523460",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:01:56+05:30",
+  "run_id": "52473427495",
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -12,7 +12,7 @@
       "detail": "Validated response"
     },
     "History india": {
-      "status": "PASS",
+      "status": "UNAVAILABLE",
       "detail": "Eligible same-date item only"
     },
     "History world": {
@@ -60,7 +60,7 @@
   },
   "quiz_curated": 88,
   "quiz_total": 148,
-  "quiz_date": "2026-12-28",
+  "quiz_date": "2026-12-29",
   "schedule_ist": [
     "06:00",
     "07:00",

@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T12:40:43+05:30",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:01:14+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Aurora",
-      "title": "Light from the sky.",
-      "body": "Auroras occur when charged particles interact with gases in the upper atmosphere.",
-      "source": "https://en.wikipedia.org/wiki/Aurora"
-    },
     {
       "topic": "Sequoia sempervirens",
       "title": "Trees that touch the sky.",
@@ -44,15 +38,15 @@
       "title": "A tree with many trunks.",
       "body": "A banyan develops aerial roots that can become supporting trunks.",
       "source": "https://en.wikipedia.org/wiki/Banyan"
+    },
+    {
+      "topic": "Moon",
+      "title": "The far side is not always dark.",
+      "body": "Both sides of the Moon receive sunlight as it orbits Earth.",
+      "source": "https://en.wikipedia.org/wiki/Moon"
     }
   ],
   "stories": [
-    {
-      "topic": "Bicycle",
-      "title": "How did the bicycle evolve?",
-      "body": "Early two-wheeled machines were pushed by foot; pedals and chain drives arrived later.",
-      "source": "https://en.wikipedia.org/wiki/Bicycle"
-    },
     {
       "topic": "Telephone",
       "title": "How did voices travel along wires?",
@@ -88,15 +82,15 @@
       "title": "How do we keep food cool?",
       "body": "Mechanical refrigeration moves heat away from an enclosed space.",
       "source": "https://en.wikipedia.org/wiki/Refrigerator"
+    },
+    {
+      "topic": "Fountain pen",
+      "title": "Why did ink need a reservoir?",
+      "body": "Fountain pens store ink inside the pen and regulate its flow to the nib.",
+      "source": "https://en.wikipedia.org/wiki/Fountain_pen"
     }
   ],
   "places": [
-    {
-      "topic": "Mount Fuji",
-      "title": "Mount Fuji",
-      "body": "Japan — A distinctive volcanic peak.",
-      "source": "https://en.wikipedia.org/wiki/Mount_Fuji"
-    },
     {
       "topic": "Ladakh",
       "title": "Ladakh",
@@ -132,20 +126,15 @@
       "title": "Valley of Flowers National Park",
       "body": "India — A Himalayan valley known for seasonal wildflowers.",
       "source": "https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park"
+    },
+    {
+      "topic": "Bryce Canyon National Park",
+      "title": "Bryce Canyon National Park",
+      "body": "USA — Tall rock spires called hoodoos.",
+      "source": "https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park"
     }
   ],
   "quizzes": [
-    {
-      "question": "Why does a metal spoon feel colder than a wooden spoon at the same temperature?",
-      "options": [
-        "Metal is always colder",
-        "Metal transfers heat faster",
-        "Wood produces heat",
-        "Metal reflects cold"
-      ],
-      "answer": 1,
-      "explanation": "Metal conducts heat away from your hand faster than wood."
-    },
     {
       "question": "What is the next number: 2, 6, 12, 20, 30, …?",
       "options": [
@@ -398,13 +387,20 @@
       ],
       "answer": 0,
       "explanation": "15% of ₹800 is ₹120. Subtract ₹120 from ₹800."
+    },
+    {
+      "question": "Why does a metal spoon feel colder than a wooden spoon at the same temperature?",
+      "options": [
+        "Metal is always colder",
+        "Metal transfers heat faster",
+        "Wood produces heat",
+        "Metal reflects cold"
+      ],
+      "answer": 1,
+      "explanation": "Metal conducts heat away from your hand faster than wood."
     }
   ],
   "words": [
-    {
-      "word": "Resourceful",
-      "meaning": "Good at finding solutions"
-    },
     {
       "word": "Vivid",
       "meaning": "Clear, bright or lifelike"
@@ -428,16 +424,20 @@
     {
       "word": "Mindful",
       "meaning": "Attentive to the present"
+    },
+    {
+      "word": "Resourceful",
+      "meaning": "Good at finding solutions"
     }
   ],
   "wellness": [
-    "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
-    "Set aside time for a favorite book."
+    "Set aside time for a favorite book.",
+    "Notice something beautiful outdoors."
   ],
   "events": [
     {
@@ -461,12 +461,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-28T12:40:43.948707+05:30",
+  "weather_checked_at": "2026-12-29T13:01:14.186331+05:30",
   "on_this_day": {
-    "topic": "Taksin",
-    "title": "1767 · On this day",
-    "body": "Taksin the Great was crowned king of the newly established Thonburi Kingdom at the new capital of Thonburi in present-day Thailand.",
-    "source": "https://en.wikipedia.org/wiki/Taksin"
+    "topic": "French_Navy",
+    "title": "1860 · On this day",
+    "body": "To counter the French Navy's Gloire, the world's first ironclad warship, the Royal Navy launched HMS Warrior, the world's first iron-hulled armoured warship.",
+    "source": "https://en.wikipedia.org/wiki/French_Navy"
   },
   "api_checks": {
     "Open-Meteo weather": {
