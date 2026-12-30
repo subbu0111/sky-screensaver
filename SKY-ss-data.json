@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T13:01:14+05:30",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T12:28:15+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Sequoia sempervirens",
-      "title": "Trees that touch the sky.",
-      "body": "Coast redwoods are among the tallest living trees.",
-      "source": "https://en.wikipedia.org/wiki/Sequoia_sempervirens"
-    },
     {
       "topic": "Platypus",
       "title": "An egg-laying mammal.",
@@ -44,15 +38,15 @@
       "title": "The far side is not always dark.",
       "body": "Both sides of the Moon receive sunlight as it orbits Earth.",
       "source": "https://en.wikipedia.org/wiki/Moon"
+    },
+    {
+      "topic": "Elephant",
+      "title": "Communication beneath our feet.",
+      "body": "Elephants can use low-frequency calls and detect vibrations.",
+      "source": "https://en.wikipedia.org/wiki/Elephant"
     }
   ],
   "stories": [
-    {
-      "topic": "Telephone",
-      "title": "How did voices travel along wires?",
-      "body": "Early telephones converted sound vibrations into electrical signals.",
-      "source": "https://en.wikipedia.org/wiki/Telephone"
-    },
     {
       "topic": "Braille",
       "title": "Reading through touch.",
@@ -88,15 +82,15 @@
       "title": "Why did ink need a reservoir?",
       "body": "Fountain pens store ink inside the pen and regulate its flow to the nib.",
       "source": "https://en.wikipedia.org/wiki/Fountain_pen"
+    },
+    {
+      "topic": "Camera obscura",
+      "title": "Before the photograph.",
+      "body": "A small opening can project an inverted image of the outside world onto a surface.",
+      "source": "https://en.wikipedia.org/wiki/Camera_obscura"
     }
   ],
   "places": [
-    {
-      "topic": "Ladakh",
-      "title": "Ladakh",
-      "body": "India — High-altitude desert landscapes and Himalayan valleys.",
-      "source": "https://en.wikipedia.org/wiki/Ladakh"
-    },
     {
       "topic": "Hampi",
       "title": "Hampi",
@@ -132,20 +126,15 @@
       "title": "Bryce Canyon National Park",
       "body": "USA — Tall rock spires called hoodoos.",
       "source": "https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park"
+    },
+    {
+      "topic": "Lake Bled",
+      "title": "Lake Bled",
+      "body": "Slovenia — A lake with a small island and mountain views.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Bled"
     }
   ],
   "quizzes": [
-    {
-      "question": "What is the next number: 2, 6, 12, 20, 30, …?",
-      "options": [
-        "36",
-        "40",
-        "42",
-        "48"
-      ],
-      "answer": 2,
-      "explanation": "The differences are 4, 6, 8 and 10; the next difference is 12."
-    },
     {
       "question": "Which line divides Earth into the Northern and Southern Hemispheres?",
       "options": [
@@ -398,13 +387,20 @@
       ],
       "answer": 1,
       "explanation": "Metal conducts heat away from your hand faster than wood."
+    },
+    {
+      "question": "What is the next number: 2, 6, 12, 20, 30, …?",
+      "options": [
+        "36",
+        "40",
+        "42",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "The differences are 4, 6, 8 and 10; the next difference is 12."
     }
   ],
   "words": [
-    {
-      "word": "Vivid",
-      "meaning": "Clear, bright or lifelike"
-    },
     {
       "word": "Adaptable",
       "meaning": "Able to adjust to change"
@@ -428,16 +424,20 @@
     {
       "word": "Resourceful",
       "meaning": "Good at finding solutions"
+    },
+    {
+      "word": "Vivid",
+      "meaning": "Clear, bright or lifelike"
     }
   ],
   "wellness": [
-    "Make a plan for tomorrow’s meals.",
     "Try a gentle mobility routine.",
     "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
-    "Notice something beautiful outdoors."
+    "Notice something beautiful outdoors.",
+    "Make a plan for tomorrow’s meals."
   ],
   "events": [
     {
@@ -461,12 +461,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-29T13:01:14.186331+05:30",
+  "weather_checked_at": "2026-12-30T12:28:15.275514+05:30",
   "on_this_day": {
-    "topic": "French_Navy",
-    "title": "1860 · On this day",
-    "body": "To counter the French Navy's Gloire, the world's first ironclad warship, the Royal Navy launched HMS Warrior, the world's first iron-hulled armoured warship.",
-    "source": "https://en.wikipedia.org/wiki/French_Navy"
+    "topic": "National_Bureau_of_Investigation_(Finland)",
+    "title": "1954 · On this day",
+    "body": "The Finnish National Bureau of Investigation was established to consolidate criminal investigation and intelligence into a single agency.",
+    "source": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_%28Finland%29"
   },
   "api_checks": {
     "Open-Meteo weather": {
