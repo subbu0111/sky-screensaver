@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:28:15+05:30",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:31:55+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Platypus",
-      "title": "An egg-laying mammal.",
-      "body": "The platypus belongs to a small group of living mammals that lay eggs.",
-      "source": "https://en.wikipedia.org/wiki/Platypus"
-    },
     {
       "topic": "Neutron star",
       "title": "A remarkably dense star.",
@@ -44,15 +38,15 @@
       "title": "Communication beneath our feet.",
       "body": "Elephants can use low-frequency calls and detect vibrations.",
       "source": "https://en.wikipedia.org/wiki/Elephant"
+    },
+    {
+      "topic": "Bioluminescence",
+      "title": "Life that makes light.",
+      "body": "Many organisms produce light through chemical reactions.",
+      "source": "https://en.wikipedia.org/wiki/Bioluminescence"
     }
   ],
   "stories": [
-    {
-      "topic": "Braille",
-      "title": "Reading through touch.",
-      "body": "Louis Braille developed a raised-dot writing system in the nineteenth century.",
-      "source": "https://en.wikipedia.org/wiki/Braille"
-    },
     {
       "topic": "Microscope",
       "title": "How did the tiny world become visible?",
@@ -88,15 +82,15 @@
       "title": "Before the photograph.",
       "body": "A small opening can project an inverted image of the outside world onto a surface.",
       "source": "https://en.wikipedia.org/wiki/Camera_obscura"
+    },
+    {
+      "topic": "Alphabet",
+      "title": "How did writing become simpler?",
+      "body": "Alphabetic systems use a small set of symbols to represent speech sounds.",
+      "source": "https://en.wikipedia.org/wiki/Alphabet"
     }
   ],
   "places": [
-    {
-      "topic": "Hampi",
-      "title": "Hampi",
-      "body": "India — Ruins of the historic Vijayanagara capital.",
-      "source": "https://en.wikipedia.org/wiki/Hampi"
-    },
     {
       "topic": "Munnar",
       "title": "Munnar",
@@ -132,20 +126,15 @@
       "title": "Lake Bled",
       "body": "Slovenia — A lake with a small island and mountain views.",
       "source": "https://en.wikipedia.org/wiki/Lake_Bled"
+    },
+    {
+      "topic": "Pamukkale",
+      "title": "Pamukkale",
+      "body": "Türkiye — White travertine terraces formed by mineral-rich water.",
+      "source": "https://en.wikipedia.org/wiki/Pamukkale"
     }
   ],
   "quizzes": [
-    {
-      "question": "Which line divides Earth into the Northern and Southern Hemispheres?",
-      "options": [
-        "Prime Meridian",
-        "Tropic of Cancer",
-        "Arctic Circle",
-        "Equator"
-      ],
-      "answer": 3,
-      "explanation": "The Equator lies at 0° latitude."
-    },
     {
       "question": "A train covers 150 km in 2.5 hours. What is its average speed?",
       "options": [
@@ -398,13 +387,20 @@
       ],
       "answer": 2,
       "explanation": "The differences are 4, 6, 8 and 10; the next difference is 12."
+    },
+    {
+      "question": "Which line divides Earth into the Northern and Southern Hemispheres?",
+      "options": [
+        "Prime Meridian",
+        "Tropic of Cancer",
+        "Arctic Circle",
+        "Equator"
+      ],
+      "answer": 3,
+      "explanation": "The Equator lies at 0° latitude."
     }
   ],
   "words": [
-    {
-      "word": "Adaptable",
-      "meaning": "Able to adjust to change"
-    },
     {
       "word": "Aspire",
       "meaning": "To aim toward a goal"
@@ -428,16 +424,20 @@
     {
       "word": "Vivid",
       "meaning": "Clear, bright or lifelike"
+    },
+    {
+      "word": "Adaptable",
+      "meaning": "Able to adjust to change"
     }
   ],
   "wellness": [
-    "Try a gentle mobility routine.",
     "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
-    "Make a plan for tomorrow’s meals."
+    "Make a plan for tomorrow’s meals.",
+    "Try a gentle mobility routine."
   ],
   "events": [
     {
@@ -461,12 +461,12 @@
       "date": "2027-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-30T12:28:15.275514+05:30",
+  "weather_checked_at": "2026-12-31T12:31:55.395019+05:30",
   "on_this_day": {
-    "topic": "National_Bureau_of_Investigation_(Finland)",
-    "title": "1954 · On this day",
-    "body": "The Finnish National Bureau of Investigation was established to consolidate criminal investigation and intelligence into a single agency.",
-    "source": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_%28Finland%29"
+    "topic": "Wells_and_Wellington_affair",
+    "title": "1983 · On this day",
+    "body": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
+    "source": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair"
   },
   "api_checks": {
     "Open-Meteo weather": {

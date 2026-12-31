@@ -1,18 +1,8 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:28:40+05:30",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:32:47+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Platypus",
-      "title": "An egg-laying mammal.",
-      "body": "The platypus belongs to a small group of living mammals that lay eggs.",
-      "source": "https://en.wikipedia.org/wiki/Platypus",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Cronopio_NT.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Nobu Tamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/ · CC BY-SA 3.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Cronopio_NT.jpg",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
     {
       "topic": "Neutron star",
       "title": "A remarkably dense star.",
@@ -48,24 +38,24 @@
       "title": "Communication beneath our feet.",
       "body": "Elephants can use low-frequency calls and detect vibrations.",
       "source": "https://en.wikipedia.org/wiki/Elephant"
+    },
+    {
+      "topic": "Bioluminescence",
+      "title": "Life that makes light.",
+      "body": "Many organisms produce light through chemical reactions.",
+      "source": "https://en.wikipedia.org/wiki/Bioluminescence"
     }
   ],
   "stories": [
     {
-      "topic": "Braille",
-      "title": "Reading through touch.",
-      "body": "Louis Braille developed a raised-dot writing system in the nineteenth century.",
-      "source": "https://en.wikipedia.org/wiki/Braille",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Alianca_braille.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Luistravasso · CC BY-SA 3.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Alianca_braille.JPG",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
       "topic": "Microscope",
       "title": "How did the tiny world become visible?",
       "body": "Compound microscopes use multiple lenses to magnify small objects.",
-      "source": "https://en.wikipedia.org/wiki/Microscope"
+      "source": "https://en.wikipedia.org/wiki/Microscope",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Electron_Microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "David J Morgan from Cambridge, UK · CC BY-SA 2.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Electron_Microscope.jpg",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "topic": "Telescope",
@@ -96,24 +86,24 @@
       "title": "Before the photograph.",
       "body": "A small opening can project an inverted image of the outside world onto a surface.",
       "source": "https://en.wikipedia.org/wiki/Camera_obscura"
+    },
+    {
+      "topic": "Alphabet",
+      "title": "How did writing become simpler?",
+      "body": "Alphabetic systems use a small set of symbols to represent speech sounds.",
+      "source": "https://en.wikipedia.org/wiki/Alphabet"
     }
   ],
   "places": [
     {
-      "topic": "Hampi",
-      "title": "Hampi",
-      "body": "India — Ruins of the historic Vijayanagara capital.",
-      "source": "https://en.wikipedia.org/wiki/Hampi",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/4_Erotic_statues_of_Hindu_Virupaksha_Shiva_Temple_Hampi%2C_Vijayanagar_Karnataka_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Jean-Pierre Dalbéra · CC BY 2.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:4_Erotic_statues_of_Hindu_Virupaksha_Shiva_Temple_Hampi,_Vijayanagar_Karnataka_India.jpg",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
       "topic": "Munnar",
       "title": "Munnar",
       "body": "India — Tea plantations across rolling hills.",
-      "source": "https://en.wikipedia.org/wiki/Munnar"
+      "source": "https://en.wikipedia.org/wiki/Munnar",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/MunnarTown1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Aruna at Malayalam Wikipedia · CC BY-SA 3.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:MunnarTown1.JPG",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "topic": "Kaziranga National Park",
@@ -144,6 +134,12 @@
       "title": "Lake Bled",
       "body": "Slovenia — A lake with a small island and mountain views.",
       "source": "https://en.wikipedia.org/wiki/Lake_Bled"
+    },
+    {
+      "topic": "Pamukkale",
+      "title": "Pamukkale",
+      "body": "Türkiye — White travertine terraces formed by mineral-rich water.",
+      "source": "https://en.wikipedia.org/wiki/Pamukkale"
     }
   ],
   "quizzes": [
@@ -1160,731 +1156,727 @@
       "category": "science"
     },
     {
-      "question": "A ₹760 item is 10% off. What is the sale price?",
+      "question": "A ₹1820 item is 25% off. What is the sale price?",
       "options": [
-        "₹704",
-        "₹760",
-        "₹664",
-        "₹684"
-      ],
-      "answer": 3,
-      "explanation": "Multiply ₹760 by 90/100 to get ₹684.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 7x + 12 = 236. What is x?",
-      "options": [
-        "32",
-        "33",
-        "35",
-        "30"
-      ],
-      "answer": 0,
-      "explanation": "Subtract 12, then divide by 7 to get 32.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 9 cm wide and 39 cm long. What is its area in cm²?",
-      "options": [
-        "390",
-        "355",
-        "342",
-        "351"
-      ],
-      "answer": 3,
-      "explanation": "Area = 9 × 39 = 351 cm².",
-      "category": "math"
-    },
-    {
-      "question": "What comes next? 12, 22, 34, 48, …",
-      "options": [
-        "64",
-        "68",
-        "62",
-        "66"
-      ],
-      "answer": 0,
-      "explanation": "The gaps grow by 2 each time; the next gap is 16.",
-      "category": "math"
-    },
-    {
-      "question": "A vehicle travels 312 km in 4 hours. Average speed in km/h?",
-      "options": [
-        "83",
-        "78",
-        "88",
-        "73"
+        "₹1820",
+        "₹1365",
+        "₹1345",
+        "₹1385"
       ],
       "answer": 1,
-      "explanation": "Distance ÷ time = 312 ÷ 4 = 78 km/h.",
+      "explanation": "Multiply ₹1820 by 75/100 to get ₹1365.",
       "category": "math"
     },
     {
-      "question": "A ₹440 item is 30% off. What is the sale price?",
+      "question": "Solve 5x + 18 = 48. What is x?",
       "options": [
-        "₹288",
-        "₹308",
-        "₹440",
-        "₹328"
-      ],
-      "answer": 1,
-      "explanation": "Multiply ₹440 by 70/100 to get ₹308.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 5x + 2 = 67. What is x?",
-      "options": [
-        "14",
-        "13",
-        "11",
-        "16"
-      ],
-      "answer": 1,
-      "explanation": "Subtract 2, then divide by 5 to get 13.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 17 cm wide and 23 cm long. What is its area in cm²?",
-      "options": [
-        "391",
-        "395",
-        "374",
-        "414"
-      ],
-      "answer": 0,
-      "explanation": "Area = 17 × 23 = 391 cm².",
-      "category": "math"
-    },
-    {
-      "question": "What comes next? 21, 31, 43, 57, …",
-      "options": [
-        "77",
-        "71",
-        "73",
-        "75"
-      ],
-      "answer": 2,
-      "explanation": "The gaps grow by 2 each time; the next gap is 16.",
-      "category": "math"
-    },
-    {
-      "question": "A vehicle travels 290 km in 5 hours. Average speed in km/h?",
-      "options": [
-        "53",
-        "68",
-        "58",
-        "63"
-      ],
-      "answer": 2,
-      "explanation": "Distance ÷ time = 290 ÷ 5 = 58 km/h.",
-      "category": "math"
-    },
-    {
-      "question": "A ₹1600 item is 25% off. What is the sale price?",
-      "options": [
-        "₹1220",
-        "₹1600",
-        "₹1180",
-        "₹1200"
-      ],
-      "answer": 3,
-      "explanation": "Multiply ₹1600 by 75/100 to get ₹1200.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 9x + 7 = 88. What is x?",
-      "options": [
-        "9",
-        "10",
+        "6",
         "7",
-        "12"
+        "4",
+        "9"
       ],
       "answer": 0,
-      "explanation": "Subtract 7, then divide by 9 to get 9.",
+      "explanation": "Subtract 18, then divide by 5 to get 6.",
       "category": "math"
     },
     {
-      "question": "A rectangle is 16 cm wide and 33 cm long. What is its area in cm²?",
+      "question": "A rectangle is 10 cm wide and 25 cm long. What is its area in cm²?",
       "options": [
-        "512",
-        "532",
-        "561",
-        "528"
+        "254",
+        "250",
+        "240",
+        "275"
       ],
-      "answer": 3,
-      "explanation": "Area = 16 × 33 = 528 cm².",
+      "answer": 1,
+      "explanation": "Area = 10 × 25 = 250 cm².",
       "category": "math"
     },
     {
-      "question": "What comes next? 32, 35, 40, 47, …",
+      "question": "What comes next? 45, 56, 69, 84, …",
       "options": [
-        "54",
-        "60",
-        "56",
-        "58"
-      ],
-      "answer": 2,
-      "explanation": "The gaps grow by 2 each time; the next gap is 9.",
-      "category": "math"
-    },
-    {
-      "question": "A vehicle travels 198 km in 3 hours. Average speed in km/h?",
-      "options": [
-        "71",
-        "61",
-        "76",
-        "66"
-      ],
-      "answer": 3,
-      "explanation": "Distance ÷ time = 198 ÷ 3 = 66 km/h.",
-      "category": "math"
-    },
-    {
-      "question": "A ₹1680 item is 10% off. What is the sale price?",
-      "options": [
-        "₹1512",
-        "₹1680",
-        "₹1532",
-        "₹1492"
+        "101",
+        "99",
+        "105",
+        "103"
       ],
       "answer": 0,
-      "explanation": "Multiply ₹1680 by 90/100 to get ₹1512.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 3x + 12 = 72. What is x?",
-      "options": [
-        "21",
-        "20",
-        "18",
-        "23"
-      ],
-      "answer": 1,
-      "explanation": "Subtract 12, then divide by 3 to get 20.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 4 cm wide and 29 cm long. What is its area in cm²?",
-      "options": [
-        "145",
-        "116",
-        "120",
-        "112"
-      ],
-      "answer": 1,
-      "explanation": "Area = 4 × 29 = 116 cm².",
-      "category": "math"
-    },
-    {
-      "question": "What comes next? 74, 85, 98, 113, …",
-      "options": [
-        "132",
-        "130",
-        "134",
-        "128"
-      ],
-      "answer": 1,
       "explanation": "The gaps grow by 2 each time; the next gap is 17.",
       "category": "math"
     },
     {
-      "question": "A vehicle travels 60 km in 2 hours. Average speed in km/h?",
+      "question": "A vehicle travels 264 km in 3 hours. Average speed in km/h?",
       "options": [
-        "30",
-        "25",
-        "35",
-        "40"
-      ],
-      "answer": 0,
-      "explanation": "Distance ÷ time = 60 ÷ 2 = 30 km/h.",
-      "category": "math"
-    },
-    {
-      "question": "A ₹1440 item is 20% off. What is the sale price?",
-      "options": [
-        "₹1152",
-        "₹1440",
-        "₹1132",
-        "₹1172"
-      ],
-      "answer": 0,
-      "explanation": "Multiply ₹1440 by 80/100 to get ₹1152.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 8x + 2 = 90. What is x?",
-      "options": [
-        "11",
-        "14",
-        "12",
-        "9"
-      ],
-      "answer": 0,
-      "explanation": "Subtract 2, then divide by 8 to get 11.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 4 cm wide and 42 cm long. What is its area in cm²?",
-      "options": [
-        "210",
-        "168",
-        "172",
-        "164"
+        "83",
+        "88",
+        "98",
+        "93"
       ],
       "answer": 1,
-      "explanation": "Area = 4 × 42 = 168 cm².",
+      "explanation": "Distance ÷ time = 264 ÷ 3 = 88 km/h.",
       "category": "math"
     },
     {
-      "question": "What comes next? 84, 92, 102, 114, …",
+      "question": "A ₹500 item is 15% off. What is the sale price?",
       "options": [
-        "126",
-        "132",
-        "130",
-        "128"
+        "₹425",
+        "₹445",
+        "₹500",
+        "₹405"
+      ],
+      "answer": 0,
+      "explanation": "Multiply ₹500 by 85/100 to get ₹425.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 8x + 12 = 268. What is x?",
+      "options": [
+        "35",
+        "30",
+        "33",
+        "32"
       ],
       "answer": 3,
+      "explanation": "Subtract 12, then divide by 8 to get 32.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 11 cm wide and 22 cm long. What is its area in cm²?",
+      "options": [
+        "231",
+        "242",
+        "264",
+        "246"
+      ],
+      "answer": 1,
+      "explanation": "Area = 11 × 22 = 242 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 28, 36, 46, 58, …",
+      "options": [
+        "74",
+        "72",
+        "76",
+        "70"
+      ],
+      "answer": 1,
       "explanation": "The gaps grow by 2 each time; the next gap is 14.",
       "category": "math"
     },
     {
-      "question": "A vehicle travels 116 km in 4 hours. Average speed in km/h?",
+      "question": "A vehicle travels 280 km in 4 hours. Average speed in km/h?",
       "options": [
-        "24",
-        "39",
-        "34",
-        "29"
-      ],
-      "answer": 3,
-      "explanation": "Distance ÷ time = 116 ÷ 4 = 29 km/h.",
-      "category": "math"
-    },
-    {
-      "question": "A ₹960 item is 30% off. What is the sale price?",
-      "options": [
-        "₹672",
-        "₹652",
-        "₹692",
-        "₹960"
+        "70",
+        "80",
+        "75",
+        "65"
       ],
       "answer": 0,
-      "explanation": "Multiply ₹960 by 70/100 to get ₹672.",
+      "explanation": "Distance ÷ time = 280 ÷ 4 = 70 km/h.",
       "category": "math"
     },
     {
-      "question": "Solve 4x + 16 = 136. What is x?",
+      "question": "A ₹1720 item is 15% off. What is the sale price?",
       "options": [
-        "31",
-        "33",
-        "30",
-        "28"
+        "₹1482",
+        "₹1462",
+        "₹1720",
+        "₹1442"
+      ],
+      "answer": 1,
+      "explanation": "Multiply ₹1720 by 85/100 to get ₹1462.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 2x + 9 = 49. What is x?",
+      "options": [
+        "21",
+        "18",
+        "20",
+        "23"
       ],
       "answer": 2,
-      "explanation": "Subtract 16, then divide by 4 to get 30.",
+      "explanation": "Subtract 9, then divide by 2 to get 20.",
       "category": "math"
     },
     {
-      "question": "A rectangle is 14 cm wide and 23 cm long. What is its area in cm²?",
+      "question": "A rectangle is 16 cm wide and 38 cm long. What is its area in cm²?",
       "options": [
-        "322",
-        "308",
-        "345",
-        "326"
+        "612",
+        "592",
+        "646",
+        "608"
+      ],
+      "answer": 3,
+      "explanation": "Area = 16 × 38 = 608 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 81, 92, 105, 120, …",
+      "options": [
+        "139",
+        "135",
+        "141",
+        "137"
+      ],
+      "answer": 3,
+      "explanation": "The gaps grow by 2 each time; the next gap is 17.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 72 km in 2 hours. Average speed in km/h?",
+      "options": [
+        "41",
+        "31",
+        "36",
+        "46"
+      ],
+      "answer": 2,
+      "explanation": "Distance ÷ time = 72 ÷ 2 = 36 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹400 item is 20% off. What is the sale price?",
+      "options": [
+        "₹300",
+        "₹400",
+        "₹340",
+        "₹320"
+      ],
+      "answer": 3,
+      "explanation": "Multiply ₹400 by 80/100 to get ₹320.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 4x + 10 = 38. What is x?",
+      "options": [
+        "8",
+        "5",
+        "10",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Subtract 10, then divide by 4 to get 7.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 11 cm wide and 45 cm long. What is its area in cm²?",
+      "options": [
+        "540",
+        "495",
+        "484",
+        "499"
+      ],
+      "answer": 1,
+      "explanation": "Area = 11 × 45 = 495 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 11, 21, 33, 47, …",
+      "options": [
+        "65",
+        "61",
+        "67",
+        "63"
+      ],
+      "answer": 3,
+      "explanation": "The gaps grow by 2 each time; the next gap is 16.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 117 km in 3 hours. Average speed in km/h?",
+      "options": [
+        "34",
+        "49",
+        "44",
+        "39"
+      ],
+      "answer": 3,
+      "explanation": "Distance ÷ time = 117 ÷ 3 = 39 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹2240 item is 30% off. What is the sale price?",
+      "options": [
+        "₹1568",
+        "₹1588",
+        "₹2240",
+        "₹1548"
       ],
       "answer": 0,
-      "explanation": "Area = 14 × 23 = 322 cm².",
+      "explanation": "Multiply ₹2240 by 70/100 to get ₹1568.",
       "category": "math"
     },
     {
-      "question": "What comes next? 58, 64, 72, 82, …",
+      "question": "Solve 6x + 11 = 89. What is x?",
       "options": [
-        "94",
-        "92",
-        "96",
-        "98"
+        "11",
+        "16",
+        "13",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 11, then divide by 6 to get 13.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 18 cm wide and 33 cm long. What is its area in cm²?",
+      "options": [
+        "594",
+        "598",
+        "576",
+        "627"
+      ],
+      "answer": 0,
+      "explanation": "Area = 18 × 33 = 594 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 3, 12, 23, 36, …",
+      "options": [
+        "51",
+        "53",
+        "49",
+        "55"
+      ],
+      "answer": 0,
+      "explanation": "The gaps grow by 2 each time; the next gap is 15.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 310 km in 5 hours. Average speed in km/h?",
+      "options": [
+        "67",
+        "57",
+        "62",
+        "72"
+      ],
+      "answer": 2,
+      "explanation": "Distance ÷ time = 310 ÷ 5 = 62 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹1720 item is 20% off. What is the sale price?",
+      "options": [
+        "₹1396",
+        "₹1376",
+        "₹1356",
+        "₹1720"
+      ],
+      "answer": 1,
+      "explanation": "Multiply ₹1720 by 80/100 to get ₹1376.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 4x + 3 = 79. What is x?",
+      "options": [
+        "22",
+        "17",
+        "19",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 3, then divide by 4 to get 19.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 17 cm wide and 44 cm long. What is its area in cm²?",
+      "options": [
+        "748",
+        "731",
+        "792",
+        "752"
+      ],
+      "answer": 0,
+      "explanation": "Area = 17 × 44 = 748 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 33, 39, 47, 57, …",
+      "options": [
+        "69",
+        "73",
+        "67",
+        "71"
       ],
       "answer": 0,
       "explanation": "The gaps grow by 2 each time; the next gap is 12.",
       "category": "math"
     },
     {
-      "question": "A vehicle travels 270 km in 3 hours. Average speed in km/h?",
+      "question": "A vehicle travels 207 km in 3 hours. Average speed in km/h?",
       "options": [
-        "90",
-        "100",
-        "85",
-        "95"
+        "79",
+        "74",
+        "64",
+        "69"
       ],
-      "answer": 0,
-      "explanation": "Distance ÷ time = 270 ÷ 3 = 90 km/h.",
+      "answer": 3,
+      "explanation": "Distance ÷ time = 207 ÷ 3 = 69 km/h.",
       "category": "math"
     },
     {
-      "question": "A ₹1740 item is 30% off. What is the sale price?",
+      "question": "A ₹1080 item is 5% off. What is the sale price?",
       "options": [
-        "₹1218",
-        "₹1198",
-        "₹1740",
-        "₹1238"
+        "₹1006",
+        "₹1026",
+        "₹1080",
+        "₹1046"
       ],
-      "answer": 0,
-      "explanation": "Multiply ₹1740 by 70/100 to get ₹1218.",
+      "answer": 1,
+      "explanation": "Multiply ₹1080 by 95/100 to get ₹1026.",
       "category": "math"
     },
     {
-      "question": "Solve 9x + 4 = 94. What is x?",
+      "question": "Solve 7x + 13 = 48. What is x?",
       "options": [
-        "11",
-        "8",
-        "10",
-        "13"
+        "3",
+        "6",
+        "5",
+        "8"
       ],
       "answer": 2,
-      "explanation": "Subtract 4, then divide by 9 to get 10.",
+      "explanation": "Subtract 13, then divide by 7 to get 5.",
       "category": "math"
     },
     {
-      "question": "A rectangle is 6 cm wide and 31 cm long. What is its area in cm²?",
+      "question": "A rectangle is 11 cm wide and 28 cm long. What is its area in cm²?",
       "options": [
-        "186",
-        "180",
-        "217",
-        "190"
+        "308",
+        "312",
+        "336",
+        "297"
       ],
       "answer": 0,
-      "explanation": "Area = 6 × 31 = 186 cm².",
+      "explanation": "Area = 11 × 28 = 308 cm².",
       "category": "math"
     },
     {
-      "question": "What comes next? 12, 14, 18, 24, …",
+      "question": "What comes next? 47, 57, 69, 83, …",
       "options": [
-        "30",
-        "34",
-        "32",
-        "36"
+        "101",
+        "99",
+        "103",
+        "97"
+      ],
+      "answer": 1,
+      "explanation": "The gaps grow by 2 each time; the next gap is 16.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 138 km in 2 hours. Average speed in km/h?",
+      "options": [
+        "69",
+        "74",
+        "64",
+        "79"
+      ],
+      "answer": 0,
+      "explanation": "Distance ÷ time = 138 ÷ 2 = 69 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹1500 item is 5% off. What is the sale price?",
+      "options": [
+        "₹1405",
+        "₹1445",
+        "₹1425",
+        "₹1500"
+      ],
+      "answer": 2,
+      "explanation": "Multiply ₹1500 by 95/100 to get ₹1425.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 8x + 15 = 167. What is x?",
+      "options": [
+        "20",
+        "19",
+        "17",
+        "22"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 15, then divide by 8 to get 19.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 17 cm wide and 25 cm long. What is its area in cm²?",
+      "options": [
+        "425",
+        "429",
+        "450",
+        "408"
+      ],
+      "answer": 0,
+      "explanation": "Area = 17 × 25 = 425 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 34, 40, 48, 58, …",
+      "options": [
+        "74",
+        "68",
+        "70",
+        "72"
+      ],
+      "answer": 2,
+      "explanation": "The gaps grow by 2 each time; the next gap is 12.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 114 km in 2 hours. Average speed in km/h?",
+      "options": [
+        "52",
+        "67",
+        "62",
+        "57"
+      ],
+      "answer": 3,
+      "explanation": "Distance ÷ time = 114 ÷ 2 = 57 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹2220 item is 20% off. What is the sale price?",
+      "options": [
+        "₹2220",
+        "₹1796",
+        "₹1776",
+        "₹1756"
+      ],
+      "answer": 2,
+      "explanation": "Multiply ₹2220 by 80/100 to get ₹1776.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 2x + 10 = 32. What is x?",
+      "options": [
+        "12",
+        "9",
+        "11",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 10, then divide by 2 to get 11.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 10 cm wide and 37 cm long. What is its area in cm²?",
+      "options": [
+        "407",
+        "374",
+        "370",
+        "360"
+      ],
+      "answer": 2,
+      "explanation": "Area = 10 × 37 = 370 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 76, 78, 82, 88, …",
+      "options": [
+        "94",
+        "98",
+        "96",
+        "100"
       ],
       "answer": 2,
       "explanation": "The gaps grow by 2 each time; the next gap is 8.",
       "category": "math"
     },
     {
-      "question": "A vehicle travels 430 km in 5 hours. Average speed in km/h?",
+      "question": "A vehicle travels 234 km in 6 hours. Average speed in km/h?",
       "options": [
-        "86",
-        "91",
-        "96",
-        "81"
+        "39",
+        "44",
+        "49",
+        "34"
       ],
       "answer": 0,
-      "explanation": "Distance ÷ time = 430 ÷ 5 = 86 km/h.",
+      "explanation": "Distance ÷ time = 234 ÷ 6 = 39 km/h.",
       "category": "math"
     },
     {
-      "question": "A ₹640 item is 5% off. What is the sale price?",
+      "question": "A ₹860 item is 10% off. What is the sale price?",
       "options": [
-        "₹608",
-        "₹628",
-        "₹640",
-        "₹588"
+        "₹774",
+        "₹860",
+        "₹794",
+        "₹754"
       ],
       "answer": 0,
-      "explanation": "Multiply ₹640 by 95/100 to get ₹608.",
+      "explanation": "Multiply ₹860 by 90/100 to get ₹774.",
       "category": "math"
     },
     {
-      "question": "Solve 4x + 7 = 87. What is x?",
+      "question": "Solve 6x + 19 = 193. What is x?",
       "options": [
-        "18",
-        "20",
-        "21",
-        "23"
+        "29",
+        "32",
+        "30",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 19, then divide by 6 to get 29.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 14 cm wide and 27 cm long. What is its area in cm²?",
+      "options": [
+        "378",
+        "364",
+        "382",
+        "405"
+      ],
+      "answer": 0,
+      "explanation": "Area = 14 × 27 = 378 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 53, 56, 61, 68, …",
+      "options": [
+        "75",
+        "77",
+        "81",
+        "79"
       ],
       "answer": 1,
-      "explanation": "Subtract 7, then divide by 4 to get 20.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 4 cm wide and 21 cm long. What is its area in cm²?",
-      "options": [
-        "88",
-        "80",
-        "105",
-        "84"
-      ],
-      "answer": 3,
-      "explanation": "Area = 4 × 21 = 84 cm².",
-      "category": "math"
-    },
-    {
-      "question": "What comes next? 28, 31, 36, 43, …",
-      "options": [
-        "52",
-        "50",
-        "56",
-        "54"
-      ],
-      "answer": 0,
       "explanation": "The gaps grow by 2 each time; the next gap is 9.",
       "category": "math"
     },
     {
-      "question": "A vehicle travels 435 km in 5 hours. Average speed in km/h?",
-      "options": [
-        "92",
-        "82",
-        "97",
-        "87"
-      ],
-      "answer": 3,
-      "explanation": "Distance ÷ time = 435 ÷ 5 = 87 km/h.",
-      "category": "math"
-    },
-    {
-      "question": "A ₹780 item is 15% off. What is the sale price?",
-      "options": [
-        "₹780",
-        "₹683",
-        "₹663",
-        "₹643"
-      ],
-      "answer": 2,
-      "explanation": "Multiply ₹780 by 85/100 to get ₹663.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 8x + 16 = 72. What is x?",
-      "options": [
-        "8",
-        "5",
-        "7",
-        "10"
-      ],
-      "answer": 2,
-      "explanation": "Subtract 16, then divide by 8 to get 7.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 8 cm wide and 31 cm long. What is its area in cm²?",
-      "options": [
-        "240",
-        "248",
-        "279",
-        "252"
-      ],
-      "answer": 1,
-      "explanation": "Area = 8 × 31 = 248 cm².",
-      "category": "math"
-    },
-    {
-      "question": "What comes next? 70, 80, 92, 106, …",
-      "options": [
-        "120",
-        "124",
-        "122",
-        "126"
-      ],
-      "answer": 2,
-      "explanation": "The gaps grow by 2 each time; the next gap is 16.",
-      "category": "math"
-    },
-    {
-      "question": "A vehicle travels 222 km in 6 hours. Average speed in km/h?",
-      "options": [
-        "47",
-        "42",
-        "37",
-        "32"
-      ],
-      "answer": 2,
-      "explanation": "Distance ÷ time = 222 ÷ 6 = 37 km/h.",
-      "category": "math"
-    },
-    {
-      "question": "A ₹640 item is 10% off. What is the sale price?",
-      "options": [
-        "₹596",
-        "₹576",
-        "₹640",
-        "₹556"
-      ],
-      "answer": 1,
-      "explanation": "Multiply ₹640 by 90/100 to get ₹576.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 7x + 19 = 117. What is x?",
-      "options": [
-        "15",
-        "14",
-        "17",
-        "12"
-      ],
-      "answer": 1,
-      "explanation": "Subtract 19, then divide by 7 to get 14.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 5 cm wide and 33 cm long. What is its area in cm²?",
-      "options": [
-        "169",
-        "198",
-        "160",
-        "165"
-      ],
-      "answer": 3,
-      "explanation": "Area = 5 × 33 = 165 cm².",
-      "category": "math"
-    },
-    {
-      "question": "What comes next? 62, 70, 80, 92, …",
-      "options": [
-        "104",
-        "106",
-        "108",
-        "110"
-      ],
-      "answer": 1,
-      "explanation": "The gaps grow by 2 each time; the next gap is 14.",
-      "category": "math"
-    },
-    {
-      "question": "A vehicle travels 204 km in 4 hours. Average speed in km/h?",
-      "options": [
-        "56",
-        "61",
-        "46",
-        "51"
-      ],
-      "answer": 3,
-      "explanation": "Distance ÷ time = 204 ÷ 4 = 51 km/h.",
-      "category": "math"
-    },
-    {
-      "question": "A ₹840 item is 15% off. What is the sale price?",
-      "options": [
-        "₹840",
-        "₹734",
-        "₹714",
-        "₹694"
-      ],
-      "answer": 2,
-      "explanation": "Multiply ₹840 by 85/100 to get ₹714.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 8x + 8 = 240. What is x?",
-      "options": [
-        "32",
-        "27",
-        "30",
-        "29"
-      ],
-      "answer": 3,
-      "explanation": "Subtract 8, then divide by 8 to get 29.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 12 cm wide and 33 cm long. What is its area in cm²?",
-      "options": [
-        "400",
-        "396",
-        "384",
-        "429"
-      ],
-      "answer": 1,
-      "explanation": "Area = 12 × 33 = 396 cm².",
-      "category": "math"
-    },
-    {
-      "question": "What comes next? 82, 84, 88, 94, …",
-      "options": [
-        "100",
-        "106",
-        "102",
-        "104"
-      ],
-      "answer": 2,
-      "explanation": "The gaps grow by 2 each time; the next gap is 8.",
-      "category": "math"
-    },
-    {
-      "question": "A vehicle travels 80 km in 2 hours. Average speed in km/h?",
+      "question": "A vehicle travels 210 km in 6 hours. Average speed in km/h?",
       "options": [
         "35",
         "40",
-        "50",
-        "45"
-      ],
-      "answer": 1,
-      "explanation": "Distance ÷ time = 80 ÷ 2 = 40 km/h.",
-      "category": "math"
-    },
-    {
-      "question": "A ₹1020 item is 30% off. What is the sale price?",
-      "options": [
-        "₹1020",
-        "₹714",
-        "₹734",
-        "₹694"
-      ],
-      "answer": 1,
-      "explanation": "Multiply ₹1020 by 70/100 to get ₹714.",
-      "category": "math"
-    },
-    {
-      "question": "Solve 2x + 5 = 45. What is x?",
-      "options": [
-        "18",
-        "23",
-        "20",
-        "21"
-      ],
-      "answer": 2,
-      "explanation": "Subtract 5, then divide by 2 to get 20.",
-      "category": "math"
-    },
-    {
-      "question": "A rectangle is 12 cm wide and 40 cm long. What is its area in cm²?",
-      "options": [
-        "468",
-        "480",
-        "520",
-        "484"
-      ],
-      "answer": 1,
-      "explanation": "Area = 12 × 40 = 480 cm².",
-      "category": "math"
-    },
-    {
-      "question": "What comes next? 15, 25, 37, 51, …",
-      "options": [
-        "65",
-        "71",
-        "67",
-        "69"
-      ],
-      "answer": 2,
-      "explanation": "The gaps grow by 2 each time; the next gap is 16.",
-      "category": "math"
-    },
-    {
-      "question": "A vehicle travels 360 km in 4 hours. Average speed in km/h?",
-      "options": [
-        "90",
-        "85",
-        "95",
-        "100"
+        "45",
+        "30"
       ],
       "answer": 0,
-      "explanation": "Distance ÷ time = 360 ÷ 4 = 90 km/h.",
+      "explanation": "Distance ÷ time = 210 ÷ 6 = 35 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹1540 item is 10% off. What is the sale price?",
+      "options": [
+        "₹1366",
+        "₹1540",
+        "₹1386",
+        "₹1406"
+      ],
+      "answer": 2,
+      "explanation": "Multiply ₹1540 by 90/100 to get ₹1386.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 5x + 7 = 92. What is x?",
+      "options": [
+        "17",
+        "20",
+        "18",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 7, then divide by 5 to get 17.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 13 cm wide and 23 cm long. What is its area in cm²?",
+      "options": [
+        "303",
+        "299",
+        "322",
+        "286"
+      ],
+      "answer": 1,
+      "explanation": "Area = 13 × 23 = 299 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 72, 76, 82, 90, …",
+      "options": [
+        "102",
+        "100",
+        "104",
+        "98"
+      ],
+      "answer": 1,
+      "explanation": "The gaps grow by 2 each time; the next gap is 10.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 102 km in 2 hours. Average speed in km/h?",
+      "options": [
+        "61",
+        "51",
+        "56",
+        "46"
+      ],
+      "answer": 1,
+      "explanation": "Distance ÷ time = 102 ÷ 2 = 51 km/h.",
+      "category": "math"
+    },
+    {
+      "question": "A ₹1880 item is 15% off. What is the sale price?",
+      "options": [
+        "₹1578",
+        "₹1618",
+        "₹1598",
+        "₹1880"
+      ],
+      "answer": 2,
+      "explanation": "Multiply ₹1880 by 85/100 to get ₹1598.",
+      "category": "math"
+    },
+    {
+      "question": "Solve 8x + 13 = 261. What is x?",
+      "options": [
+        "29",
+        "34",
+        "31",
+        "32"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 13, then divide by 8 to get 31.",
+      "category": "math"
+    },
+    {
+      "question": "A rectangle is 7 cm wide and 42 cm long. What is its area in cm²?",
+      "options": [
+        "336",
+        "298",
+        "287",
+        "294"
+      ],
+      "answer": 3,
+      "explanation": "Area = 7 × 42 = 294 cm².",
+      "category": "math"
+    },
+    {
+      "question": "What comes next? 43, 47, 53, 61, …",
+      "options": [
+        "75",
+        "69",
+        "71",
+        "73"
+      ],
+      "answer": 2,
+      "explanation": "The gaps grow by 2 each time; the next gap is 10.",
+      "category": "math"
+    },
+    {
+      "question": "A vehicle travels 128 km in 4 hours. Average speed in km/h?",
+      "options": [
+        "42",
+        "37",
+        "27",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "Distance ÷ time = 128 ÷ 4 = 32 km/h.",
       "category": "math"
     }
   ],
   "words": [
-    {
-      "word": "Adaptable",
-      "meaning": "Able to adjust to change"
-    },
     {
       "word": "Aspire",
       "meaning": "To aim toward a goal"
@@ -1908,16 +1900,20 @@
     {
       "word": "Vivid",
       "meaning": "Clear, bright or lifelike"
+    },
+    {
+      "word": "Adaptable",
+      "meaning": "Able to adjust to change"
     }
   ],
   "wellness": [
-    "Try a gentle mobility routine.",
     "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
-    "Make a plan for tomorrow’s meals."
+    "Make a plan for tomorrow’s meals.",
+    "Try a gentle mobility routine."
   ],
   "events": [
     {
@@ -1976,7 +1972,7 @@
   "astronomy": {
     "hyderabad": {
       "title": "Hyderabad tonight",
-      "body": "8 PM IST: Saturn 59° high, SW. Moonrise 31 Dec 2026, 12:15 AM IST; moonset 30 Dec 2026, 11:37 AM IST. Clear skies required.",
+      "body": "8 PM IST: Saturn 58° high, SW. Moonrise 31 Dec 2026, 12:15 AM IST; moonset 31 Dec 2026, 12:14 PM IST. Clear skies required.",
       "when": "Next lunar phase · Last quarter Moon · 31 Dec 2026, 12:30 AM IST",
       "source": "https://github.com/cosinekitty/astronomy",
       "source_label": "Astronomy Engine · computed horizon positions"
@@ -1998,22 +1994,11 @@
   },
   "history": {
     "world": {
-      "title": "1954 · 30 December",
-      "body": "The Finnish National Bureau of Investigation is established to consolidate criminal investigation and intelligence into a single agency.",
-      "topic": "National_Bureau_of_Investigation_(Finland)",
-      "source": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_%28Finland%29",
+      "title": "2020 · 31 December",
+      "body": "The World Health Organization issues its first emergency use validation for a COVID-19 vaccine.",
+      "topic": "COVID-19_vaccine",
+      "source": "https://en.wikipedia.org/wiki/COVID-19_vaccine",
       "source_label": "Wikipedia · On this day · CC BY-SA"
-    },
-    "india": {
-      "title": "1906 · 30 December",
-      "body": "The All-India Muslim League is founded in Dacca, East Bengal, British India (later Dhaka, Bangladesh).",
-      "topic": "All-India_Muslim_League",
-      "source": "https://en.wikipedia.org/wiki/All-India_Muslim_League",
-      "source_label": "Wikipedia · On this day · CC BY-SA",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Muslim_League_leaders_after_a_dinner_party%2C_1940_%28Photo_429-6%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Public domain",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Muslim_League_leaders_after_a_dinner_party,_1940_(Photo_429-6).jpg",
-      "image_license_url": ""
     }
   },
   "scales": [
@@ -2090,12 +2075,12 @@
       "Typical basketball diameter is about 3.6 times a tennis ball."
     ]
   ],
-  "weather_checked_at": "2026-12-30T12:28:15.275514+05:30",
+  "weather_checked_at": "2026-12-31T12:31:55.395019+05:30",
   "on_this_day": {
-    "topic": "National_Bureau_of_Investigation_(Finland)",
-    "title": "1954 · On this day",
-    "body": "The Finnish National Bureau of Investigation was established to consolidate criminal investigation and intelligence into a single agency.",
-    "source": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_%28Finland%29"
+    "topic": "Wells_and_Wellington_affair",
+    "title": "1983 · On this day",
+    "body": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
+    "source": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair"
   },
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
@@ -2107,7 +2092,7 @@
       "detail": "Validated response"
     },
     "History india": {
-      "status": "PASS",
+      "status": "UNAVAILABLE",
       "detail": "Eligible same-date item only"
     },
     "History world": {
@@ -2123,8 +2108,8 @@
       "detail": "Validated response"
     },
     "Licensed image facts": {
-      "status": "PASS",
-      "detail": "Validated response"
+      "status": "FAIL",
+      "detail": "No eligible data returned"
     },
     "Licensed image stories": {
       "status": "PASS",
@@ -2135,5 +2120,5 @@
       "detail": "Validated response"
     }
   },
-  "quiz_date": "2026-12-30"
+  "quiz_date": "2026-12-31"
 }

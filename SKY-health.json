@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:28:40+05:30",
-  "run_id": "52698941367",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:32:47+05:30",
+  "run_id": "52920188677",
   "api_checks": {
     "Astronomy Engine (Hyderabad, India, world)": {
       "status": "PASS",
@@ -12,7 +12,7 @@
       "detail": "Validated response"
     },
     "History india": {
-      "status": "PASS",
+      "status": "UNAVAILABLE",
       "detail": "Eligible same-date item only"
     },
     "History world": {
@@ -28,8 +28,8 @@
       "detail": "Validated response"
     },
     "Licensed image facts": {
-      "status": "PASS",
-      "detail": "Validated response"
+      "status": "FAIL",
+      "detail": "No eligible data returned"
     },
     "Licensed image stories": {
       "status": "PASS",
@@ -60,7 +60,7 @@
   },
   "quiz_curated": 88,
   "quiz_total": 148,
-  "quiz_date": "2026-12-30",
+  "quiz_date": "2026-12-31",
   "schedule_ist": [
     "06:00",
     "07:00",
