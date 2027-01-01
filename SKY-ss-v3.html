@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKY V3 · A little wonder, every day</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#060d19;color:#faf9f4;font:1.5vw system-ui,sans-serif;overflow:hidden}
+#art,#shade,canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-3}
+#art{background:radial-gradient(ellipse at 78% 76%,#347481,#122744 40%,#070e1c 78%);background-size:cover;background-position:center;animation:drift 32s ease-in-out infinite alternate}
+#shade{background:linear-gradient(90deg,#040912ed,transparent 85%),linear-gradient(0deg,#040912cc,transparent 55%,#04091277);z-index:-1}
+canvas{z-index:-2}header,footer{display:flex;justify-content:space-between;align-items:center;position:absolute;left:5%;right:5%}header{top:6%;font-weight:500}b{letter-spacing:.38em}small,footer{font-size:1.06vw;letter-spacing:.05em;color:#c3d6df}main{position:absolute;left:5%;right:5%;bottom:19%;max-height:64vh}section{animation:in .8s ease}label{font-size:1.15vw;letter-spacing:.21em;color:#95f2d5;text-transform:uppercase;font-weight:600}h1{font:500 5.4vw/1.04 Georgia,serif;margin:1.5vw 0;max-width:82%;letter-spacing:-.035em;text-wrap:balance}p{font-size:2vw;line-height:1.42;color:#e0edf4;max-width:64%;margin:1vw 0;white-space:pre-line}footer{bottom:6%;gap:3vw}a{color:inherit;text-decoration:none}#bar{position:fixed;bottom:0;left:0;background:#86e1c6;height:3px}#health{padding:5vh 6vw;height:100vh;overflow:auto;background:#071425;white-space:pre-line;line-height:1.6}#health a{color:#98ffdd}
+@keyframes in{from{opacity:.1;transform:translateY(12px)}}@keyframes drift{to{transform:scale(1.07)}}
+@media(orientation:portrait){p{font-size:4.5vw;max-width:95%}h1{font-size:9vw;max-width:95%}label,small,footer{font-size:2.5vw}body{font-size:4vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<div id="art"></div><canvas></canvas><div id="shade"></div>
+<header><a href="?health"><b>SKY</b> <small> &nbsp; A LITTLE WONDER, EVERY DAY · V3</small></a><span id="clock"></span></header>
+<main><section><label>Hyderabad · India</label><h1>A little wonder, every day.</h1></section></main>
+<footer><a id="source"></a><span id="age"></span></footer><div id="bar"></div><div id="health" hidden></div>
+<script defer src="astronomy.browser.min.js"></script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), build='__BUILD__', H=3600000, D=24*H, params=new URLSearchParams(location.search);
+const fmt=(t,opts)=>new Date(t).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',...opts});
+const time=t=>fmt(t,{hour:'numeric',minute:'2-digit',hour12:true}).toUpperCase(), day=t=>new Date(t+5.5*H).toISOString().slice(0,10);
+const safe=u=>/^https:\/\//.test(u||'')?u:'';
+function read(k){try{return JSON.parse(localStorage.getItem('sky3-'+k))}catch{}}
+function save(k,x){try{localStorage.setItem('sky3-'+k,JSON.stringify(x))}catch{}}
+let data={},wx,seen=read('seen')||{},active,started=0,last=0,ptr=-1,check=0,signal='Local',failed=0,busy=false,photos=[],nextCheck=0;
+const fresh=(t,at,limit)=>Number.isFinite(at)&&t>=at&&t-at<limit;
+const slot=t=>Math.floor(t/60000), hour=t=>new Date(t+5.5*H).getUTCHours();
+function stars(){
+ const c=$('canvas'),ctx=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+ for(let i=0;i<450;i++){ctx.fillStyle='rgba(216,240,255,'+Math.random()*.8+')';ctx.beginPath();ctx.arc(Math.random()*c.width,Math.random()*c.height,Math.random()*1.3,0,7);ctx.fill()}
+}
+stars();addEventListener('resize',stars);
+function forecast(t,reference=t){
+ if(!Array.isArray(wx?.d?.time)||!fresh(reference,wx.at,3*H))return;
+ const d=wx.d,i=d.time.findIndex(x=>fresh(t,x*1000,H));
+ if(i<0)return;
+ let [temp,cloud,rain,rh]=['temperature_2m','cloud_cover','precipitation_probability','relative_humidity_2m'].map(k=>d[k]?.[i]);
+ if([temp,cloud,rain,rh].every(Number.isFinite)&&[cloud,rain,rh].every(n=>n>=0&&n<=100)&&temp>-40&&temp<60)return {temp,cloud,rain,rh,end:(d.time[i]+3600)*1000};
+}
+function pos(body,t,lat=17.51,lon=78.31){
+ const A=window.Astronomy,obs=new A.Observer(lat,lon,0),date=new Date(t);
+ let eq=typeof body==='string'?A.Equator(body,date,obs,true,true):{ra:body[1],dec:body[2]};
+ return A.Horizon(date,obs,eq.ra,eq.dec,'normal')
+}
+const dir=x=>['N','NE','E','SE','S','SW','W','NW'][Math.round(x/45)%8];
+function sky(t,region){
+ if(!window.Astronomy)return;
+ const cities={Hyderabad:[['Hyderabad',17.51,78.31]],India:[['Delhi',28.61,77.21],['Mumbai',19.08,72.88],['Chennai',13.08,80.27],['Kolkata',22.57,88.36]],World:[['Tokyo',35.7,139.7],['Sydney',-33.87,151.21],['London',51.5,0],['New York',40.71,-74]]};
+ let lines=[];
+ for(let [city,a,b] of cities[region]){
+  let sun=pos('Sun',t,a,b).altitude;
+  let list=(sun>-6?['Moon']:['Moon','Venus','Jupiter','Saturn','Mars',['Sirius',6.752,-16.72],['Vega',18.616,38.78],['Capella',5.278,46]]).map(x=>[typeof x==='string'?x:x[0],pos(x,t,a,b)]).filter(x=>x[1].altitude>10).sort((x,y)=>y[1].altitude-x[1].altitude);
+  if(list.length)lines.push((region==='Hyderabad'?'':city+'   ·   ')+list.slice(0,region==='Hyderabad'?3:1).map(([n,p])=>n+'   '+Math.round(p.altitude)+'° '+dir(p.azimuth)).join('\n'));
+  else if(region==='Hyderabad')lines.push('Sun altitude   '+Math.round(sun)+'°   ·   Moon below 10°');
+ }
+ if(lines.length)return {label:region+' sky · calculated now',title:region==='Hyderabad'?'Above Hyderabad':region+' sky',body:lines.join('\n'),source:'Astronomy Engine · altitude and direction · visibility depends on conditions',end:(slot(t)+1)*60000}
+}
+function shoot(t){
+ if(!window.Astronomy||!forecast(t))return;
+ let candidates=[];
+ for(let obj of [['Orion Nebula',5.588,-5.39],['Andromeda Galaxy',.712,41.27],['Beehive Cluster',8.67,19.67],['Lagoon Nebula',18.063,-24.39],['Hercules Cluster',16.695,36.46],['Double Cluster',2.333,57.13],['Pleiades',3.79,24.12]]){
+  let start=Math.ceil(t/900000)*900000, run=0;
+  for(let u=start;u<=t+24*H;u+=900000){
+   if(hour(u)<20||hour(u)>22){run=0;continue}
+   let w=forecastAt(u,t),p=pos(obj,u),moon=pos('Moon',u);
+   let sep=Math.acos(Math.sin(p.altitude*Math.PI/180)*Math.sin(moon.altitude*Math.PI/180)+Math.cos(p.altitude*Math.PI/180)*Math.cos(moon.altitude*Math.PI/180)*Math.cos((p.azimuth-moon.azimuth)*Math.PI/180))*180/Math.PI;
+   if(hour(u)>=20&&hour(u)<23&&pos('Sun',u).altitude<-15&&p.altitude>=30&&p.altitude<=78&&w&&w.cloud<=20&&w.rain<=10&&w.rh<85&&(moon.altitude<0||sep>60)){
+    if(++run>=5){candidates.push({u:u-H,obj,w});break}
+   }else run=0
+  }
+ }
+ let best=candidates.sort((x,y)=>x.u-y.u)[0];
+ if(best)return {label:'Seestar S30 · Hyderabad · '+fmt(best.u,{day:'numeric',month:'short'}),title:best.obj[0],body:time(best.u)+' – '+time(best.u+H)+' IST\nTry 10 s exposures. Check transparency before stacking.',source:'Candidate window · Astronomy Engine + Open-Meteo forecast',at:wx.at,end:Math.min(best.u+1,wx.at+3*H,(slot(t)+1)*60000)}
+}
+function forecastAt(u,t){return forecast(u,t)}
+function card(key,t){
+ let d=data.daily||{},w=forecast(t),h=hour(t),phase=h<5?'Night':h<12?'Morning':h<17?'Afternoon':h<20?'Evening':'Night';
+ const next=(slot(t)+1)*60000,valid=fresh(t,data.at,4*H);
+ function pick(items,id){
+  if(!Array.isArray(items))return;
+  let x=items.find(x=>x&&id(x)&&!fresh(t,seen[id(x)],30*D));
+  if(x) return [x,id(x)]
+ }
+ if(key==='home')return {label:phase+' in Hyderabad',title:time(t),body:fmt(t,{weekday:'long',day:'numeric',month:'long'})+(w?'\n'+Math.round(w.temp)+'°C   ·   '+w.cloud+'% cloud cover':''),source:w?'Open-Meteo · hourly forecast':'Hyderabad · Indian Standard Time',at:w?wx.at:0,end:w?Math.min(next,wx.at+3*H):next};
+ if(['Hyderabad','India','World'].includes(key))return sky(t,key);
+ if(key==='shoot')return shoot(t);
+ if(key==='webb'&&photos.length){
+  let [x,id]=pick(photos,x=>x.image)||[];
+  if(x)return {...x,id,label:'Beyond Earth · Webb archive',source:'NASA, ESA, CSA, STScI · Webb ↗',duration:20000}
+ }
+ if(key==='news'&&valid){
+  let [x,id]=pick(data.news?.filter(x=>fresh(t,x.at,7*D)&&safe(x.url)),x=>x.title)||[];
+  if(x)return {label:'Discovery desk · '+fmt(x.at,{day:'numeric',month:'short'}),title:x.title,id,url:x.url,source:new URL(x.url).hostname+' ↗',at:data.at,end:Math.min(data.at+4*H,x.at+7*D)};
+ }
+ if(key==='history'&&day(t)===d.date){
+  let [x,id]=pick(Object.values(d.history||{}),x=>x.body)||[];
+  if(x)return {label:'On this day · '+(x===d.history.india?'India':'World'),title:x.title,body:x.body,id,source:x.source_label,url:x.source,end:Date.parse(day(t)+'T00:00:00+05:30')+D}
+ }
+ if(key==='quiz'){
+  let [x,id]=pick(d.quizzes,x=>x.question)||[];
+  if(x&&x.options?.[x.answer])return {label:'Quiz · take a guess',title:x.question,body:x.options.join('     /     '),answer:x.options[x.answer]+'  ·  '+x.explanation,id,duration:30000}
+ }
+ if(key==='place'){
+  let [x,id]=pick(d.places,x=>x.title)||[];
+  if(x)return {label:'Window to the world',title:x.title,body:x.body,url:x.source,source:'Explore ↗',id,duration:15000}
+ }
+ if(key==='scale'){
+  let [x,id]=pick(d.scales,x=>x[0])||[];
+  if(x)return {label:'Scale of everything',title:x[0],body:x[1]+'   '+x[2]+'     /     '+x[3]+'   '+x[4]+'\n'+x[6],id}
+ }
+ if(key==='word'&&h<17){
+  let [x,id]=pick(d.words,x=>x.word)||[];
+  if(x)return {label:phase+' word',title:x.word,body:x.meaning,id}
+ }
+ if(key==='worldtime'){
+  let zones=['Pacific/Auckland','Asia/Tokyo','Europe/London','America/New_York','Australia/Sydney','Africa/Nairobi','Asia/Dubai','America/Toronto'];
+  let cities=Array.from({length:3},(_,i)=>zones[(slot(t)+i)%zones.length]);
+  return {label:'One planet · one moment',title:'Across time zones',body:cities.map(z=>z.split('/')[1].replace('_',' ')+'   ·   '+new Date(t).toLocaleString('en-IN',{timeZone:z,weekday:'short',hour:'numeric',minute:'2-digit'})).join('\n'),end:next}
+ }
+}
+function render(x,t){
+ active=x;started=t;
+ if(x.id){seen[x.id]=t;save('seen',seen)}
+ let el=document.createElement('section');
+ for(let [tag,v] of [['label',x.label],['h1',x.title],['p',x.body]]){
+  let e=document.createElement(tag);e.textContent=v||'';el.append(e)
+ }
+ $('main').replaceChildren(el);$('#source').textContent=x.source||'SKY   /   V3';$('#source').removeAttribute('href');if(safe(x.url))$('#source').href=x.url;
+ $('#art').style.backgroundImage=x.image?'url('+x.image+')':'';
+ $('canvas').hidden=!!x.image;
+ fit()
+}
+function fit(){let e=$('section');e.style.zoom=1;let ratio=innerHeight*.64/e.offsetHeight;if(ratio<1)e.style.zoom=ratio}
+function advance(t){
+ let order=['home','quiz','place','webb','Hyderabad','India','World','scale','history','news','word','shoot','worldtime'];
+ if(hour(t)>=17||hour(t)<5)order.splice(1,0,...order.splice(11,1));
+ for(let i=0;i<order.length;i++){
+  ptr=(ptr+1)%order.length;
+  try{let x=card(order[ptr],t);if(x?.title&&x.title!==active?.title){render(x,t);return}}catch(err){console.warn(err)}
+ }
+ render(card('home',t),t)
+}
+function ago(t,a){let m=Math.floor((t-a)/60000);return m<1?'just now':m<60?m+' min ago':Math.floor(m/60)+' h ago'}
+function tick(){
+ let t=Date.now();
+ if(t>=nextCheck||t<last)refresh();
+ if(params.has('health')){
+  let e=$('#health');e.hidden=false;e.style.position='relative';e.textContent='SKY   /   V3     ·     '+time(t)+' IST\n\nPages build   '+build.slice(0,9)+'\nData retrieval   '+signal+'\nLast check   '+(check?time(check):'Local start')+'\nCloud snapshot   '+(data.at?fmt(data.at,{dateStyle:'medium',timeStyle:'short'})+' IST':'Offline')+'\nTime-sensitive feeds   '+(fresh(t,data.at,4*H)?'Within age limit':'Suppressed')+'\nWeather   '+(forecast(t)?'Updated '+ago(t,wx.at):'Hidden')+'\nSky calculations   '+(window.Astronomy?'Ready':'Hidden')+'\n\n'+Object.entries(data.checks||{}).map(([k,v])=>k+'   ·   '+v).join('\n')+'\n\n';
+  let link=document.createElement('a');link.href='https://github.com/subbu0111/sky-screensaver/actions/runs/'+encodeURIComponent(data.run||'');link.textContent='Check deployment and logs ↗';e.append(link);return
+ }
+ $('#clock').textContent=time(t)+' IST';
+ if(!active||t<last||t-last>5000||t>=active.end||t-started>=(active.duration||20000))advance(t);
+ last=t;
+ if(active.answer&&t-started>=20000){$('p').textContent=active.answer;fit()}
+ $('#age').textContent=active.at?'Updated '+ago(t,active.at):active.end?'IST · '+day(t):'SKY   ✦   03';
+ $('#bar').style.width=100*(t-started)/(active.duration||20000)+'%'
+}
+async function request(url){
+ for(let n=0;n<2;n++){
+  let c=new AbortController(),timer=setTimeout(()=>c.abort(),7000);
+  try{let r=await fetch(url,{cache:'no-store',signal:c.signal});if(r.ok)return await r.json()}catch{}finally{clearTimeout(timer)}
+ }
+ throw Error('Network')
+}
+async function refresh(){
+ if(busy)return;
+ busy=true;nextCheck=Date.now()+60000;
+ try{
+  let d=await request('sky3.json?t='+Date.now());
+  if(!fresh(Date.now(),d.at,365*D)||!d.daily||!Array.isArray(d.photos)||d.at<(data.at||0))throw Error('invalid');
+  if(d.version!==build&&/^[a-f0-9]{40}$/.test(d.version)&&params.get('v')!==d.version&&fresh(Date.now(),d.at,4*H)&&navigator.onLine){
+   let u=new URL(location.href);u.searchParams.set('v',d.version);location.replace(u);return
+  }
+  if(d.at!==data.at){
+   data=d;
+   if(Array.isArray(d.weather?.time)&&(!wx||wx.at<d.at))wx={at:d.at,d:d.weather};
+   photos=[];
+   for(let x of d.photos)if(/^weic\d+a\.jpg$/.test(x.image)){
+    let img=new Image();img.onload=()=>{if(data===d&&img.naturalWidth>=1280)photos.push(x)};img.src=x.image
+   }
+  }
+  signal='OK';failed=0
+ }catch{signal='Retrying';nextCheck=Date.now()+Math.min(60000,5000*2**failed++)}
+ finally{check=Date.now();busy=false}
+}
+async function weather(){
+ try{
+  let d=await request('https://api.open-meteo.com/v1/forecast?latitude=17.51&longitude=78.31&hourly=temperature_2m,cloud_cover,precipitation_probability,relative_humidity_2m&timeformat=unixtime&forecast_days=2');
+  if(d.hourly?.time?.some(x=>fresh(Date.now(),x*1000,H)))wx={at:Date.now(),d:d.hourly}
+ }catch{}
+}
+function resume(e){if(!document.hidden){if(e.type!=='pageshow'||e.persisted)active=null;tick();refresh();weather()}}
+addEventListener('online',resume);addEventListener('pageshow',resume);document.addEventListener('visibilitychange',resume);
+addEventListener('resize',fit);
+tick();setInterval(tick,1000);setInterval(weather,900000);
+setInterval(()=>{if(!document.hidden&&!params.has('health')&&Date.now()-last>6000){active=null;tick()}},8000);
+</script></html>
