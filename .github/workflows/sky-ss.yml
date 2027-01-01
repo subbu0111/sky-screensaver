@@ -3,11 +3,15 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '30 0,1,2 * * *'
+    - cron: '17 */3 * * *'
   push:
     branches: [main]
     paths:
       - '.github/workflows/sky-ss.yml'
       - 'scripts/sky_ss_update.py'
+      - 'SKY-ss-v3.html'
+      - 'scripts/sky_v3.py'
+      - 'scripts/sky_v3_smoke.cjs'
       - 'SKY-ss.html'
       - 'SKY-ss-v2.html'
       - 'SKY-health.html'
@@ -22,6 +26,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    env:
+      V3_ONLY: ${{ github.event.schedule == '17 */3 * * *' || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'SKY V3:')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -30,17 +36,22 @@ jobs:
         with:
           python-version: '3.12'
       - name: Generate and validate content, check live APIs
+        if: env.V3_ONLY != 'true'
         run: python scripts/sky_ss_update.py
       - name: Install astronomy and browser test dependencies
         run: |
           python -m pip install astronomy-engine==2.1.19
-          npm install --no-save playwright@1.51.1
+          python -m pip install Pillow
+          npm install --no-save playwright@1.51.1 astronomy-engine@2.1.19
           npx playwright install --with-deps chromium
       - name: Generate and validate V2 astronomy and history
+        if: env.V3_ONLY != 'true'
         run: python scripts/sky_ss_v2_update.py
       - name: Render and validate V1 and V2 before publication
+        if: env.V3_ONLY != 'true'
         run: node scripts/sky_v2_smoke.cjs
       - name: Preserve validated data
+        if: env.V3_ONLY != 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -54,6 +65,11 @@ jobs:
           mkdir -p _sky_site
           cp SKY-ss.html SKY-ss-data.json SKY-ss-v2.html SKY-ss-v2-data.json SKY-health.html SKY-health.json _sky_site/
           printf '<meta http-equiv="refresh" content="0;url=SKY-ss.html">' > _sky_site/index.html
+      - name: Build and test SKY V3
+        run: |
+          cp node_modules/astronomy-engine/astronomy.browser.min.js _sky_site/
+          python scripts/sky_v3.py
+          node scripts/sky_v3_smoke.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -73,6 +89,12 @@ jobs:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           base="${PAGE_URL%/}"
+          curl -fsSL --retry 5 --retry-all-errors "$base/SKY-ss-v3.html?run=$GITHUB_RUN_ID" -o /tmp/v3.html
+          grep -q "$GITHUB_SHA" /tmp/v3.html
+          curl -fsSL --retry 5 --retry-all-errors "$base/sky3.json?run=$GITHUB_RUN_ID" -o /tmp/v3.json
+          python -c 'import json,os; d=json.load(open("/tmp/v3.json")); assert d["run"]==os.environ["GITHUB_RUN_ID"]; print(d["checks"])'
+          echo 'Public V3 HTML and snapshot verified' >> "$GITHUB_STEP_SUMMARY"
+          if [[ "${{ github.event.schedule == '17 */3 * * *' || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'SKY V3:')) }}" == true ]]; then exit 0; fi
           curl -fsSL --retry 5 --retry-all-errors "$base/SKY-ss.html" -o /tmp/sky.html
           grep -q 'A LITTLE WONDER, EVERY DAY' /tmp/sky.html
           curl -fsSL --retry 5 --retry-all-errors "$base/SKY-ss-data.json?run=$GITHUB_RUN_ID" -o /tmp/sky.json
