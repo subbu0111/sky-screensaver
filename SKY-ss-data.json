@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T12:31:55+05:30",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T12:57:05+05:30",
   "mode": "enriched",
   "facts": [
-    {
-      "topic": "Neutron star",
-      "title": "A remarkably dense star.",
-      "body": "Neutron stars form from collapsed stellar cores and contain extraordinarily dense matter.",
-      "source": "https://en.wikipedia.org/wiki/Neutron_star"
-    },
     {
       "topic": "Dragonfly",
       "title": "An aerial specialist.",
@@ -44,20 +38,24 @@
       "title": "Life that makes light.",
       "body": "Many organisms produce light through chemical reactions.",
       "source": "https://en.wikipedia.org/wiki/Bioluminescence"
+    },
+    {
+      "topic": "Snowflake",
+      "title": "Six-sided symmetry.",
+      "body": "Snow crystals commonly grow with hexagonal symmetry.",
+      "source": "https://en.wikipedia.org/wiki/Snowflake"
     }
   ],
   "stories": [
     {
-      "topic": "Microscope",
-      "title": "How did the tiny world become visible?",
-      "body": "Compound microscopes use multiple lenses to magnify small objects.",
-      "source": "https://en.wikipedia.org/wiki/Microscope"
-    },
-    {
       "topic": "Telescope",
       "title": "How did we see distant worlds?",
       "body": "Early optical telescopes used lenses to gather and focus light.",
-      "source": "https://en.wikipedia.org/wiki/Telescope"
+      "source": "https://en.wikipedia.org/wiki/Telescope",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/100inchHooker.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_credit": "Andrew Dunn · CC BY-SA 2.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:100inchHooker.jpg",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "topic": "Paper clip",
@@ -88,15 +86,15 @@
       "title": "How did writing become simpler?",
       "body": "Alphabetic systems use a small set of symbols to represent speech sounds.",
       "source": "https://en.wikipedia.org/wiki/Alphabet"
+    },
+    {
+      "topic": "Postal service",
+      "title": "How did letters travel?",
+      "body": "Organized postal systems used relay routes and couriers to carry messages.",
+      "source": "https://en.wikipedia.org/wiki/Postal_service"
     }
   ],
   "places": [
-    {
-      "topic": "Munnar",
-      "title": "Munnar",
-      "body": "India — Tea plantations across rolling hills.",
-      "source": "https://en.wikipedia.org/wiki/Munnar"
-    },
     {
       "topic": "Kaziranga National Park",
       "title": "Kaziranga National Park",
@@ -132,20 +130,15 @@
       "title": "Pamukkale",
       "body": "Türkiye — White travertine terraces formed by mineral-rich water.",
       "source": "https://en.wikipedia.org/wiki/Pamukkale"
+    },
+    {
+      "topic": "Iguazu Falls",
+      "title": "Iguazu Falls",
+      "body": "Argentina and Brazil — A vast system of waterfalls on the Iguazu River.",
+      "source": "https://en.wikipedia.org/wiki/Iguazu_Falls"
     }
   ],
   "quizzes": [
-    {
-      "question": "A train covers 150 km in 2.5 hours. What is its average speed?",
-      "options": [
-        "60 km/h",
-        "75 km/h",
-        "50 km/h",
-        "65 km/h"
-      ],
-      "answer": 0,
-      "explanation": "Average speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h."
-    },
     {
       "question": "Why do we see different phases of the Moon?",
       "options": [
@@ -398,13 +391,20 @@
       ],
       "answer": 3,
       "explanation": "The Equator lies at 0° latitude."
+    },
+    {
+      "question": "A train covers 150 km in 2.5 hours. What is its average speed?",
+      "options": [
+        "60 km/h",
+        "75 km/h",
+        "50 km/h",
+        "65 km/h"
+      ],
+      "answer": 0,
+      "explanation": "Average speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h."
     }
   ],
   "words": [
-    {
-      "word": "Aspire",
-      "meaning": "To aim toward a goal"
-    },
     {
       "word": "Coherent",
       "meaning": "Logical and consistent"
@@ -428,16 +428,20 @@
     {
       "word": "Adaptable",
       "meaning": "Able to adjust to change"
+    },
+    {
+      "word": "Aspire",
+      "meaning": "To aim toward a goal"
     }
   ],
   "wellness": [
-    "Share a small household task.",
     "Keep a comfortable sleep routine.",
     "Enjoy a quiet family conversation.",
     "Set aside time for a favorite book.",
     "Notice something beautiful outdoors.",
     "Make a plan for tomorrow’s meals.",
-    "Try a gentle mobility routine."
+    "Try a gentle mobility routine.",
+    "Share a small household task."
   ],
   "events": [
     {
@@ -459,14 +463,34 @@
     {
       "name": "Christmas",
       "date": "2027-12-25"
+    },
+    {
+      "name": "New Year",
+      "date": "2028-01-01"
+    },
+    {
+      "name": "Republic Day",
+      "date": "2028-01-26"
+    },
+    {
+      "name": "Independence Day",
+      "date": "2028-08-15"
+    },
+    {
+      "name": "Gandhi Jayanti",
+      "date": "2028-10-02"
+    },
+    {
+      "name": "Christmas",
+      "date": "2028-12-25"
     }
   ],
-  "weather_checked_at": "2026-12-31T12:31:55.395019+05:30",
+  "weather_checked_at": "2027-01-01T12:57:05.464054+05:30",
   "on_this_day": {
-    "topic": "Wells_and_Wellington_affair",
-    "title": "1983 · On this day",
-    "body": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
-    "source": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair"
+    "topic": "Juan_Maldacena",
+    "title": "1998 · On this day",
+    "body": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
+    "source": "https://en.wikipedia.org/wiki/Juan_Maldacena"
   },
   "api_checks": {
     "Open-Meteo weather": {
