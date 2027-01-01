@@ -4,10 +4,15 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
  try{
  const page=await browser.newPage({viewport:{width:1920,height:1080}});
  const errors=[];
- page.on('pageerror',e=>errors.push(e.message));
+ page.on('pageerror',e=>{console.log(e);errors.push(e.message)});
+ page.on('console',msg=>console.log(msg.text()));
+ page.on('requestfailed',r=>console.log(r.url(),r.failure()));
+ await page.route('http://localhost/**',r=>r.fulfill({path:path.resolve('_sky_site',path.basename(new URL(r.request().url()).pathname))}));
  await page.route('https://**',r=>r.abort());
- const url='file://'+path.resolve('_sky_site/SKY-ss-v3.html');
+ const url='http://localhost/SKY-ss-v3.html';
  await page.goto(url);
+ await page.waitForTimeout(800);
+ console.log(await page.evaluate(()=>[typeof window.Astronomy,document.body.innerText,typeof data,typeof signal]));
  await page.waitForFunction(()=>window.Astronomy&&data.at,null,{timeout:10000});
  const result=await page.evaluate(()=>{
   let t=Date.now(), checks=[];
